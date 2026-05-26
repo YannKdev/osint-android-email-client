@@ -1,0 +1,1538 @@
+{
+  "app.threesome.dating": {
+    "title": "3way: Couples & Singles Hookup",
+    "icon": "https://wsrv.nl/?url=play-lh.googleusercontent.com/GoFmRdQV9aVqJv6jL5fK_6D6NJa1BP4pkFp2M7nB6BiIHTOsVpOgvBuNHuA7AADs1KHe",
+    "storeUrl": "https://play.google.com/store/apps/details?id=app.threesome.dating",
+    "genre": "Dating"
+  },
+  "arab.chatweb.online": {
+    "title": "دردشاتي - تعارف شات و زواج",
+    "icon": "https://wsrv.nl/?url=play-lh.googleusercontent.com/OLWN0v1lfXnCKPAmzPnuLidQdZhsF_jTtomMvpx4arOOBZ2wlYCXFYMxvUUxYYSd8Ume",
+    "storeUrl": "https://play.google.com/store/apps/details?id=arab.chatweb.online",
+    "genre": "Dating"
+  },
+  "br.com.classapp.ClassApp": {
+    "title": "ClassApp",
+    "icon": "https://wsrv.nl/?url=play-lh.googleusercontent.com/tgwZwPWleMh-0WdqzjnzXWKey-SEwEbQi49R2FpVNhXRPKIYazXpniWA_s9zN0C6RIY",
+    "storeUrl": "https://play.google.com/store/apps/details?id=br.com.classapp.ClassApp",
+    "genre": "Education"
+  },
+  "co.polarr.video.editor": {
+    "title": "Polarr 24FPS",
+    "icon": "https://wsrv.nl/?url=play-lh.googleusercontent.com/AoevUsaVIwfP1tmGiig5DihjAs7CICcAhUAubEhTHyhL1OTaN4Yh694TUB2PZr0ckQ",
+    "storeUrl": "https://play.google.com/store/apps/details?id=co.polarr.video.editor",
+    "genre": "Video Players & Editors"
+  },
+  "com.HolidayExtras.Tripapp": {
+    "title": "Holiday Extras HEHA! Smart App",
+    "icon": "https://wsrv.nl/?url=play-lh.googleusercontent.com/jTAM25tODvtij17rilmwIIv9siolEfDFMRahWuJ44QIRg9g_QORXHi-liQh4799-xcg",
+    "storeUrl": "https://play.google.com/store/apps/details?id=com.HolidayExtras.Tripapp",
+    "genre": "Travel & Local"
+  },
+  "com.adobe.psmobile": {
+    "title": "Photoshop Express Photo Editor",
+    "icon": "https://wsrv.nl/?url=play-lh.googleusercontent.com/r9zF77jorOmkaRlXnvsLiuVQ3p_gYW8y7x_UL-COoH9PxaTUEMbW1wiwS0z1n1Q31Q",
+    "storeUrl": "https://play.google.com/store/apps/details?id=com.adobe.psmobile",
+    "genre": "Photography"
+  },
+  "com.adobe.scan.android": {
+    "title": "Adobe Scan AI PDF Scanner, OCR",
+    "icon": "https://wsrv.nl/?url=play-lh.googleusercontent.com/W8hcwa6JamuHhxDaPeyFx1_kIqBOYPMGrL4KH-YMMaGMt1UheJ1W3_OWAykE98_fxX1U",
+    "storeUrl": "https://play.google.com/store/apps/details?id=com.adobe.scan.android",
+    "genre": "Business"
+  },
+  "com.ant.cozum.izle": {
+    "title": "Antrenman Mobil",
+    "icon": "https://wsrv.nl/?url=play-lh.googleusercontent.com/QHTwm79whB522g4EPGUltAkjvtDxKWdNj3vsSASkt5gwMQB2O7qUEB-snpaq176zdQMK",
+    "storeUrl": "https://play.google.com/store/apps/details?id=com.ant.cozum.izle",
+    "genre": "Education"
+  },
+  "com.arcsoft.perfect365": {
+    "title": "Perfect365 Makeup Photo Editor",
+    "icon": "https://wsrv.nl/?url=play-lh.googleusercontent.com/gG8W_LKwH7j7zHeYbQMQnStRq406uY7mIZIVCVAhtxKvnpMe5MYRi8xUQlnwl6ABYVs",
+    "storeUrl": "https://play.google.com/store/apps/details?id=com.arcsoft.perfect365",
+    "genre": "Beauty"
+  },
+  "com.balaji.alt": {
+    "title": "ALTT : Web Series, Short Drama",
+    "icon": "https://wsrv.nl/?url=play-lh.googleusercontent.com/7Cu_ZidoVQls2BmrFFkhX-i-xIA0SpOO54gaSRW-29gpKhXNESEgOCm-7DnQNNyyqw",
+    "storeUrl": "https://play.google.com/store/apps/details?id=com.balaji.alt",
+    "genre": "Entertainment"
+  },
+  "com.bandcamp.android": {
+    "title": "Bandcamp",
+    "icon": "https://wsrv.nl/?url=play-lh.googleusercontent.com/bShqpc5_RKyKRzOx1c4rWBhrhDXAM-TgmAz1eZNSme6bIbdrmPjSoxzdBLejeXsawMQ",
+    "storeUrl": "https://play.google.com/store/apps/details?id=com.bandcamp.android",
+    "genre": "Music & Audio"
+  },
+  "com.bandlab.bandlab": {
+    "title": "BandLab – Music Making Studio",
+    "icon": "https://wsrv.nl/?url=play-lh.googleusercontent.com/wfWpJxIMDymGBN2IxIrHjFqS1HD-JZbaLYO5d1Vly2yCtKLUiiDz38LxB3dMh8L1WTA",
+    "storeUrl": "https://play.google.com/store/apps/details?id=com.bandlab.bandlab",
+    "genre": "Music & Audio"
+  },
+  "com.basecamp.bc3": {
+    "title": "Basecamp - Project Management",
+    "icon": "https://wsrv.nl/?url=play-lh.googleusercontent.com/Kzl0tRihUiiaX2H3a_zb8iQMTKfEuG-MZr3yx4E90-vTRBKfgUQM8bVmd6r7oAHAIQ",
+    "storeUrl": "https://play.google.com/store/apps/details?id=com.basecamp.bc3",
+    "genre": "Productivity"
+  },
+  "com.bitdefender.vpn": {
+    "title": "Bitdefender VPN: Fast & Secure",
+    "icon": "https://wsrv.nl/?url=play-lh.googleusercontent.com/h9fEBB4F387HMGsR225BIHy5SQMnxW_KA0qq5T28NHucS1xMbBKJv1sftFI-ppC1OpI",
+    "storeUrl": "https://play.google.com/store/apps/details?id=com.bitdefender.vpn",
+    "genre": "Tools"
+  },
+  "com.bitstrips.imoji": {
+    "title": "Bitmoji",
+    "icon": "https://wsrv.nl/?url=play-lh.googleusercontent.com/TdM1HpnaHHY3MIGHt_gEzrP85nTdCcWxfqG4S5223aslDu8IzksaDOs72ISMyHRi6V8",
+    "storeUrl": "https://play.google.com/store/apps/details?id=com.bitstrips.imoji",
+    "genre": "Entertainment"
+  },
+  "com.bookinggroup2.economybookings": {
+    "title": "EconomyBookings Car Rental",
+    "icon": "https://wsrv.nl/?url=play-lh.googleusercontent.com/7JEtTd-72hK-KkWUG_iwkiG4VvXpGObosGzcszZ9tMB59sT-SFftXGKN1xlBffGCig",
+    "storeUrl": "https://play.google.com/store/apps/details?id=com.bookinggroup2.economybookings",
+    "genre": "Travel & Local"
+  },
+  "com.cheapflightsapp.flightbooking": {
+    "title": "Cheap Flights App - FareFirst",
+    "icon": "https://wsrv.nl/?url=play-lh.googleusercontent.com/RrvCTg9NilaU-rrQqKUohec5aGUVVKfSUNNxWjwg4WwiZWMtbr5OnOoDf7v-ebgXlA",
+    "storeUrl": "https://play.google.com/store/apps/details?id=com.cheapflightsapp.flightbooking",
+    "genre": "Travel & Local"
+  },
+  "com.chrono24.mobile": {
+    "title": "Chrono24 | Luxury Watch Market",
+    "icon": "https://wsrv.nl/?url=play-lh.googleusercontent.com/Ni7InNBWk_sO6dKu80N2rLR35Z9agQvdohjkwBLVzYtLOqaYf3hVvhwx620nUcHp_g",
+    "storeUrl": "https://play.google.com/store/apps/details?id=com.chrono24.mobile",
+    "genre": "Shopping"
+  },
+  "com.clearchannel.iheartradio.controller": {
+    "title": "iHeart: Music, Radio, Podcasts",
+    "icon": "https://wsrv.nl/?url=play-lh.googleusercontent.com/M1ZJLkDrTFVL9xQkwpaU_1ZEk89CCON6Saj9vwRHaptmkU3R81hPNluHnG_r0R6Ptg",
+    "storeUrl": "https://play.google.com/store/apps/details?id=com.clearchannel.iheartradio.controller",
+    "genre": "Music & Audio"
+  },
+  "com.codingiot.co.fit": {
+    "title": "CO FIT",
+    "icon": "https://wsrv.nl/?url=play-lh.googleusercontent.com/X8i5uH5kY89M8njapRhR9LeMet1w03UjHjX8TW1WFU5HkW9iX6klrxQ-D8OU65VOHGk",
+    "storeUrl": "https://play.google.com/store/apps/details?id=com.codingiot.co.fit",
+    "genre": "Health & Fitness"
+  },
+  "com.creditkarma.mobile": {
+    "title": "Intuit Credit Karma",
+    "icon": "https://wsrv.nl/?url=play-lh.googleusercontent.com/awnVMi-BtmYLp6lgF19Qv0McVObf53HW7HQX7XY_cE7P6F9C6D7boWEtWqsmpaUTI68",
+    "storeUrl": "https://play.google.com/store/apps/details?id=com.creditkarma.mobile",
+    "genre": "Finance"
+  },
+  "com.datacamp": {
+    "title": "DataCamp: Learn Coding & AI",
+    "icon": "https://wsrv.nl/?url=play-lh.googleusercontent.com/Q6aj_-f8vwMCyH7INA64gb9MatNuOp9DKirXf-Vwbenf3I4gVzjJSVr2SsbwHSTxbA",
+    "storeUrl": "https://play.google.com/store/apps/details?id=com.datacamp",
+    "genre": "Education"
+  },
+  "com.disney.starwarshub_goo": {
+    "title": "Star Wars",
+    "icon": "https://wsrv.nl/?url=play-lh.googleusercontent.com/XGQzo00WzL4Icoftl_cpogskee7YMnEMmJufCmL7Gntr-MlReH8VJA9V3vVsauNjSDVS",
+    "storeUrl": "https://play.google.com/store/apps/details?id=com.disney.starwarshub_goo",
+    "genre": "Entertainment"
+  },
+  "com.driivz.mobile.android.evgo.driver": {
+    "title": "EVgo Fast EV Charging Stations",
+    "icon": "https://wsrv.nl/?url=play-lh.googleusercontent.com/cNvYk-6BhUyzSEDLpC4gXut8owmUgs8hgQKm-gGw_H_RbTQjwHfTy-TUEeQZYCwxzg",
+    "storeUrl": "https://play.google.com/store/apps/details?id=com.driivz.mobile.android.evgo.driver",
+    "genre": "Auto & Vehicles"
+  },
+  "com.dunnes.valueclubcard": {
+    "title": "Dunnes Stores",
+    "icon": "https://wsrv.nl/?url=play-lh.googleusercontent.com/mTFG8J5tok_HYoS959bfDshyq_ADIeGjI7FHCUrSJiyE4eHh7dMXd63kPImb-zbY1Huj",
+    "storeUrl": "https://play.google.com/store/apps/details?id=com.dunnes.valueclubcard",
+    "genre": "Shopping"
+  },
+  "com.duolingo": {
+    "title": "Duolingo: Language Lessons",
+    "icon": "https://wsrv.nl/?url=play-lh.googleusercontent.com/tw_coGKgk1K_zO-Ypf9zBKV1s-KT3dYN1MIUxIqtnbfmON5x_YmuoAr31gE4oSfJHNtA-aStTd-qe9R8S6NVyA",
+    "storeUrl": "https://play.google.com/store/apps/details?id=com.duolingo",
+    "genre": "Education"
+  },
+  "com.epic.docubay": {
+    "title": "DocuBay",
+    "icon": "https://wsrv.nl/?url=play-lh.googleusercontent.com/NBt1MUq4XT8J20Rq3YiyaaGyPjKDHIIgf-AJ_8lUbTazawFOYFcbBsL3c3qYyuXgLwY",
+    "storeUrl": "https://play.google.com/store/apps/details?id=com.epic.docubay",
+    "genre": "Entertainment"
+  },
+  "com.everycircuit.free": {
+    "title": "EveryCircuit",
+    "icon": "https://wsrv.nl/?url=play-lh.googleusercontent.com/dkRmvNZVKK3NJLiD3XcCst3ALA-fiTjfFCbkghWS5kFBbqC8D7X7sWb_QDjJEeUWIGI",
+    "storeUrl": "https://play.google.com/store/apps/details?id=com.everycircuit.free",
+    "genre": "Education"
+  },
+  "com.fiton.android": {
+    "title": "FitOn Workouts & Fitness Plans",
+    "icon": "https://wsrv.nl/?url=play-lh.googleusercontent.com/3F1LsBjZ2p-UjP2hwJa--jk_5gzHHezaQ8n381RI4u11DSb647zt07UVUNO4ZHVtdQ",
+    "storeUrl": "https://play.google.com/store/apps/details?id=com.fiton.android",
+    "genre": "Health & Fitness"
+  },
+  "com.frograms.wplay": {
+    "title": "WATCHA",
+    "icon": "https://wsrv.nl/?url=play-lh.googleusercontent.com/vAkKvTtE8kdb0MWWxOVaqYVf0_suB-WMnfCR1MslBsGjhI49dAfF1IxcnhtpL3PnjVY",
+    "storeUrl": "https://play.google.com/store/apps/details?id=com.frograms.wplay",
+    "genre": "Entertainment"
+  },
+  "com.glovo": {
+    "title": "Glovo: Food & Grocery Delivery",
+    "icon": "https://wsrv.nl/?url=play-lh.googleusercontent.com/iTpx7rDQGJQd4dHVwhsKmSpQv72zyJ6M4df8smHO7rGCOJUKeKZtynrft0NWlnf47w",
+    "storeUrl": "https://play.google.com/store/apps/details?id=com.glovo",
+    "genre": "Lifestyle"
+  },
+  "com.houzz.app": {
+    "title": "Houzz - Home Design & Remodel",
+    "icon": "https://wsrv.nl/?url=play-lh.googleusercontent.com/NJgFjc5QalIzaAzYPAfc93A1j0U9JOBfjHtattMoFA2D8JgzS0JYut63zzFfMpTFodA",
+    "storeUrl": "https://play.google.com/store/apps/details?id=com.houzz.app",
+    "genre": "House & Home"
+  },
+  "com.hulu.plus": {
+    "title": "Hulu: Stream TV shows & movies",
+    "icon": "https://wsrv.nl/?url=play-lh.googleusercontent.com/4whGAVjZGrrlNxzheKAfBXrxggtyAb4euWLeQI8fDfVfdnFEZjE0DZTJ8DKoh64pqcIa",
+    "storeUrl": "https://play.google.com/store/apps/details?id=com.hulu.plus",
+    "genre": "Entertainment"
+  },
+  "com.ideawork.icrunch": {
+    "title": "Crunch Fitness",
+    "icon": "https://wsrv.nl/?url=play-lh.googleusercontent.com/IVaAi_3mZHUVFheaqrAESqt6J8S4FECv4FqFZs-Vzdh-deqWU861A6XEWwsJmnQj4Zc",
+    "storeUrl": "https://play.google.com/store/apps/details?id=com.ideawork.icrunch",
+    "genre": "Health & Fitness"
+  },
+  "com.ivuu": {
+    "title": "AlfredCamera Home Security app",
+    "icon": "https://wsrv.nl/?url=play-lh.googleusercontent.com/i9bg7JhvgRqNsvs3pULuKhVutUpTbFSeCbxF-gOIp3tdM1ucP5LYTBobmEDXPxQTpQ",
+    "storeUrl": "https://play.google.com/store/apps/details?id=com.ivuu",
+    "genre": "House & Home"
+  },
+  "com.kannadamatrimony": {
+    "title": "Kannada Matrimony-Marriage App",
+    "icon": "https://wsrv.nl/?url=play-lh.googleusercontent.com/0Zjpxz6SC9fOxCRnU4AAgXzbiqJHBEplMMBXfqEl5QLd5FlLSqGatL6W_ykbkQzGAJV6",
+    "storeUrl": "https://play.google.com/store/apps/details?id=com.kannadamatrimony",
+    "genre": "Social"
+  },
+  "com.mango.android": {
+    "title": "Mango Languages Learning",
+    "icon": "https://wsrv.nl/?url=play-lh.googleusercontent.com/XZdYj4C1slFzjmXGDStj-lvp87XOpL6DeoWTpgGd3nFBdQzx2cj5hcVlmC8O9suh2BA",
+    "storeUrl": "https://play.google.com/store/apps/details?id=com.mango.android",
+    "genre": "Education"
+  },
+  "com.manoramaonline.mmtv": {
+    "title": "Manorama News",
+    "icon": "https://wsrv.nl/?url=play-lh.googleusercontent.com/4zuEjebMwqvMJF72xFzJqKCiYNeDpNf74ta61-GZAXuvDb6XDrAf_CsiGgjnzqURbA",
+    "storeUrl": "https://play.google.com/store/apps/details?id=com.manoramaonline.mmtv",
+    "genre": "News & Magazines"
+  },
+  "com.melodis.midomiMusicIdentifier.freemium": {
+    "title": "SoundHound - Music Discovery",
+    "icon": "https://wsrv.nl/?url=play-lh.googleusercontent.com/vP16KvobcKnN0Akhub1TOojnevKKAJyU4eAmYO_Ut8m4jywPi-2tQhRRgJukVXxqbcQd",
+    "storeUrl": "https://play.google.com/store/apps/details?id=com.melodis.midomiMusicIdentifier.freemium",
+    "genre": "Music & Audio"
+  },
+  "com.mewe": {
+    "title": "MeWe: The Safe Network",
+    "icon": "https://wsrv.nl/?url=play-lh.googleusercontent.com/FFxE9ItZHrvaibDLEavm430a_tzrYm2QabBoTRMf3kbRm_Aw51aRCE61cTEminGm4YE5g09ZMC3pqxDIGd3Wr38",
+    "storeUrl": "https://play.google.com/store/apps/details?id=com.mewe",
+    "genre": "Social"
+  },
+  "com.microsoft.designer": {
+    "title": "Microsoft Designer",
+    "icon": "https://wsrv.nl/?url=play-lh.googleusercontent.com/bokU-UCUydUf-4YsWPjWisTrpR287_Gq1YsNX92ROGMvxN04bicMErfmK4uvW5OZzo7e",
+    "storeUrl": "https://play.google.com/store/apps/details?id=com.microsoft.designer",
+    "genre": "Art & Design"
+  },
+  "com.microsoft.flow": {
+    "title": "Power Automate",
+    "icon": "https://wsrv.nl/?url=play-lh.googleusercontent.com/aeXs0qriXwmHVWtq9u4zVUO6SifULKtJOQdtBg6wDQqaNEaaJKl6b2oiABMmHn6yLH8",
+    "storeUrl": "https://play.google.com/store/apps/details?id=com.microsoft.flow",
+    "genre": "Business"
+  },
+  "com.microsoft.launcher": {
+    "title": "Microsoft Launcher",
+    "icon": "https://wsrv.nl/?url=play-lh.googleusercontent.com/TIsuoJZ8V7L59k5H0PrD0evk_eVU7iexZOYcgeAdQRUdXfq6dFOteC9B-sDkIu1cksXQ",
+    "storeUrl": "https://play.google.com/store/apps/details?id=com.microsoft.launcher",
+    "genre": "Personalization"
+  },
+  "com.microsoft.teams": {
+    "title": "Microsoft Teams",
+    "icon": "https://wsrv.nl/?url=play-lh.googleusercontent.com/jKU64njy8urP89V1O63eJxMtvWjDGETPlHVIhDv9WZAYzsSxRWyWZkUlBJZj_HbkHA",
+    "storeUrl": "https://play.google.com/store/apps/details?id=com.microsoft.teams",
+    "genre": "Business"
+  },
+  "com.mirraw.android.sarees": {
+    "title": "Sarees Online Shopping",
+    "icon": "https://wsrv.nl/?url=play-lh.googleusercontent.com/ZyrW9Qj0j8vHkK4FklMQ6DfR_ULL1UiKEn1phqgNgbc7lPY15E3d4U30gV-wm9uEJnU",
+    "storeUrl": "https://play.google.com/store/apps/details?id=com.mirraw.android.sarees",
+    "genre": "Shopping"
+  },
+  "com.mmtv.manoramamax.android": {
+    "title": "manoramaMAX - Malayalam Movies",
+    "icon": "https://wsrv.nl/?url=play-lh.googleusercontent.com/y322LyOKxy8t7GBEE2mS26Da-TZc4OTjspp7ehs7FN-dQb463OP3KkSHqFUH6fK7t5w",
+    "storeUrl": "https://play.google.com/store/apps/details?id=com.mmtv.manoramamax.android",
+    "genre": "Entertainment"
+  },
+  "com.mobiledatalabs.mileiq": {
+    "title": "Mileage Tracker & Log - MileIQ",
+    "icon": "https://wsrv.nl/?url=play-lh.googleusercontent.com/ZTWd490XcBucXNDbhqnhQ47QdixMDyBvVAFzHvw4F9TQna2uBnyrh4JDA5OwbCTY_g",
+    "storeUrl": "https://play.google.com/store/apps/details?id=com.mobiledatalabs.mileiq",
+    "genre": "Finance"
+  },
+  "com.money.on": {
+    "title": "Money18 Real-time Stock Quote",
+    "icon": "https://wsrv.nl/?url=play-lh.googleusercontent.com/GIefLdisU-yhXYq2ErvB0Z8A-Rrq3Wodk-AJw5ZwKvtAYi8uZueDvfH6oLm27jW-9Q",
+    "storeUrl": "https://play.google.com/store/apps/details?id=com.money.on",
+    "genre": "Finance"
+  },
+  "com.mysecondline.app": {
+    "title": "My 2nd Line Text Call Number",
+    "icon": "https://wsrv.nl/?url=play-lh.googleusercontent.com/jLeXloSQcufxb0jGxZPap1qNVoA_cXviinm23FzmAak8kJsw9EYp7qzd3H-5Xy7Z30Q",
+    "storeUrl": "https://play.google.com/store/apps/details?id=com.mysecondline.app",
+    "genre": "Communication"
+  },
+  "com.nordpass.android.app.password.manager": {
+    "title": "NordPass Password Manager",
+    "icon": "https://wsrv.nl/?url=play-lh.googleusercontent.com/x6OzupmCGmpYJFNLB3ZIx5G8ywiRqpaGPR3-XIZ5elEXbd0kMR71jZMOAu6ruYbntWY",
+    "storeUrl": "https://play.google.com/store/apps/details?id=com.nordpass.android.app.password.manager",
+    "genre": "Productivity"
+  },
+  "com.nuazure.bookbuffet": {
+    "title": "Pubu – eBooks Videos Anytime",
+    "icon": "https://wsrv.nl/?url=play-lh.googleusercontent.com/4L8lE2MJm5rhNRc6HSpgtY45wU4gWA3C5Rt_8pZjY4PWHKHHrA_9v6ts4Tj0rvWUZ-s",
+    "storeUrl": "https://play.google.com/store/apps/details?id=com.nuazure.bookbuffet",
+    "genre": "Books & Reference"
+  },
+  "com.olx.southasia": {
+    "title": "OLX: Buy & Sell Near You",
+    "icon": "https://wsrv.nl/?url=play-lh.googleusercontent.com/8CaAD_WCtz_EjeZOEdlWhd410V3cYAJBgYZbEZnRX9s6eTsCPu9NnbLLvUnrD9nkHdM",
+    "storeUrl": "https://play.google.com/store/apps/details?id=com.olx.southasia",
+    "genre": "Shopping"
+  },
+  "com.onedio.androidside": {
+    "title": "Onedio – Content, News, Test",
+    "icon": "https://wsrv.nl/?url=play-lh.googleusercontent.com/uKovCX6Rs3ZDMmYgqfNIYhPBKNIdtZGifNjfZMkd0sVX2CHEux6tqO0E2reQayZ__yg",
+    "storeUrl": "https://play.google.com/store/apps/details?id=com.onedio.androidside",
+    "genre": "News & Magazines"
+  },
+  "com.onshape.app": {
+    "title": "Onshape 3D CAD",
+    "icon": "https://wsrv.nl/?url=play-lh.googleusercontent.com/yAS9WJJnjlCx77RxIvJSssrixhCdUxnBlM3CuPnQpl8QI3Ez19KreBL4xREc1gtmK_Y",
+    "storeUrl": "https://play.google.com/store/apps/details?id=com.onshape.app",
+    "genre": "Productivity"
+  },
+  "com.orange.owtv": {
+    "title": "TV d'Orange • film, streaming",
+    "icon": "https://wsrv.nl/?url=play-lh.googleusercontent.com/2eLZbXsdRnov88GrNjNk_cCcwdKr1zVtVPPNm2DKn9MaylC3TJD4kRZH2NHi0UXieuk",
+    "storeUrl": "https://play.google.com/store/apps/details?id=com.orange.owtv",
+    "genre": "Entertainment"
+  },
+  "com.pepapp": {
+    "title": "Pepapp - Period Tracker",
+    "icon": "https://wsrv.nl/?url=play-lh.googleusercontent.com/H_IWjGiyfBS2DAU3QsCexBfeKHDA_BvEbAO2m4cwcoubHhUVW_1BKdaKEHNtJ3Egzg",
+    "storeUrl": "https://play.google.com/store/apps/details?id=com.pepapp",
+    "genre": "Health & Fitness"
+  },
+  "com.petsmart.consumermobile": {
+    "title": "PetSmart",
+    "icon": "https://wsrv.nl/?url=play-lh.googleusercontent.com/0Eji4STsAW6XXj1goNRdCfdPT_5hhkj6NbY-EdYp9qE5imreVaoqm9KY6kkqn8uDNyeTvsrvrSBoc-Bg8sB6Hg",
+    "storeUrl": "https://play.google.com/store/apps/details?id=com.petsmart.consumermobile",
+    "genre": "Shopping"
+  },
+  "com.plickers.client.android": {
+    "title": "Plickers",
+    "icon": "https://wsrv.nl/?url=play-lh.googleusercontent.com/bOAxOZiVDnGFWLQoJIfd5NKtjZaHXnGoAc3AjRFymybCM5u19bKayIuQjnX6t8apZUI",
+    "storeUrl": "https://play.google.com/store/apps/details?id=com.plickers.client.android",
+    "genre": "Education"
+  },
+  "com.safetyculture.iauditor": {
+    "title": "SafetyCulture (iAuditor)",
+    "icon": "https://wsrv.nl/?url=play-lh.googleusercontent.com/Sqel1WnxWNeLsJgnmvxm-w-P87RPVvJwuqYzS8XtuULJEK_QS99BhYZ8X5VMqNWSF-t0",
+    "storeUrl": "https://play.google.com/store/apps/details?id=com.safetyculture.iauditor",
+    "genre": "Business"
+  },
+  "com.sandrobot.aprovado": {
+    "title": "Aprovado - Study Timer",
+    "icon": "https://wsrv.nl/?url=play-lh.googleusercontent.com/_f8em3Jbp3sfwhpSPvgVONrJdDfXn9IYfFePh0gcb0gMWFhJgsuTjmt2pJS_gAKV4xk",
+    "storeUrl": "https://play.google.com/store/apps/details?id=com.sandrobot.aprovado",
+    "genre": "Education"
+  },
+  "com.savexrising.fbactive": {
+    "title": "FB-ACTIVE",
+    "icon": "https://wsrv.nl/?url=play-lh.googleusercontent.com/gNZpAXbJdwVgcsS2yd5kESrwdM2ZU-Y8-_qgaB66jm28sDBg6Da88SAtfR0Xok4kWXA",
+    "storeUrl": "https://play.google.com/store/apps/details?id=com.savexrising.fbactive",
+    "genre": "Health & Fitness"
+  },
+  "com.sspt.aol": {
+    "title": "Art of Living Meditation, Yoga",
+    "icon": "https://wsrv.nl/?url=play-lh.googleusercontent.com/1TuSeqWP6fquWoe79Xcof9sM8bwUlW4X8fQm5UpNvGwwodnIzrCdtQ6JBcx4BURGnQ",
+    "storeUrl": "https://play.google.com/store/apps/details?id=com.sspt.aol",
+    "genre": "Health & Fitness"
+  },
+  "com.stridehealth.drive": {
+    "title": "Stride: Mileage & Tax Tracker",
+    "icon": "https://wsrv.nl/?url=play-lh.googleusercontent.com/eURLuAoLnjQaFOYTWJRHG_syuJIbV0is1jUtnt4lPdoETWlUCTZ0Htci8OEF6lLG7dg",
+    "storeUrl": "https://play.google.com/store/apps/details?id=com.stridehealth.drive",
+    "genre": "Finance"
+  },
+  "com.surfline.android": {
+    "title": "Surfline: Wave & Surf Reports",
+    "icon": "https://wsrv.nl/?url=play-lh.googleusercontent.com/Z9w-5gdlV8KxEdWwIHcSSp87z02BYoEZMg_HQkd9JFl1PunpTIl0wOcTgGQl-goTsI4",
+    "storeUrl": "https://play.google.com/store/apps/details?id=com.surfline.android",
+    "genre": "Weather"
+  },
+  "com.swingbyswing": {
+    "title": "SwingU: Golf GPS Range Finder",
+    "icon": "https://wsrv.nl/?url=play-lh.googleusercontent.com/jz1nuRe008o512vid84qAQAajgGiakXKKhDBpjowFv1j2zAFkJzNnuHdMTFvoNlTsHY",
+    "storeUrl": "https://play.google.com/store/apps/details?id=com.swingbyswing",
+    "genre": "Sports"
+  },
+  "com.topstep.dbt": {
+    "title": "GOBOULT Track",
+    "icon": "https://wsrv.nl/?url=play-lh.googleusercontent.com/hgQ2g9qnl1c6PCmxt2WdOiEI1AFeJExIVPcq_whlgeYrjWnAuFOeH-nPY3wzccCmCCCMyGSPgqYmLFeJf_s1cho",
+    "storeUrl": "https://play.google.com/store/apps/details?id=com.topstep.dbt",
+    "genre": "Health & Fitness"
+  },
+  "com.viamichelin.android.gm21": {
+    "title": "The MICHELIN Guide",
+    "icon": "https://wsrv.nl/?url=play-lh.googleusercontent.com/HKaBcmGIg7XPRVY1XBZvJpINAGGTOojmUV0f8mbuWt-yu-igaJXOmY9tGbzJTtqpIEY",
+    "storeUrl": "https://play.google.com/store/apps/details?id=com.viamichelin.android.gm21",
+    "genre": "Lifestyle"
+  },
+  "com.viberse.www": {
+    "title": "Viberse",
+    "icon": "https://wsrv.nl/?url=play-lh.googleusercontent.com/1X0ZU3nfbhc2lJ8Qd-Mki9b5gQXxXdBimpt3zh1rLS8D6Qm5Zmv951gtxiIjmLZSA90",
+    "storeUrl": "https://play.google.com/store/apps/details?id=com.viberse.www",
+    "genre": "Social"
+  },
+  "com.viva.vivaone": {
+    "title": "Viva One",
+    "icon": "https://wsrv.nl/?url=play-lh.googleusercontent.com/L_91b9_-4xDNFK7BVHkKYY_yuLjV5WEmdSiNzf74PKXehRiH_V9E2P44-_IQqqH0MQkv",
+    "storeUrl": "https://play.google.com/store/apps/details?id=com.viva.vivaone",
+    "genre": "Entertainment"
+  },
+  "com.yog4lyf.beginneryoga": {
+    "title": "Yog4Lyf: PCOD & Fertility Yoga",
+    "icon": "https://wsrv.nl/?url=play-lh.googleusercontent.com/nSf0dfkX5gGMrlgscMlFWeYEWPLJ6_EYTkEqxvvTkD0DLos7Z-p5AhDiO-PLXrLZVF4",
+    "storeUrl": "https://play.google.com/store/apps/details?id=com.yog4lyf.beginneryoga",
+    "genre": "Health & Fitness"
+  },
+  "de.metro.alex.customer.digitalcard.metro": {
+    "title": "METRO Companion",
+    "icon": "https://wsrv.nl/?url=play-lh.googleusercontent.com/F4fnHDzUhxJAjNJ3XEXW0tT2Usx9iLuk1EekIa4kw3ZzUKLSU8o-TZTBCsAMQAZBuw",
+    "storeUrl": "https://play.google.com/store/apps/details?id=de.metro.alex.customer.digitalcard.metro",
+    "genre": "Business"
+  },
+  "es.inmovens.badi": {
+    "title": "Badi – Rooms & Flats for rent",
+    "icon": "https://wsrv.nl/?url=play-lh.googleusercontent.com/x4yJS0GpeHwvMEeyXJbAk17iKoQsGWP_aojEVj650wN3X0Gkd_rkkq_yb6SsqWMpmRjP",
+    "storeUrl": "https://play.google.com/store/apps/details?id=es.inmovens.badi",
+    "genre": "House & Home"
+  },
+  "flipboard.app": {
+    "title": "Flipboard:Your Social Magazine",
+    "icon": "https://wsrv.nl/?url=play-lh.googleusercontent.com/Z5WroTW4KmTB3mvUhZMLwgFD2VymNypnEVVxoueXPPCKEFrnUAiZVl0684t1RFEOPqzB",
+    "storeUrl": "https://play.google.com/store/apps/details?id=flipboard.app",
+    "genre": "News & Magazines"
+  },
+  "lequipe.fr": {
+    "title": "L’ÉQUIPE - actu, score, match",
+    "icon": "https://wsrv.nl/?url=play-lh.googleusercontent.com/EdKCxuKgdzJGciT3IuDmEGQkC9_HLj2RbfN-yco_andKnOnHwPsS9FqsKmXcv0CW8mc",
+    "storeUrl": "https://play.google.com/store/apps/details?id=lequipe.fr",
+    "genre": "News & Magazines"
+  },
+  "net.dotpicko.dotpict": {
+    "title": "dotpict  Easy to draw pixelart",
+    "icon": "https://wsrv.nl/?url=play-lh.googleusercontent.com/MUNvXxhbXw2LREtX23UcVR3wOZ5aWyY78vhdoCcK589DvdXwUNYTZlbVGBjB3pQCXr0",
+    "storeUrl": "https://play.google.com/store/apps/details?id=net.dotpicko.dotpict",
+    "genre": "Entertainment"
+  },
+  "org.owline.kasirpintarpro": {
+    "title": "Kasir Pintar® Pro",
+    "icon": "https://wsrv.nl/?url=play-lh.googleusercontent.com/4sTz3tEA72HlnYeQ-_vwoUZo-Fjl58ta8kLaof4UCgB-bQhPK2DnZGYWun5xtQWH0vYJkNkQW3KgK-VxxYCFyA",
+    "storeUrl": "https://play.google.com/store/apps/details?id=org.owline.kasirpintarpro",
+    "genre": "Business"
+  },
+  "ru.alexandermalikov.protectednotes": {
+    "title": "Private Notepad - safe notes",
+    "icon": "https://wsrv.nl/?url=play-lh.googleusercontent.com/H1Nf5lGvUTbEGGja1RnXusbjYy7XRN3uwi_MDvL57RvwSMy3eK6plIxSp8n8idY62REL",
+    "storeUrl": "https://play.google.com/store/apps/details?id=ru.alexandermalikov.protectednotes",
+    "genre": "Productivity"
+  },
+  "ru.litres.android.readfree": {
+    "title": "Читай — Книги онлайн, читалка",
+    "icon": "https://wsrv.nl/?url=play-lh.googleusercontent.com/dj2JhPKOCtrRr3M3G-7Jgt9BlMpfOqDTEaLASXTX6oq3Vkq_vO-cfu1Ir9GW6ubK-QGU",
+    "storeUrl": "https://play.google.com/store/apps/details?id=ru.litres.android.readfree",
+    "genre": "Books & Reference"
+  },
+  "ru.wz.android": {
+    "title": "Workzilla",
+    "icon": "https://wsrv.nl/?url=play-lh.googleusercontent.com/gMXDCdJltstuSWKW4oqUSGCMxSa-B2c9l3BabJzCJKIXmRH2_MJBMtJA__xX7hQ7g8dD",
+    "storeUrl": "https://play.google.com/store/apps/details?id=ru.wz.android",
+    "genre": "Business"
+  },
+  "to.tawk.android": {
+    "title": "tawk.to",
+    "icon": "https://wsrv.nl/?url=play-lh.googleusercontent.com/Tem_5E3vdZLnozTfCfTY46yVPMSTCVTkIyge9K8ZkSXvsHVNFJf_EnSOAMfnlHsuLA",
+    "storeUrl": "https://play.google.com/store/apps/details?id=to.tawk.android",
+    "genre": "Business"
+  },
+  "com.hammersecurity": {
+    "title": "IMEI tracker find my device",
+    "icon": "https://wsrv.nl/?url=play-lh.googleusercontent.com/u2-QVucA94bJsYFRsqSK7gwkj0YSgkGjuPPC7lbI0t3rxRotNup0d1fZ9uf2pjq76C0",
+    "storeUrl": "https://play.google.com/store/apps/details?id=com.hammersecurity",
+    "genre": "Tools"
+  },
+  "com.hole19golf.hole19.beta": {
+    "title": "Hole19 Golf GPS & Range Finder",
+    "icon": "https://wsrv.nl/?url=play-lh.googleusercontent.com/psKlHMeSpk2PkJ-9_ULl5_NbVMkeDD8bL4oHP9Ls5yMCdL4GymjxVXdsPYWmDVQCfrBE",
+    "storeUrl": "https://play.google.com/store/apps/details?id=com.hole19golf.hole19.beta",
+    "genre": "Sports"
+  },
+  "com.hotelscombined.mobile": {
+    "title": "HotelsCombined - Travel Deals",
+    "icon": "https://wsrv.nl/?url=play-lh.googleusercontent.com/hu8pAjI2z_3ubUyPPVUa71P3ubyKYu7Wf3unG6n8QYpVgd-xG1m_zEM6kB1a1nPmac8",
+    "storeUrl": "https://play.google.com/store/apps/details?id=com.hotelscombined.mobile",
+    "genre": "Travel & Local"
+  },
+  "com.keralamatrimony": {
+    "title": "Kerala Matrimony®-Marriage App",
+    "icon": "https://wsrv.nl/?url=play-lh.googleusercontent.com/N21ihJxv1jtAtAPMqpZgXReZyxfd6unHhcxO_AF5qP5InKOHcKaro_vKy5G15WpHfbNs",
+    "storeUrl": "https://play.google.com/store/apps/details?id=com.keralamatrimony",
+    "genre": "Social"
+  },
+  "com.manomano": {
+    "title": "ManoMano - DIY and Garden",
+    "icon": "https://wsrv.nl/?url=play-lh.googleusercontent.com/iKqWZIliUM8SnO6kfssl-pyn_R90PrFNm2K891Nr73Ie6TkKCan7xdqEh_FWBZMS5kk",
+    "storeUrl": "https://play.google.com/store/apps/details?id=com.manomano",
+    "genre": "Shopping"
+  },
+  "com.microsoft.planner": {
+    "title": "Microsoft Planner",
+    "icon": "https://wsrv.nl/?url=play-lh.googleusercontent.com/JDBHI4PaLQcr5l3KVH5ulRfTrRzDwcH3oqPzIwbbdB-O0YVSad__C6989EqY2oikgaM",
+    "storeUrl": "https://play.google.com/store/apps/details?id=com.microsoft.planner",
+    "genre": "Productivity"
+  },
+  "com.mubi": {
+    "title": "MUBI: Curated Cinema",
+    "icon": "https://wsrv.nl/?url=play-lh.googleusercontent.com/JsBCte7adR00AAH2BuBA7uFMB2QfDgfprXMTiT4SPjA7Nk6GwpNjNSpZtGmdXfXKbw",
+    "storeUrl": "https://play.google.com/store/apps/details?id=com.mubi",
+    "genre": "Entertainment"
+  },
+  "com.project.vivareal": {
+    "title": "Viva Real Imóveis",
+    "icon": "https://wsrv.nl/?url=play-lh.googleusercontent.com/N1F7z_SPjKwzM8_kFol4gV-QkKQdbVncWHNCrGEF6vtn6AOeNMcWg9QnNIM79IMH96_k",
+    "storeUrl": "https://play.google.com/store/apps/details?id=com.project.vivareal",
+    "genre": "House & Home"
+  },
+  "com.selabs.speak": {
+    "title": "Speak: Language Learning",
+    "icon": "https://wsrv.nl/?url=play-lh.googleusercontent.com/xfWPV6nDpeePC00uFWxHWRVAdsDE7u-xSMHxYAKNl1GgJBgxDkM-soj4b3HioWVDvw",
+    "storeUrl": "https://play.google.com/store/apps/details?id=com.selabs.speak",
+    "genre": "Education"
+  },
+  "com.telugumatrimony": {
+    "title": "Telugu Matrimony®: Shaadi App",
+    "icon": "https://wsrv.nl/?url=play-lh.googleusercontent.com/_WtjprU4iSn_lk8ZxXUy42qvVVLf7PZ1saFaXbfj-3zFvMAAN6HYXXp13dxI3iIiiQ",
+    "storeUrl": "https://play.google.com/store/apps/details?id=com.telugumatrimony",
+    "genre": "Social"
+  },
+  "com.trulia.android": {
+    "title": "Trulia: Homes For Sale & Rent",
+    "icon": "https://wsrv.nl/?url=play-lh.googleusercontent.com/8oKuuksma5EmQrsvWRMzzznaVOCIGyBsNaZ53YozK6RXCuLMmbjBQmAyAK2HF-2BxZE",
+    "storeUrl": "https://play.google.com/store/apps/details?id=com.trulia.android",
+    "genre": "House & Home"
+  },
+  "org.speedspot.speedspotspeedtest": {
+    "title": "Simple Speedcheck",
+    "icon": "https://wsrv.nl/?url=play-lh.googleusercontent.com/1ADDkre-_x2ubRwPrTfj_S_iFdUiblnFn_dksnH3vaAnKmLL1AjESswsZzPG0kjJnbPUrug4NYHS8z7G5jd3Og",
+    "storeUrl": "https://play.google.com/store/apps/details?id=org.speedspot.speedspotspeedtest",
+    "genre": "Tools"
+  },
+  "pl.modivo.modivoapp": {
+    "title": "MODIVO - Fashion store online",
+    "icon": "https://wsrv.nl/?url=play-lh.googleusercontent.com/B0DzQyWu71Puh2goh6oNC-P8b8tRvFzS2NjW_ATK2QjKo19Gv1Top4dffHGDTIi5Jg",
+    "storeUrl": "https://play.google.com/store/apps/details?id=pl.modivo.modivoapp",
+    "genre": "Shopping"
+  },
+  "ru.superjob.client.android": {
+    "title": "SuperJob: работа и вакансии",
+    "icon": "https://wsrv.nl/?url=play-lh.googleusercontent.com/OA6zgMGpRM-BHSzzuEwtdK2kqmZzY0nVGtgp0a43TOm7p0m7Ov5FC83tyt0YsbaHsg",
+    "storeUrl": "https://play.google.com/store/apps/details?id=ru.superjob.client.android",
+    "genre": "Business"
+  },
+  "tr.com.turkcell.akillidepo": {
+    "title": "lifebox",
+    "icon": "https://wsrv.nl/?url=play-lh.googleusercontent.com/mNN2_1-uHm5qXovv8LXx1tR6nF_RfZko-KegA6TksUDSqVuR-9_qteyyzF24fnE9RPU",
+    "storeUrl": "https://play.google.com/store/apps/details?id=tr.com.turkcell.akillidepo",
+    "genre": "Productivity"
+  },
+  "com.hv.replaio": {
+    "title": "Replaio Radio",
+    "icon": "https://wsrv.nl/?url=play-lh.googleusercontent.com/HMPwgvNlLbM5yLf02oyGbpF0CZoEAhO0L7maEAZsn52a9meQAz4x8UK13uC3lE9aDCA",
+    "storeUrl": "https://play.google.com/store/apps/details?id=com.hv.replaio",
+    "genre": "Music & Audio"
+  },
+  "org.brilliant.android": {
+    "title": "Brilliant: Learn by doing",
+    "icon": "https://wsrv.nl/?url=play-lh.googleusercontent.com/EOWyRg45OHCqaV_T-vjo9NmmZCyPdeuxYrE1Vqpjk65gXQlxeEq3ZZRzRHaFhPKdB_m4K1nMciC-WKoyJ0v2W8U",
+    "storeUrl": "https://play.google.com/store/apps/details?id=org.brilliant.android",
+    "genre": "Education"
+  },
+  "br.com.fitastic.appaluno": {
+    "title": "Next Fit",
+    "icon": "https://wsrv.nl/?url=play-lh.googleusercontent.com/jum51Pz0-xs3Fsz8c6i25EzkQ1M5VyjkCcYR2Wkiem3X-8hWRMoI_vgHmUicmv1iQPw",
+    "storeUrl": "https://play.google.com/store/apps/details?id=br.com.fitastic.appaluno",
+    "genre": "Health & Fitness"
+  },
+  "com.commas.client": {
+    "title": "MaintainX Work Order CMMS",
+    "icon": "https://wsrv.nl/?url=play-lh.googleusercontent.com/ver9_e6jiwPIoPFd1q11I8eSdotD1itvZJyyWwx1O62NEGeFgKoFXXS6mhHBp-IT_mE",
+    "storeUrl": "https://play.google.com/store/apps/details?id=com.commas.client",
+    "genre": "Productivity"
+  },
+  "com.eventbrite.organizer": {
+    "title": "Eventbrite Organizer",
+    "icon": "https://wsrv.nl/?url=play-lh.googleusercontent.com/ft59TOjzLpQLjJmfhX12zelFAnCMqDSvz3cyOCzV0X7MXlP8E9MNfoY1eutVzQCqw2o",
+    "storeUrl": "https://play.google.com/store/apps/details?id=com.eventbrite.organizer",
+    "genre": "Business"
+  },
+  "com.meditationmoments.meditationmoments": {
+    "title": "Meditation Moments",
+    "icon": "https://wsrv.nl/?url=play-lh.googleusercontent.com/1Zip6y-qc3ydnLX-zV8wyzGZ-7_JxWDzRPKQWiY5p6nXdRWlRWJTZkX5t7pAqu369Hs",
+    "storeUrl": "https://play.google.com/store/apps/details?id=com.meditationmoments.meditationmoments",
+    "genre": "Health & Fitness"
+  },
+  "com.orange.mysosh": {
+    "title": "MySosh France",
+    "icon": "https://wsrv.nl/?url=play-lh.googleusercontent.com/l7pEjd2g_rm7UrHNiUq-2bsjoCXh-6etubuIjWhbzmvzyEoayz1PEubIlUApUy-l8-76",
+    "storeUrl": "https://play.google.com/store/apps/details?id=com.orange.mysosh",
+    "genre": "Communication"
+  },
+  "com.runbuddy.prod": {
+    "title": "Runna: Running Plans & Coach",
+    "icon": "https://wsrv.nl/?url=play-lh.googleusercontent.com/NNuHUeaxbDmyqZRWAao-iE5kgqE-NSr-v_RxJ15vzmdqTQrUuMwFJl_TOGqRB5h_kRHqA63Kc6uZ25rDvMYxXA",
+    "storeUrl": "https://play.google.com/store/apps/details?id=com.runbuddy.prod",
+    "genre": "Health & Fitness"
+  },
+  "com.thecut.mobile.android.thecut": {
+    "title": "theCut: Find & Book Barbers",
+    "icon": "https://wsrv.nl/?url=play-lh.googleusercontent.com/uXOT6OKhxs5vKPslp-FewJoiHjdAv_OHaDq_Bv3f_5980HQ6UiNys8Q2G5EHneQc7w",
+    "storeUrl": "https://play.google.com/store/apps/details?id=com.thecut.mobile.android.thecut",
+    "genre": "Lifestyle"
+  },
+  "com.transsion.oraimohealth": {
+    "title": "oraimo health",
+    "icon": "https://wsrv.nl/?url=play-lh.googleusercontent.com/0QdZpbTLS4mTXTKU6EhMItK1mEy0zs1iIt1spXMvXnU-z1QbOXJ1Wan2BtbXtBFXng",
+    "storeUrl": "https://play.google.com/store/apps/details?id=com.transsion.oraimohealth",
+    "genre": "Health & Fitness"
+  },
+  "com.travelzoo.android": {
+    "title": "Travelzoo",
+    "icon": "https://wsrv.nl/?url=play-lh.googleusercontent.com/cO8QP8K7r5nYd6dAha5G0VZgjzpjgCcHF6U_fU3qO3EXuk9Ur00GmFYp6cqXvjYc6RQ",
+    "storeUrl": "https://play.google.com/store/apps/details?id=com.travelzoo.android",
+    "genre": "Travel & Local"
+  },
+  "com.vikatanapp": {
+    "title": "Vikatan: Tamil News & Magazine",
+    "icon": "https://wsrv.nl/?url=play-lh.googleusercontent.com/gqDFuIkRfDmVtEX2HsLenUiEplYlgP-c7kNIoifNOvxTe-VE8El04uz4gtkxDe2Q9ajieY4BMS-bN0LFY_VF",
+    "storeUrl": "https://play.google.com/store/apps/details?id=com.vikatanapp",
+    "genre": "News & Magazines"
+  },
+  "de.buhl.steuerphone": {
+    "title": "WISO Steuer - Tax Declaration",
+    "icon": "https://wsrv.nl/?url=play-lh.googleusercontent.com/1JFncNS9bACjRrjIx_V3yOwQO5OlfUOhVfc0i97Y457TAK_B8SKAYlaDC1H1aGwTWpp7ZDQKBAS9shJbWFXX0is",
+    "storeUrl": "https://play.google.com/store/apps/details?id=de.buhl.steuerphone",
+    "genre": "Finance"
+  },
+  "io.wylr.joko": {
+    "title": "Joko | Cash back & coupons",
+    "icon": "https://wsrv.nl/?url=play-lh.googleusercontent.com/8q8FipZh6aK9npf8b8umD-fUJ3P7y2uBegk1NgbrJBMhlSmVNuHAjcet5ICVm74N4g",
+    "storeUrl": "https://play.google.com/store/apps/details?id=io.wylr.joko",
+    "genre": "Shopping"
+  },
+  "md.your": {
+    "title": "Health Tracker: Healthily",
+    "icon": "https://wsrv.nl/?url=play-lh.googleusercontent.com/qgaxfSZ1wh5WD1t0m5e8Qo-dosg7nWGndxBqqY5EjYs82B2S-KSi8CZF1uUZ89cZXCA",
+    "storeUrl": "https://play.google.com/store/apps/details?id=md.your",
+    "genre": "Health & Fitness"
+  },
+  "nl.vi": {
+    "title": "VI | Voetbal International",
+    "icon": "https://wsrv.nl/?url=play-lh.googleusercontent.com/VyQCcf5Gr0foldIQ1Rf9aM9j9mwS8fbYNEA9ZK5VIgan-ppBGmbUJLa2EdOJ2lCOLA",
+    "storeUrl": "https://play.google.com/store/apps/details?id=nl.vi",
+    "genre": "Sports"
+  },
+  "za.co.pnet.andr": {
+    "title": "Pnet - Job Search App in SA",
+    "icon": "https://wsrv.nl/?url=play-lh.googleusercontent.com/u4RHwKNq-h_kfo97qrYBiCgA2Q8VnWiweohcty7nVOlLpu3hFIsLvpK5tWmGSMuV8eM",
+    "storeUrl": "https://play.google.com/store/apps/details?id=za.co.pnet.andr",
+    "genre": "Business"
+  },
+  "com.manomano.pro": {
+    "title": "ManoManoPro - Pro material",
+    "icon": "https://wsrv.nl/?url=play-lh.googleusercontent.com/Q6PTX6atIw8Gf6Z7iUgmI-yxrXNMeWgApo4Nm0n-ZOA2ufLBth0XOnkAa6uxdD02Lg",
+    "storeUrl": "https://play.google.com/store/apps/details?id=com.manomano.pro",
+    "genre": "Shopping"
+  },
+  "com.remind101": {
+    "title": "Remind: School Communication",
+    "icon": "https://wsrv.nl/?url=play-lh.googleusercontent.com/O8A0yONWSafn8LIYROmP9tjTV2hptlIkUhqZOkEK7Z9XePXIttJEaRfCbcFtnzrICbg",
+    "storeUrl": "https://play.google.com/store/apps/details?id=com.remind101",
+    "genre": "Education"
+  },
+  "com.clevguard.kidsguardpro.parent": {
+    "title": "KidsGuard Pro-Phone Monitoring",
+    "icon": "https://wsrv.nl/?url=play-lh.googleusercontent.com/fz18LK3lpvEQvCrD36GHHwt-7kosC0lRLHfP-UuliHw9A1C2jBblH1mrkQCg0Qml88Fm",
+    "storeUrl": "https://play.google.com/store/apps/details?id=com.clevguard.kidsguardpro.parent",
+    "genre": "Parenting"
+  },
+  "com.getepic.Epic": {
+    "title": "Epic: Kids' Books & Reading",
+    "icon": "https://wsrv.nl/?url=play-lh.googleusercontent.com/sk6Aa-h578gTTNLynITakkAh1g7yZDQ6CppwPCSWjvz7MXYsCeLZFl9BWqOJMKxR_rr_YnVlV071WmvLTyOj",
+    "storeUrl": "https://play.google.com/store/apps/details?id=com.getepic.Epic",
+    "genre": "Education"
+  },
+  "com.shopclues": {
+    "title": "ShopClues",
+    "icon": "https://wsrv.nl/?url=play-lh.googleusercontent.com/0k5Yp50vAlOaeGxhHB-gQndnBm_47SKBPhp1nLVZBJGfwgp37JGLh94_vCnHcinnKQ",
+    "storeUrl": "https://play.google.com/store/apps/details?id=com.shopclues",
+    "genre": "Shopping"
+  },
+  "com.walmart.mg": {
+    "title": "Walmart - Walmart Express - MX",
+    "icon": "https://wsrv.nl/?url=play-lh.googleusercontent.com/3K3ae3XvcNFzEIwmswGFZNSWiu0c9_4zbPWvmXvht_7ltE5uM_IWG1WnWuH4JPaAyjfdDKlLX45mqKTnFmCW8Q",
+    "storeUrl": "https://play.google.com/store/apps/details?id=com.walmart.mg",
+    "genre": "Shopping"
+  },
+  "com.weightwatchers.mobile": {
+    "title": "Weight Watchers Program",
+    "icon": "https://wsrv.nl/?url=play-lh.googleusercontent.com/kZ83YH4bsugJR_1F5zQgG9t6IOTWuYkO-Z92Q11KLM75wPNFzfjWJeH1VHX61FARnGM",
+    "storeUrl": "https://play.google.com/store/apps/details?id=com.weightwatchers.mobile",
+    "genre": "Health & Fitness"
+  },
+  "com.etekcity.vesyncplatform": {
+    "title": "VeSync",
+    "icon": "https://wsrv.nl/?url=play-lh.googleusercontent.com/eW838hAq8Ixed-6kcrPsq48Q9jF_YR1-UZ5RVZ1hOdA7v5WNHdLa0rL8Jq4JNlEESg",
+    "storeUrl": "https://play.google.com/store/apps/details?id=com.etekcity.vesyncplatform",
+    "genre": "Lifestyle"
+  },
+  "com.riflexo.tradeinterceptormobile": {
+    "title": "ThinkTrader",
+    "icon": "https://wsrv.nl/?url=play-lh.googleusercontent.com/cg1aqkrsSZEhx_4LcSDt3HgDmUzd6-wpiX4nQJmsKRaRgqW4rYYxCAnqynr5Ig5FTg",
+    "storeUrl": "https://play.google.com/store/apps/details?id=com.riflexo.tradeinterceptormobile",
+    "genre": "Finance"
+  },
+  "com.mo2o.alsa": {
+    "title": "Alsa: Buy coach tickets",
+    "icon": "https://wsrv.nl/?url=play-lh.googleusercontent.com/QGWVVq2XdDt3oDnhT9oy47Ivan3a1Q4DEmyuWg9Y6w_p8r8n3kZ3xOek3l4eJ7rkYjw",
+    "storeUrl": "https://play.google.com/store/apps/details?id=com.mo2o.alsa",
+    "genre": "Travel & Local"
+  },
+  "ru.litres.android.audio": {
+    "title": "Listen",
+    "icon": "https://wsrv.nl/?url=play-lh.googleusercontent.com/wPaSfuUg7UnwKjOohdKRIaUJEKF2ODkAnCM0PLTp1combqWiV5GkvmQpatcQdjIC-tc",
+    "storeUrl": "https://play.google.com/store/apps/details?id=ru.litres.android.audio",
+    "genre": "Books & Reference"
+  },
+  "com.hubspot.android": {
+    "title": "HubSpot",
+    "icon": "https://wsrv.nl/?url=play-lh.googleusercontent.com/4ciMOQ0XcqbChkij9FV1HPShKHfCJwm5Ph5fypIG6veCOyAvFUmk7PCZgso_ub8nLw",
+    "storeUrl": "https://play.google.com/store/apps/details?id=com.hubspot.android",
+    "genre": "Business"
+  },
+  "com.disney.d23fanclub_goo": {
+    "title": "Disney D23",
+    "icon": "https://wsrv.nl/?url=play-lh.googleusercontent.com/XbXM1CU9DIttLeGvLxy-ye2SOavwwtJ64Ni2yLt5Q9dRGxytNReZckWLTRYMKo0I3A0",
+    "storeUrl": "https://play.google.com/store/apps/details?id=com.disney.d23fanclub_goo",
+    "genre": "Entertainment"
+  },
+  "app.hallow.android": {
+    "title": "Hallow: Prayer & Meditation",
+    "icon": "https://wsrv.nl/?url=play-lh.googleusercontent.com/VOeyo7c0lPpEWqRSTEkzbtfjTnnX58E2VKE8hLTuSXNDxKYWsSN8-GuRZ-qPU2ZMh7U",
+    "storeUrl": "https://play.google.com/store/apps/details?id=app.hallow.android",
+    "genre": "Books & Reference"
+  },
+  "app.mobile.kiwify": {
+    "title": "Kiwify Cursos",
+    "icon": "https://wsrv.nl/?url=play-lh.googleusercontent.com/VJOW3rillBsN_OOH-U7DHesvzjinqNNceRBeCFpzXa7rOahD5LUb4YAhV7QQvwzFYgs",
+    "storeUrl": "https://play.google.com/store/apps/details?id=app.mobile.kiwify",
+    "genre": "Business"
+  },
+  "br.com.carrefour": {
+    "title": "Carrefour: Shopping e Mercado",
+    "icon": "https://wsrv.nl/?url=play-lh.googleusercontent.com/UpScu5L9Fx8snIaaBypymIbTZGcZvf_ooXWA7W2u-9gi7GAl7qLBa8ZTKNWAriH3hwU",
+    "storeUrl": "https://play.google.com/store/apps/details?id=br.com.carrefour",
+    "genre": "Shopping"
+  },
+  "cdff.mobileapp": {
+    "title": "CDFF:  Christian Dating App",
+    "icon": "https://wsrv.nl/?url=play-lh.googleusercontent.com/SRBI19Pf5Tgs82oCeVREkMrZUb4uASQ--Kt6X-5WgAt6UrSxpQnDLdxoPGLaytx2VQ",
+    "storeUrl": "https://play.google.com/store/apps/details?id=cdff.mobileapp",
+    "genre": "Dating"
+  },
+  "com.ak.app.firehouse.activity": {
+    "title": "Firehouse Subs",
+    "icon": "https://wsrv.nl/?url=play-lh.googleusercontent.com/hQtC-zviv3o-aqIm98yc1rJbECMbN-vswVNbl1qFElHvV46KVKN7XLNWidSfXRdCYz67",
+    "storeUrl": "https://play.google.com/store/apps/details?id=com.ak.app.firehouse.activity",
+    "genre": "Food & Drink"
+  },
+  "com.algotechstudiuo.gamesa": {
+    "title": "San Andreas Cheats Master",
+    "icon": "https://wsrv.nl/?url=play-lh.googleusercontent.com/3R0RYV76m0GJLyc17_pIcJszXXYTSbm6KwPdhwTQfz88BdkILCczKeD-SZcpDXw7BJo",
+    "storeUrl": "https://play.google.com/store/apps/details?id=com.algotechstudiuo.gamesa",
+    "genre": "Tools"
+  },
+  "com.chatous.chatous": {
+    "title": "Chatous",
+    "icon": "https://wsrv.nl/?url=play-lh.googleusercontent.com/leJzutO9qHrsfiR-mckcISq6vX71D-LmTBOjBZIa--hBXQeSalkteV4UOm45Yt7A-w",
+    "storeUrl": "https://play.google.com/store/apps/details?id=com.chatous.chatous",
+    "genre": "Social"
+  },
+  "com.divorceekarima.dating": {
+    "title": "Divorced Dating",
+    "icon": "https://wsrv.nl/?url=play-lh.googleusercontent.com/mxhNTv6xOn7doPe_BTfSbNYQbAvaFyWnl0O01SO9IgvwjUcvGtnjxYQW-UgYZ_l4NVA",
+    "storeUrl": "https://play.google.com/store/apps/details?id=com.divorceekarima.dating",
+    "genre": "Dating"
+  },
+  "com.dylvian.mango.activities": {
+    "title": "MANGO - Online fashion",
+    "icon": "https://wsrv.nl/?url=play-lh.googleusercontent.com/SH6_nLzLaBJ79cSaFqOeURB8CPXLZ1pdgj9bSkClUFoUmHnnOCbcphupgWh_bfH4fw",
+    "storeUrl": "https://play.google.com/store/apps/details?id=com.dylvian.mango.activities",
+    "genre": "Shopping"
+  },
+  "com.freshersworld.jobs": {
+    "title": "Freshersworld Jobs",
+    "icon": "https://wsrv.nl/?url=play-lh.googleusercontent.com/LMmk-Ok2vQ_mU3ELugWIUSaIs6BWUm7YSWMmhf9HLMnSshrWl89nEFO7EKiCgMydn7A",
+    "storeUrl": "https://play.google.com/store/apps/details?id=com.freshersworld.jobs",
+    "genre": "Education"
+  },
+  "com.fta.rctitv": {
+    "title": "RCTI+ Superapp",
+    "icon": "https://wsrv.nl/?url=play-lh.googleusercontent.com/eAsbzDoOkCwYJU1i40cM7-i7h9YrMTSg5KEB3ZUJQ43IrwH3zsqb9JjtiOdXUx14mQ",
+    "storeUrl": "https://play.google.com/store/apps/details?id=com.fta.rctitv",
+    "genre": "Entertainment"
+  },
+  "com.geozilla.family": {
+    "title": "Geozilla - Family GPS Locator",
+    "icon": "https://wsrv.nl/?url=play-lh.googleusercontent.com/XcY5Cd61lYQWVl0vejpiz8AgdqYmt4CH-9krQgwP8dhdoIrqOOpKxghmGKdnyCBe4m5X",
+    "storeUrl": "https://play.google.com/store/apps/details?id=com.geozilla.family",
+    "genre": "Lifestyle"
+  },
+  "com.gregacucnik.fishingpoints": {
+    "title": "Fishing Points - Fishing App",
+    "icon": "https://wsrv.nl/?url=play-lh.googleusercontent.com/yw8RlFdVEqgajGxn0IhRZE3MYSnL1FbXtmn5FJY3-XcFr_vfat1UUPIWJJG5MqjioGY",
+    "storeUrl": "https://play.google.com/store/apps/details?id=com.gregacucnik.fishingpoints",
+    "genre": "Sports"
+  },
+  "com.invaderscorp.polagram": {
+    "title": "Lalalab - Photo printing",
+    "icon": "https://wsrv.nl/?url=play-lh.googleusercontent.com/LKanViElnTNSZ8wI0-vHuQNlvlfs9x-V2WQdXUUWG1YHQG5WDeJvPsrZz64VLPpY7HKbIZ0OJOkEDlvWpILq5xc",
+    "storeUrl": "https://play.google.com/store/apps/details?id=com.invaderscorp.polagram",
+    "genre": "Photography"
+  },
+  "com.joinhandshake.student": {
+    "title": "Handshake Jobs & New Careers",
+    "icon": "https://wsrv.nl/?url=play-lh.googleusercontent.com/0fvQuOYITqCNi9cDAUx8LL-_WPOUhwKR8APSMONlhm41jW-TQ0APHNXPuNELE-RblQ",
+    "storeUrl": "https://play.google.com/store/apps/details?id=com.joinhandshake.student",
+    "genre": "Business"
+  },
+  "com.kayak.android": {
+    "title": "KAYAK: Flights, Hotels & Cars",
+    "icon": "https://wsrv.nl/?url=play-lh.googleusercontent.com/os2nMGSSawnCl1UOcgmggZ_Vbbv4-xzw--kaYW6iFs6gj8AEAdsgIrZS8do4ibTQVpY",
+    "storeUrl": "https://play.google.com/store/apps/details?id=com.kayak.android",
+    "genre": "Travel & Local"
+  },
+  "com.linguist": {
+    "title": "LingQ - Language Learning",
+    "icon": "https://wsrv.nl/?url=play-lh.googleusercontent.com/i7YP5n5DwBfldL74Zj0oGC4pxKy5a2Z39sOKlbJJrMPLqleJwoiC-Xsak-w_ymQ97Q",
+    "storeUrl": "https://play.google.com/store/apps/details?id=com.linguist",
+    "genre": "Education"
+  },
+  "com.lunarlabsoftware.grouploop": {
+    "title": "Bandpass",
+    "icon": "https://wsrv.nl/?url=play-lh.googleusercontent.com/QNSgY4dHmciGim_b_ueAQJ-Cp67evo_6vuDC4wRDa4otqH4Y3PPoliiNGe3QEczCKQ",
+    "storeUrl": "https://play.google.com/store/apps/details?id=com.lunarlabsoftware.grouploop",
+    "genre": "Music & Audio"
+  },
+  "com.mobvoi.companion.aw": {
+    "title": "Mobvoi (formerly TicWatch)",
+    "icon": "https://wsrv.nl/?url=play-lh.googleusercontent.com/tRzZb0KZux8SEtWQk25-slVEfwJAkjoSOg2EVz9WudlVyh8veZMxMQG1UEbZv_z1uPw",
+    "storeUrl": "https://play.google.com/store/apps/details?id=com.mobvoi.companion.aw",
+    "genre": "Lifestyle"
+  },
+  "com.mosalingua.esfree": {
+    "title": "Learn Spanish Fast: Course",
+    "icon": "https://wsrv.nl/?url=play-lh.googleusercontent.com/p7gq0-MAbm0YaqUU51ZFLWxwszCto3-XBCZTCQwTgMP4apZTUY3Ge5Pu9w0o6DdYbrQ",
+    "storeUrl": "https://play.google.com/store/apps/details?id=com.mosalingua.esfree",
+    "genre": "Education"
+  },
+  "com.mygate.user": {
+    "title": "mygate",
+    "icon": "https://wsrv.nl/?url=play-lh.googleusercontent.com/OXXU6THw0fEjD2l0xSH9elRuoUaG68bOR_0rJ-tO31NQc-NH8T4wxtdpLf8rAH0jrmpr1V62g5l-Vfc9QJx8D9Q",
+    "storeUrl": "https://play.google.com/store/apps/details?id=com.mygate.user",
+    "genre": "Lifestyle"
+  },
+  "com.plangrid.android": {
+    "title": "Autodesk Construction Cloud",
+    "icon": "https://wsrv.nl/?url=play-lh.googleusercontent.com/BXgUpOr8q4W9ik3c_XpAjnJ9YhvQ0HhFbHcxDcSMEh79X3ckiZ0Dr__R77gw86ckX50",
+    "storeUrl": "https://play.google.com/store/apps/details?id=com.plangrid.android",
+    "genre": "Business"
+  },
+  "com.portmone2.android": {
+    "title": "Portmone: utility, transfers",
+    "icon": "https://wsrv.nl/?url=play-lh.googleusercontent.com/k-cx8UvAK0WPneMVY0ND5RBN1GtJSsZLsfcA05fYYSGkiM9FJ7GQh4_r_cyvH4b7Yg",
+    "storeUrl": "https://play.google.com/store/apps/details?id=com.portmone2.android",
+    "genre": "Finance"
+  },
+  "com.punjabimatrimony": {
+    "title": "Punjabi Matrimony®- Shaadi App",
+    "icon": "https://wsrv.nl/?url=play-lh.googleusercontent.com/9FCLLU81p3fdvh0m2PgDpfSjbjg5_-vfl-InkbtkJddtb5xeDdfRsOpfexsGHZuHjd2j",
+    "storeUrl": "https://play.google.com/store/apps/details?id=com.punjabimatrimony",
+    "genre": "Social"
+  },
+  "com.soudfa": {
+    "title": "Soudfa - دردشة، تعارف، زواج",
+    "icon": "https://wsrv.nl/?url=play-lh.googleusercontent.com/7f_KTng7Z7PPvfVUlCiPvZoPNVnZNqCOzDIhtD5HiSbN6-doyZnv0AuNSWehCte5Ajc",
+    "storeUrl": "https://play.google.com/store/apps/details?id=com.soudfa",
+    "genre": "Dating"
+  },
+  "com.spareroom.spareroomuk": {
+    "title": "SpareRoom UK",
+    "icon": "https://wsrv.nl/?url=play-lh.googleusercontent.com/ZyAjHeIgiSVOc3icuHyrTvmbf_QNMnmAJfSfY9tI6yWxPBPOCEDeh-EIhsnxwoyGuw",
+    "storeUrl": "https://play.google.com/store/apps/details?id=com.spareroom.spareroomuk",
+    "genre": "Lifestyle"
+  },
+  "com.unimeal.android": {
+    "title": "Unimeal: Fasting and Diet",
+    "icon": "https://wsrv.nl/?url=play-lh.googleusercontent.com/rWiSbY3MC6oXmsOwWX5RPH9hniz6qwTTwsHEKCNPQK2vHBgDZhBVMI77Onjc_0FXNQ",
+    "storeUrl": "https://play.google.com/store/apps/details?id=com.unimeal.android",
+    "genre": "Health & Fitness"
+  },
+  "com.vaultmicro.camerafi.live": {
+    "title": "CameraFi Live",
+    "icon": "https://wsrv.nl/?url=play-lh.googleusercontent.com/BR5dfGZX9RVJBKk10OvVkOqrbVP65XiEdDVyq4tIbjNDu2YWXZyPL408alFYuH8Trm8Q",
+    "storeUrl": "https://play.google.com/store/apps/details?id=com.vaultmicro.camerafi.live",
+    "genre": "Video Players & Editors"
+  },
+  "com.viva.vivamax": {
+    "title": "Vivamax (VMX)",
+    "icon": "https://wsrv.nl/?url=play-lh.googleusercontent.com/EuwWKrPFD4HPKaHD4PrnO3MmXMcOcQEf-R4CK3rUnkVlt4h_3CXhWoUAmHowdASGFujj",
+    "storeUrl": "https://play.google.com/store/apps/details?id=com.viva.vivamax",
+    "genre": "Entertainment"
+  },
+  "com.voxy.news": {
+    "title": "Learn English - Voxy",
+    "icon": "https://wsrv.nl/?url=play-lh.googleusercontent.com/cZhCJrziLY0wUco6f2z_lvG-nQuH-0ZxSPDYdNC90dF119jkO2lBSnBrO30oWzhctcA",
+    "storeUrl": "https://play.google.com/store/apps/details?id=com.voxy.news",
+    "genre": "Education"
+  },
+  "com.whova.event": {
+    "title": "Whova - Event & Conference App",
+    "icon": "https://wsrv.nl/?url=play-lh.googleusercontent.com/TbMXTOlC0RnXRaeNqFw4oLEK52pE9TVgMDorC16z7iE6lCuDDxW768kXK7nxwEIguhY",
+    "storeUrl": "https://play.google.com/store/apps/details?id=com.whova.event",
+    "genre": "Business"
+  },
+  "com.wix.admin": {
+    "title": "Wix - Website Builder",
+    "icon": "https://wsrv.nl/?url=play-lh.googleusercontent.com/EbdHNp8uMZcyzHqqf6IxkqYaUf0QjMzJyNOk33qEsrjf0_vVCPKq4QbOCjJx7jZ3LCs",
+    "storeUrl": "https://play.google.com/store/apps/details?id=com.wix.admin",
+    "genre": "Productivity"
+  },
+  "com.wix.android": {
+    "title": "Spaces: Follow Businesses",
+    "icon": "https://wsrv.nl/?url=play-lh.googleusercontent.com/3BgaiAGHRfSDkDHQb_KYdV49nF5t7ZfmPS-8bd0nVcy0rkY0yJHRMG-NVZolfkDIgJTX",
+    "storeUrl": "https://play.google.com/store/apps/details?id=com.wix.android",
+    "genre": "Productivity"
+  },
+  "cz.scamera.securitycamera": {
+    "title": "Security Camera CZ",
+    "icon": "https://wsrv.nl/?url=play-lh.googleusercontent.com/7zJcTLGPfhQ5wWfCianpNJ2oXG1d_EZ0a-iB3Ldyl3_LNv5_TwE4FZyyn5ZJJRnASw",
+    "storeUrl": "https://play.google.com/store/apps/details?id=cz.scamera.securitycamera",
+    "genre": "House & Home"
+  },
+  "fm.player": {
+    "title": "Offline Podcast App: Player FM",
+    "icon": "https://wsrv.nl/?url=play-lh.googleusercontent.com/DFYpkb-QxRHlXojRdUTktSniuzBF8fDmTalYq85wSOeBsaobc8e562lilBpwdyo-gO5h",
+    "storeUrl": "https://play.google.com/store/apps/details?id=fm.player",
+    "genre": "Music & Audio"
+  },
+  "globa.live.video.chat": {
+    "title": "GlobaLive - online video chat",
+    "icon": "https://wsrv.nl/?url=play-lh.googleusercontent.com/genQIIJHz3g_35JRXEV_vV0x42H1mcxGaOd_8FSQlU6ixfLBCKelZ4sDphHucleoNQ",
+    "storeUrl": "https://play.google.com/store/apps/details?id=globa.live.video.chat",
+    "genre": "Entertainment"
+  },
+  "my.myunifi": {
+    "title": "MyUnifi",
+    "icon": "https://wsrv.nl/?url=play-lh.googleusercontent.com/Xuol09fgriEab9DfiY-_ZguB3DR94kljbhuXMzKJHHcHfVx4yUDOwJ9iZELaVmdWuzJpl1cC79rz5X1H8NYx",
+    "storeUrl": "https://play.google.com/store/apps/details?id=my.myunifi",
+    "genre": "Tools"
+  },
+  "ru.gdemoideti.parent": {
+    "title": "Где мои дети: семейный локатор",
+    "icon": "https://wsrv.nl/?url=play-lh.googleusercontent.com/liZtm0b3ukYi8sTqikkJi9dPpuUmgVUwi0bhE9_xSJbevV9fdHL67x7uNsij6J0QzfU",
+    "storeUrl": "https://play.google.com/store/apps/details?id=ru.gdemoideti.parent",
+    "genre": "Parenting"
+  },
+  "ru.litres.android": {
+    "title": "Litres: Books",
+    "icon": "https://wsrv.nl/?url=play-lh.googleusercontent.com/-HJmviCxNLY6w6dALXxw8pk242nY8TVdW7XjJGvR4aOckFYhDSrmuCUJEzy1P8mIrwI",
+    "storeUrl": "https://play.google.com/store/apps/details?id=ru.litres.android",
+    "genre": "Books & Reference"
+  },
+  "com.commonagency.moonpig.uk": {
+    "title": "Moonpig Birthday Cards & Gifts",
+    "icon": "https://wsrv.nl/?url=play-lh.googleusercontent.com/EBTeRNEw7D76cZVOVQwVZVGu16jVhWxsht8ZuFpd6zLOfneACS_M4WjTqLv6CNRto1A",
+    "storeUrl": "https://play.google.com/store/apps/details?id=com.commonagency.moonpig.uk",
+    "genre": "Shopping"
+  },
+  "com.filmin.filmin": {
+    "title": "Filmin",
+    "icon": "https://wsrv.nl/?url=play-lh.googleusercontent.com/Lh7PP-8eZNVuAI7DjEo7w21AK_dRQjZuizwGIBOGfreZbFmTXc4IbD-3mGRpIzmbTrw",
+    "storeUrl": "https://play.google.com/store/apps/details?id=com.filmin.filmin",
+    "genre": "Entertainment"
+  },
+  "com.momondo.flightsearch": {
+    "title": "momondo: Flights, Hotels, Cars",
+    "icon": "https://wsrv.nl/?url=play-lh.googleusercontent.com/Qu9lCCiLCn7dE-bKzdwbX9Onbz0KXdv636AMyPlahRIrVy5jveGrfMjsLwWk9fLLcJlR",
+    "storeUrl": "https://play.google.com/store/apps/details?id=com.momondo.flightsearch",
+    "genre": "Travel & Local"
+  },
+  "app.dogo.com.dogo_android": {
+    "title": "Dogo — Puppy and Dog Training",
+    "icon": "https://wsrv.nl/?url=play-lh.googleusercontent.com/EENcSXVu3Gp_7by6yKaqAmy_A_88bzEtaQ56OnYeFrZZQkq7vdiT-KQRlaSqXqu8Wd8",
+    "storeUrl": "https://play.google.com/store/apps/details?id=app.dogo.com.dogo_android",
+    "genre": "Education"
+  },
+  "com.asanayoga.asanarebel": {
+    "title": "Asana Rebel: Get in Shape",
+    "icon": "https://wsrv.nl/?url=play-lh.googleusercontent.com/Oh4eK71R5ePjWilNoCm5sSLhSn35VJXnCx7ZxG26ySYz4nCpTi_uD09nGzarf0Ayxg",
+    "storeUrl": "https://play.google.com/store/apps/details?id=com.asanayoga.asanarebel",
+    "genre": "Lifestyle"
+  },
+  "com.mobgen.smartify": {
+    "title": "Smartify: Arts and Culture",
+    "icon": "https://wsrv.nl/?url=play-lh.googleusercontent.com/8Dl8BGQ4KFT0bCDXRST2ntrwhrcKTclnAiHE-eHZPooRCvFT73aq5xS0l2UGMmAi6A",
+    "storeUrl": "https://play.google.com/store/apps/details?id=com.mobgen.smartify",
+    "genre": "Education"
+  },
+  "com.monolit.pddexamua": {
+    "title": "Офiцiйнi Тести ПДР",
+    "icon": "https://wsrv.nl/?url=play-lh.googleusercontent.com/VzvJvKIC9aXkoLVCwtTt-LdtCyxS6kcEp96uQTgrXmpRRMVE_X5RYOl8_fzjSRBrBSXdcGFGEVGG_DVBq289",
+    "storeUrl": "https://play.google.com/store/apps/details?id=com.monolit.pddexamua",
+    "genre": "Education"
+  },
+  "com.naukriGulf.app": {
+    "title": "Naukrigulf - Job Search App",
+    "icon": "https://wsrv.nl/?url=play-lh.googleusercontent.com/TYdTF540glOPXcyczEgeEj4T__DYkWJyWZDjn5vyq68M4jAk3ZKWrXyyodutn18eE0A",
+    "storeUrl": "https://play.google.com/store/apps/details?id=com.naukriGulf.app",
+    "genre": "Business"
+  },
+  "com.softissimo.reverso.context": {
+    "title": "Reverso Translate and Learn",
+    "icon": "https://wsrv.nl/?url=play-lh.googleusercontent.com/C9WJLKl9nLcrhV158Qd6-3fWauWUc7Cdr6E9CopKdjNaWpdERrdaIqjhNvOXr9InlyA",
+    "storeUrl": "https://play.google.com/store/apps/details?id=com.softissimo.reverso.context",
+    "genre": "Books & Reference"
+  },
+  "com.teamsnap.teamsnap": {
+    "title": "TeamSnap: manage youth sports",
+    "icon": "https://wsrv.nl/?url=play-lh.googleusercontent.com/jB40sjFamYP83iQhDcc3DZy_1ukC3TuhH0Dfvh2HMKmhEIFMzB2zTWYZ8CtHU3x5-V8",
+    "storeUrl": "https://play.google.com/store/apps/details?id=com.teamsnap.teamsnap",
+    "genre": "Sports"
+  },
+  "com.trulia.android.rentals": {
+    "title": "Trulia Rent Apartments & Homes",
+    "icon": "https://wsrv.nl/?url=play-lh.googleusercontent.com/_Ko2Pf0nvtCi6kwKUHVbIGGof_IHKSImxxDZLwLl4KNGBorlMrGjOzyibipxr3pz9g",
+    "storeUrl": "https://play.google.com/store/apps/details?id=com.trulia.android.rentals",
+    "genre": "House & Home"
+  },
+  "me.rapchat.rapchat": {
+    "title": "Rapchat: Music Maker Studio",
+    "icon": "https://wsrv.nl/?url=play-lh.googleusercontent.com/ExSIyKy_IqkuXaWBVnAxhvWrjwpDwLPJ0tkqOmwdhm7i_5FtMsjIKUsDPntU7XAayhs",
+    "storeUrl": "https://play.google.com/store/apps/details?id=me.rapchat.rapchat",
+    "genre": "Music & Audio"
+  },
+  "uk.co.uktv.dave": {
+    "title": "U: TV Player Stream on Demand",
+    "icon": "https://wsrv.nl/?url=play-lh.googleusercontent.com/vNkAGw7xAFn1D5sywZVpOMt_RZ41EM9i7G5TWh-nhDd4KYK6XemHj0SKo6H0QXLh49w",
+    "storeUrl": "https://play.google.com/store/apps/details?id=uk.co.uktv.dave",
+    "genre": "Entertainment"
+  },
+  "com.stromming.planta": {
+    "title": "Planta: Plant & Garden Care",
+    "icon": "https://wsrv.nl/?url=play-lh.googleusercontent.com/FaDJu_Nb073Xa2QnIMv9E3Y3rnD7peN6Aq9v2QrYOopibUAKmLet9MTuB58BlF2nF_I",
+    "storeUrl": "https://play.google.com/store/apps/details?id=com.stromming.planta",
+    "genre": "House & Home"
+  },
+  "air.com.musclemotion.strength.mobile": {
+    "title": "Strength Training by M&M",
+    "icon": "https://wsrv.nl/?url=play-lh.googleusercontent.com/k3r3bMRWlDUuKAx2MWdrvOQGDa6gsziPvOeHJ6bj3GrsLVrdYMArGTL9mtyDfqYl7EqghuMf0ZhIqtYPxwRE0Q",
+    "storeUrl": "https://play.google.com/store/apps/details?id=air.com.musclemotion.strength.mobile",
+    "genre": "Health & Fitness"
+  },
+  "ch.publisheria.bring": {
+    "title": "Bring! Grocery Shopping List",
+    "icon": "https://wsrv.nl/?url=play-lh.googleusercontent.com/r5a8Ql7Nu5khKsKHrNo7uNy_e0Nf_ZpCLKqF4VGN9ohkuMzyz5PQ78dSUv3ZBZpR2mc",
+    "storeUrl": "https://play.google.com/store/apps/details?id=ch.publisheria.bring",
+    "genre": "Shopping"
+  },
+  "chocolife.me": {
+    "title": "Chocolife.me",
+    "icon": "https://wsrv.nl/?url=play-lh.googleusercontent.com/SdcMef-J_nhgX2ZzDH60QiNG4D3n2_7hBHDUS_Q21bKezKxocOE69OvUtKwjZnyIPCg",
+    "storeUrl": "https://play.google.com/store/apps/details?id=chocolife.me",
+    "genre": "Shopping"
+  },
+  "co.heybliss.blisskeyboard": {
+    "title": "Boards.com",
+    "icon": "https://wsrv.nl/?url=play-lh.googleusercontent.com/fmSWwavESNvsTZBYBNFGEPXYgSYioCkseEfbhXNl_27MtdxH27siXzNQifUEhdDzxQ",
+    "storeUrl": "https://play.google.com/store/apps/details?id=co.heybliss.blisskeyboard",
+    "genre": "Business"
+  },
+  "com.CallRecord": {
+    "title": "CallRec: Call recorder",
+    "icon": "https://wsrv.nl/?url=play-lh.googleusercontent.com/1zNJTPl8N-cd4Zz31ijFKphDlhAo3Yoq4s3nKE01OZhnGq8M4CFDHLXdoc7OQqD-M9w",
+    "storeUrl": "https://play.google.com/store/apps/details?id=com.CallRecord",
+    "genre": "Productivity"
+  },
+  "com.amomedia.madmuscles": {
+    "title": "MadMuscles: Workouts & Diet",
+    "icon": "https://wsrv.nl/?url=play-lh.googleusercontent.com/nectbDu1gmVHelFOIAVULucRxd2Vvpw-KR2f8hhOqBwzr4-dVCBpQjA2Z_2tDbExhQhyP0GwzA-0lLyu_-JxNg",
+    "storeUrl": "https://play.google.com/store/apps/details?id=com.amomedia.madmuscles",
+    "genre": "Health & Fitness"
+  },
+  "com.atistudios.ispeak.en": {
+    "title": "Learn English. Speak English",
+    "icon": "https://wsrv.nl/?url=play-lh.googleusercontent.com/45p_KLausizbiEyFHs8gXaY2K_fK4BRjxx4bze_-hTXPWIOzUpbGUUYgUOA6QI1-kp4",
+    "storeUrl": "https://play.google.com/store/apps/details?id=com.atistudios.ispeak.en",
+    "genre": "Education"
+  },
+  "com.banglamatrimony": {
+    "title": "Bangladeshi Matrimony®",
+    "icon": "https://wsrv.nl/?url=play-lh.googleusercontent.com/dBIW7WsWGSji1IKFQM57p51CcVAcsKYuCylAj_O2vCcPyhR6KHmqsuoAy17ttxUs9qg",
+    "storeUrl": "https://play.google.com/store/apps/details?id=com.banglamatrimony",
+    "genre": "Social"
+  },
+  "com.brainbow.peak.app": {
+    "title": "Peak – Brain Games & Training",
+    "icon": "https://wsrv.nl/?url=play-lh.googleusercontent.com/gCE8tAlpNmksGsoa-7FsYwz1Kz8CRia_ZjCN1-IkFg637v5pVzjfHiKoX-l6BcRhHDQ",
+    "storeUrl": "https://play.google.com/store/apps/details?id=com.brainbow.peak.app",
+    "genre": "Education"
+  },
+  "com.contacts1800.ecomapp": {
+    "title": "1800 Contacts - Lens Store",
+    "icon": "https://wsrv.nl/?url=play-lh.googleusercontent.com/oIfmb-5toBR0zPRZxN4omzuaUQD2fCJx1QCoeZfTYrM4uLKN1I5orUgSFYPma9grQgc",
+    "storeUrl": "https://play.google.com/store/apps/details?id=com.contacts1800.ecomapp",
+    "genre": "Medical"
+  },
+  "com.deepworkings.dfstudio": {
+    "title": "Deepfake Studio",
+    "icon": "https://wsrv.nl/?url=play-lh.googleusercontent.com/Wz5ZdD49ErccdwmI4F1_AqWawqVZ6IqpcVb1eYUNWdboC8l6_GmwjB1DJlJ409oSBWc",
+    "storeUrl": "https://play.google.com/store/apps/details?id=com.deepworkings.dfstudio",
+    "genre": "Entertainment"
+  },
+  "com.dhservices.daddyhunt": {
+    "title": "Daddyhunt– Gay Dating & Chat",
+    "icon": "https://wsrv.nl/?url=play-lh.googleusercontent.com/5iGF37bksoEpZwQHir3jf47rYsR2K8xylUF2TrnlWGCKC7fDM9BeNLbrhhBZ_ou53j0",
+    "storeUrl": "https://play.google.com/store/apps/details?id=com.dhservices.daddyhunt",
+    "genre": "Social"
+  },
+  "com.familywall": {
+    "title": "FamilyWall: Family Organizer",
+    "icon": "https://wsrv.nl/?url=play-lh.googleusercontent.com/jOOJuaotY77TKXPML5lrykp8mpsCnXpr7seWJdkpongKLbSkC_BXkr3UShAUZDi2oa4",
+    "storeUrl": "https://play.google.com/store/apps/details?id=com.familywall",
+    "genre": "Lifestyle"
+  },
+  "com.foxsports.android": {
+    "title": "FOX Sports: Watch Live Games",
+    "icon": "https://wsrv.nl/?url=play-lh.googleusercontent.com/0R5MXYkN1Kh5EGBDEWdxOTO7DGlQpOM64K6YrusGF-ixKM6qH8-GjBgmQg390ssG8w",
+    "storeUrl": "https://play.google.com/store/apps/details?id=com.foxsports.android",
+    "genre": "Sports"
+  },
+  "com.fubar.mobile": {
+    "title": "fubar",
+    "icon": "https://wsrv.nl/?url=play-lh.googleusercontent.com/k7pUaGDdYNzAGPTBIytnM3AFOgyaXwaPwYytryis0u2n1jk0xBjIkLUH1U7fJNbSJac",
+    "storeUrl": "https://play.google.com/store/apps/details?id=com.fubar.mobile",
+    "genre": "Social"
+  },
+  "com.gopro.smarty": {
+    "title": "GoPro Quik: Video Editor",
+    "icon": "https://wsrv.nl/?url=play-lh.googleusercontent.com/7lVpNzuOxO-vKwaVylZ_toUV60vhy-vN_vDdMgWq3WmYW1CSPDSWTskvP2r0AlLo8Dyd",
+    "storeUrl": "https://play.google.com/store/apps/details?id=com.gopro.smarty",
+    "genre": "Video Players & Editors"
+  },
+  "com.iomango.chrisheria": {
+    "title": "Heria Pro",
+    "icon": "https://wsrv.nl/?url=play-lh.googleusercontent.com/5l24EUiP8CMRiOM27Dv9Y3Ckwj4Gp_lHlx2scF_pwc_1MDoP_3x1CUSZd1_c-VHcnfA",
+    "storeUrl": "https://play.google.com/store/apps/details?id=com.iomango.chrisheria",
+    "genre": "Health & Fitness"
+  },
+  "com.ipsos.isay": {
+    "title": "Ipsos iSay Paid Survey Rewards",
+    "icon": "https://wsrv.nl/?url=play-lh.googleusercontent.com/90ZkqkfgSmyqjKu_4N2wMtsoNb0I5UU8BGsIKtzkAPC__kwVFnD-9hZKLLm4lLN9FPo",
+    "storeUrl": "https://play.google.com/store/apps/details?id=com.ipsos.isay",
+    "genre": "Lifestyle"
+  },
+  "com.kocowa.android.mobile": {
+    "title": "KOCOWA+: K-Dramas, Movies & TV",
+    "icon": "https://wsrv.nl/?url=play-lh.googleusercontent.com/JaJtN3R9_DhD9xMWmLqXPsPQ0y3hSnTdiWIetGlARCDjUk7_56TxTuu9H6TP5gLz9Sw",
+    "storeUrl": "https://play.google.com/store/apps/details?id=com.kocowa.android.mobile",
+    "genre": "Entertainment"
+  },
+  "com.mckinsey.mckinseyinsights": {
+    "title": "McKinsey Insights",
+    "icon": "https://wsrv.nl/?url=play-lh.googleusercontent.com/TwQlBzRjQO78bBS9ocGbYrUmDC4RWJZkO93uhGB0ArTL2CYpxNABN1NArjSoKqydA6g",
+    "storeUrl": "https://play.google.com/store/apps/details?id=com.mckinsey.mckinseyinsights",
+    "genre": "Business"
+  },
+  "com.noyesrun.meeff.kr": {
+    "title": "MEEFF - Make Global Friends",
+    "icon": "https://wsrv.nl/?url=play-lh.googleusercontent.com/blKQQabg9fsL4pF_3nxqQRRfOYuSkvyEHOQAzx1CJexLxFY4fxH_pGYDPX1yS-LUQmM",
+    "storeUrl": "https://play.google.com/store/apps/details?id=com.noyesrun.meeff.kr",
+    "genre": "Social"
+  },
+  "com.omronhealthcare.omronconnect": {
+    "title": "OMRON connect",
+    "icon": "https://wsrv.nl/?url=play-lh.googleusercontent.com/VrcbTfnlcKHUSaHOEFt9STLTqq4QLmuE3606RFRHSenNgqL_X4v6eLvTQMXdFKZ-Gw_Hm5gWedA5GS_NZRCiEyk",
+    "storeUrl": "https://play.google.com/store/apps/details?id=com.omronhealthcare.omronconnect",
+    "genre": "Health & Fitness"
+  },
+  "com.peatix.android.Azuki": {
+    "title": "Peatix",
+    "icon": "https://wsrv.nl/?url=play-lh.googleusercontent.com/e04vPeWmbRDPPcfEe2OB_SRyMxUpTXIxA7KADXAdqSQWAxt8yit8Svx2cWosUiEBTiE",
+    "storeUrl": "https://play.google.com/store/apps/details?id=com.peatix.android.Azuki",
+    "genre": "Events"
+  },
+  "com.polywise.lucid": {
+    "title": "Imprint: Learn Visually",
+    "icon": "https://wsrv.nl/?url=play-lh.googleusercontent.com/0l4M8q6BfoqPtzU88cBPwLSCeHo8RtxQfmjd_09Bu9ZqJFThSnAJ3p2nkzl1TLbPfkI",
+    "storeUrl": "https://play.google.com/store/apps/details?id=com.polywise.lucid",
+    "genre": "Education"
+  },
+  "com.quipper.school.assignment": {
+    "title": "Quipper",
+    "icon": "https://wsrv.nl/?url=play-lh.googleusercontent.com/WEU1iUae3Oy9igSK5tDlZ3i6ou3XnCDAnWHx_3jRwZer81fPMC8np5clinGJLMBqT2A",
+    "storeUrl": "https://play.google.com/store/apps/details?id=com.quipper.school.assignment",
+    "genre": "Education"
+  },
+  "com.server.auditor.ssh.client": {
+    "title": "Termius - Modern SSH Client",
+    "icon": "https://wsrv.nl/?url=play-lh.googleusercontent.com/h0zYNf7cjzKrPw8hrRIvyDxDe_OpikNa9rl0Udjrk-LOo5d23IO5DyXKeRyta1rc12j0Ta60LrvwPkoq2P6e1Q",
+    "storeUrl": "https://play.google.com/store/apps/details?id=com.server.auditor.ssh.client",
+    "genre": "Business"
+  },
+  "com.singa.client": {
+    "title": "Singa: Sing Karaoke & Lyrics",
+    "icon": "https://wsrv.nl/?url=play-lh.googleusercontent.com/wMRU2nD-O_TTUDPLYAn_zT3jYDjoozayj7JKqlgDMSeqKsHC1Sdr250RdcHGsXlF_k2Z",
+    "storeUrl": "https://play.google.com/store/apps/details?id=com.singa.client",
+    "genre": "Music & Audio"
+  },
+  "com.star.mobile.video": {
+    "title": "StarTimes ON-Live TV, Football",
+    "icon": "https://wsrv.nl/?url=play-lh.googleusercontent.com/z-2MPBo9JJC3bYbf_QJeAKktXKK3wc7dwacfGoS9ZqUDKQVkHxk0bQZdWD90rWZz9SWn",
+    "storeUrl": "https://play.google.com/store/apps/details?id=com.star.mobile.video",
+    "genre": "Entertainment"
+  },
+  "com.storm.yi.memu": {
+    "title": "Memu Live - Meet & Video Chat",
+    "icon": "https://wsrv.nl/?url=play-lh.googleusercontent.com/-d3uODHtafaHggtKzfwpn3XGQshNrTNZ9595nwlNt5aVPCm9ntlMxYkd080XE6Lmuw",
+    "storeUrl": "https://play.google.com/store/apps/details?id=com.storm.yi.memu",
+    "genre": "Entertainment"
+  },
+  "com.surveysampling.mobile.quickthoughts": {
+    "title": "QuickThoughts: Paid Surveys",
+    "icon": "https://wsrv.nl/?url=play-lh.googleusercontent.com/v1X2Ss-wKCd7wUrLK9QUADyUQjZiiWTf6jk6QJyl0rjjRpV9RUuCTs3nvzOCP2avig",
+    "storeUrl": "https://play.google.com/store/apps/details?id=com.surveysampling.mobile.quickthoughts",
+    "genre": "Lifestyle"
+  },
+  "com.touchnote.android": {
+    "title": "TouchNote: Gifts & Cards",
+    "icon": "https://wsrv.nl/?url=play-lh.googleusercontent.com/KVIYl5vSEs5Wn4PsckSW51WXO-YAC0GWsnWZlja-YoRVyaQVSAE84BucXv5FQZQPz1o",
+    "storeUrl": "https://play.google.com/store/apps/details?id=com.touchnote.android",
+    "genre": "Photography"
+  },
+  "com.trainerize.Trainerize": {
+    "title": "ABC Trainerize",
+    "icon": "https://wsrv.nl/?url=play-lh.googleusercontent.com/cE7JRdhDprQCHEOIVkm3jeBXF_QGcN_uRMrpea9h69MHBCSpD3i-GLBfCBt7-bLkq68",
+    "storeUrl": "https://play.google.com/store/apps/details?id=com.trainerize.Trainerize",
+    "genre": "Health & Fitness"
+  },
+  "com.venteprivee": {
+    "title": "Veepee by vente-privee outlet",
+    "icon": "https://wsrv.nl/?url=play-lh.googleusercontent.com/5nVCWc-Hacinjz1MBs6a_hMXOM8xbYFRIsYxmykqhPNfP-xFol_35h9bz5DglAI2Rsc",
+    "storeUrl": "https://play.google.com/store/apps/details?id=com.venteprivee",
+    "genre": "Shopping"
+  },
+  "com.voghion.app": {
+    "title": "Voghion - Online shopping app",
+    "icon": "https://wsrv.nl/?url=play-lh.googleusercontent.com/rawQezYahhHrTXgzy4Kt--zmasQsd_VLBhBa9DZEPQeahDZ1Zo9NhsJWku1ZLuIBuXw",
+    "storeUrl": "https://play.google.com/store/apps/details?id=com.voghion.app",
+    "genre": "Shopping"
+  },
+  "com.wapoapp.wapa": {
+    "title": "Wapa: The Lesbian Dating App",
+    "icon": "https://wsrv.nl/?url=play-lh.googleusercontent.com/o5EZJLDftFGIkBojvAMPL7m4Ln3P3RgvLnWGIxytAlo-ftMmBo4lt0nUOrVREn2wmHs",
+    "storeUrl": "https://play.google.com/store/apps/details?id=com.wapoapp.wapa",
+    "genre": "Dating"
+  },
+  "com.yunyi.smartcamera": {
+    "title": "Yi iot",
+    "icon": "https://wsrv.nl/?url=play-lh.googleusercontent.com/tGgPXm7gd1dk6cj526aSnNseXPGekdybN54mW3LDhbP6owAaJO34gibz4F-xn9LB7A",
+    "storeUrl": "https://play.google.com/store/apps/details?id=com.yunyi.smartcamera",
+    "genre": "Video Players & Editors"
+  },
+  "in.plackal.lovecyclesfree": {
+    "title": "Maya - Period & Health",
+    "icon": "https://wsrv.nl/?url=play-lh.googleusercontent.com/v2uasp61pk31FdFQ0WNjPEwyyPUk-Knks0tTLKEkkYoqBUSYP3_iNaVWIrxTLtBz",
+    "storeUrl": "https://play.google.com/store/apps/details?id=in.plackal.lovecyclesfree",
+    "genre": "Health & Fitness"
+  },
+  "jp.co.yamap": {
+    "title": "YAMAP -Social Trekking GPS App",
+    "icon": "https://wsrv.nl/?url=play-lh.googleusercontent.com/JzSUpxFPwN18h-OKmQ5Z0UNiiVgYKVeWt_83JZ3BtFF8Oc68qbim8iftm2m75Wm4tgw",
+    "storeUrl": "https://play.google.com/store/apps/details?id=jp.co.yamap",
+    "genre": "Sports"
+  },
+  "net.sharewire.parkmobilev2": {
+    "title": "ParkMobile: Park. Pay. Go.",
+    "icon": "https://wsrv.nl/?url=play-lh.googleusercontent.com/YzI4y5MWdGRp7eyYXVnS1TJhFz9iMoRitlpXSq7BHYePmNHxJS_TGcAtHiIDaMj2jJ8",
+    "storeUrl": "https://play.google.com/store/apps/details?id=net.sharewire.parkmobilev2",
+    "genre": "Auto & Vehicles"
+  },
+  "vip.invit.anna": {
+    "title": "Invitation Maker Greeting Card",
+    "icon": "https://wsrv.nl/?url=play-lh.googleusercontent.com/lZIgCdYwzKerajQsHO_RDeMGo8UPjzBtofUJS4YTYWPxQlGAvDoAZcao4QrqLXWWXW8",
+    "storeUrl": "https://play.google.com/store/apps/details?id=vip.invit.anna",
+    "genre": "Personalization"
+  },
+  "com.surveyheart": {
+    "title": "SurveyHeart: Form, Poll & Quiz",
+    "icon": "https://wsrv.nl/?url=play-lh.googleusercontent.com/xIZxKNJBBvj2fQ4cgXqLi1uZ5WWHn6w6jdCvzNNMWsJDJC3szWWue9WLozEztlqdXGA",
+    "storeUrl": "https://play.google.com/store/apps/details?id=com.surveyheart",
+    "genre": "Productivity"
+  },
+  "au.com.shiftyjelly.pocketcasts": {
+    "title": "Pocket Casts - Podcast App",
+    "icon": "https://wsrv.nl/?url=play-lh.googleusercontent.com/Hz1gtRR_LM7e24MBOP_WyOkcNz6e0P7I446NTIJOX2jR7MdP2PvGhDwQVQU__bqharc",
+    "storeUrl": "https://play.google.com/store/apps/details?id=au.com.shiftyjelly.pocketcasts",
+    "genre": "News & Magazines"
+  },
+  "br.com.movenext.zen": {
+    "title": "Zen: Relax, Meditate & Sleep",
+    "icon": "https://wsrv.nl/?url=play-lh.googleusercontent.com/WyrPH1z2CmQhf7f9AaWM0FDLF32lFLVUz9w4aQTFaoc3KfZYNmVdSui9e9Ihvq5gYw",
+    "storeUrl": "https://play.google.com/store/apps/details?id=br.com.movenext.zen",
+    "genre": "Health & Fitness"
+  },
+  "com.anovaculinary.android": {
+    "title": "Anova Culinary",
+    "icon": "https://wsrv.nl/?url=play-lh.googleusercontent.com/xJ0iAOQRbyUcbkij2jERh2jpB9NvLNVgg26rj0jXxcG5Okr5Whf3M4gzNB0WWromZTyV",
+    "storeUrl": "https://play.google.com/store/apps/details?id=com.anovaculinary.android",
+    "genre": "Food & Drink"
+  },
+  "com.application.krece": {
+    "title": "Krece",
+    "icon": "https://wsrv.nl/?url=play-lh.googleusercontent.com/lhmHRtMabHfEIH-FVtwpyGzfLIvyJZrZJHBegGnPaRv-I92X2Nb_iB8peEOLKSYtFIE",
+    "storeUrl": "https://play.google.com/store/apps/details?id=com.application.krece",
+    "genre": "Finance"
+  },
+  "com.atistudios.italk.tr": {
+    "title": "Learn Turkish - Speak Turkish",
+    "icon": "https://wsrv.nl/?url=play-lh.googleusercontent.com/iwic5RN7lCSu0hI3aqSvsR7aXDaPFcSYS5Q74oxzYM2y_zgbxohSMmjBcpJ0p1a-eVA",
+    "storeUrl": "https://play.google.com/store/apps/details?id=com.atistudios.italk.tr",
+    "genre": "Education"
+  },
+  "com.backelite.vingtminutes": {
+    "title": "20 Minutes - Toute l'actualité",
+    "icon": "https://wsrv.nl/?url=play-lh.googleusercontent.com/Y_2B3ywIlmnt7fERkpjAmGumAYLEbWsVUrx7fX5Va1g--Cr-SVxfty2gnz7fXO3zMpE",
+    "storeUrl": "https://play.google.com/store/apps/details?id=com.backelite.vingtminutes",
+    "genre": "News & Magazines"
+  },
+  "com.basenjiapps.breeze": {
+    "title": "Breeze: Start Self-Discovery",
+    "icon": "https://wsrv.nl/?url=play-lh.googleusercontent.com/Art045_AlgUyry900Bfy7Je6d92H7y9FaOU5DjJo4twNRe1aL7aiVFb43mmMN9_Ck9ldIzxLV_kv06gYFqZv",
+    "storeUrl": "https://play.google.com/store/apps/details?id=com.basenjiapps.breeze",
+    "genre": "Health & Fitness"
+  },
+  "com.bayut.bayutapp": {
+    "title": "Bayut – UAE Property Search",
+    "icon": "https://wsrv.nl/?url=play-lh.googleusercontent.com/AkpikqIIjM1JmESQofBUsUxZjkAbsFDS9hafuf0FOAaeXYpixqbHT5Is6RAEbdAMDWw",
+    "storeUrl": "https://play.google.com/store/apps/details?id=com.bayut.bayutapp",
+    "genre": "House & Home"
+  },
+  "com.c4mprod.voiturelib": {
+    "title": "Getaround - car rental",
+    "icon": "https://wsrv.nl/?url=play-lh.googleusercontent.com/lH3XGp8YIqoOR8g1Wc6-LSwVcqbgK9YJ96IJMrUQk6JnybWvk0tofaLj1QsUPzznmg",
+    "storeUrl": "https://play.google.com/store/apps/details?id=com.c4mprod.voiturelib",
+    "genre": "Travel & Local"
+  },
+  "com.duns.padiapp": {
+    "title": "PADI",
+    "icon": "https://wsrv.nl/?url=play-lh.googleusercontent.com/-zU7mvWwmlvYZqjOieINQA5vkdAgfSNO8tCnfpdsbOVOuKGvqpcmov49ukzc0d4fqQ",
+    "storeUrl": "https://play.google.com/store/apps/details?id=com.duns.padiapp",
+    "genre": "Travel & Local"
+  },
+  "com.everlance": {
+    "title": "Everlance: Mileage Tracker",
+    "icon": "https://wsrv.nl/?url=play-lh.googleusercontent.com/VkMR5pCvaEc1WliTHECMAxC6G1bFqyexqWmqBaVDPph6V8hDh5L-61537vCBSDtTHQ",
+    "storeUrl": "https://play.google.com/store/apps/details?id=com.everlance",
+    "genre": "Finance"
+  },
+  "com.finex.trading": {
+    "title": "Finex Trading",
+    "icon": "https://wsrv.nl/?url=play-lh.googleusercontent.com/363oaw5BZH1l2-AJ8dSd5ZAiqQsLS2oNb5Bq_YlYPZa-bBp9wFAq-QFoeoo3bY1K4I4",
+    "storeUrl": "https://play.google.com/store/apps/details?id=com.finex.trading",
+    "genre": "Finance"
+  },
+  "com.fitradio": {
+    "title": "Fit Radio: Train Inspired",
+    "icon": "https://wsrv.nl/?url=play-lh.googleusercontent.com/AZZNUp7mYYjFUqhy1o1K4guOnpqjVlj5jlPcU3-KY8TUJTfeCMQzmUS4ZPbLxTKa7Q0",
+    "storeUrl": "https://play.google.com/store/apps/details?id=com.fitradio",
+    "genre": "Music & Audio"
+  },
+  "com.fullyFluent.fully_fluent": {
+    "title": "Fully Fluent - Learn Languages",
+    "icon": "https://wsrv.nl/?url=play-lh.googleusercontent.com/-n8l2jDGSXBmNI7mIyXzQnrs71Qv1CkKkxljbRRjROrDnVGblmhUwx6GQ4NSDiNDCcI5j1IWOc45nOjlUEgX",
+    "storeUrl": "https://play.google.com/store/apps/details?id=com.fullyFluent.fully_fluent",
+    "genre": "Education"
+  },
+  "com.fwbhookup.xpal": {
+    "title": "FWB Hookup & NSA Dating: XFun",
+    "icon": "https://wsrv.nl/?url=play-lh.googleusercontent.com/yZm1nf5Kgeh2Okucz8U26FdERby9Jz2LLEv4XFaSqNfBeNGViH5Vl5R__rHzdaMHcw5X",
+    "storeUrl": "https://play.google.com/store/apps/details?id=com.fwbhookup.xpal",
+    "genre": "Dating"
+  },
+  "com.hatchbaby.rest": {
+    "title": "Hatch Sleep",
+    "icon": "https://wsrv.nl/?url=play-lh.googleusercontent.com/DgYUleeO_vJgDEQe_qPfk0hPG9TjlfuYmTMBUPp2Wg0zlYNJd8ua3t3jKKibSWG92ekP",
+    "storeUrl": "https://play.google.com/store/apps/details?id=com.hatchbaby.rest",
+    "genre": "Lifestyle"
+  },
+  "com.kanopy": {
+    "title": "Kanopy",
+    "icon": "https://wsrv.nl/?url=play-lh.googleusercontent.com/JbkGe0mfaRf_9USoiIb7vzn7rE27QaQaa22gcLsVIWD56UEg7VKgAcJOcQzswUz_0hw",
+    "storeUrl": "https://play.google.com/store/apps/details?id=com.kanopy",
+    "genre": "Entertainment"
+  },
+  "com.latitudefinancial.latitudeapp": {
+    "title": "Latitude",
+    "icon": "https://wsrv.nl/?url=play-lh.googleusercontent.com/s8p5FGBFzA9n4fB-MOV3-Sd2hCHNW0PsBp-Q1XuIH_t_BL7WJlRiflsHICvuUHN0KkLiSt389a89dqRenBTWSA",
+    "storeUrl": "https://play.google.com/store/apps/details?id=com.latitudefinancial.latitudeapp",
+    "genre": "Finance"
+  },
+  "com.megalol.quotes": {
+    "title": "Quotes Videos & Pictures",
+    "icon": "https://wsrv.nl/?url=play-lh.googleusercontent.com/ZwH7_ap3qLy00HxR3rdsZ1XGmhm3UQTHUvkrVvfO6GV64QwtTu70bCUR_pAmlmAgrqSn",
+    "storeUrl": "https://play.google.com/store/apps/details?id=com.megalol.quotes",
+    "genre": "Books & Reference"
+  },
+  "com.microsoft.sharepoint": {
+    "title": "Microsoft SharePoint",
+    "icon": "https://wsrv.nl/?url=play-lh.googleusercontent.com/f5m1W5yi3SvVsScU43CHGqjp_YbEDnPELYDqGk-Uwv5heB-BXvScQGeYa74lAq26Xgw",
+    "storeUrl": "https://play.google.com/store/apps/details?id=com.microsoft.sharepoint",
+    "genre": "Productivity"
+  },
+  "com.oneshoe.yellowbrick": {
+    "title": "Yellowbrick Parking",
+    "icon": "https://wsrv.nl/?url=play-lh.googleusercontent.com/obP7Z64awFNKof5brAreg2c5FJ1oGl2Hw5KAj5BnJoaVQgyAT7KtmDW7caiJ_g_FcA",
+    "storeUrl": "https://play.google.com/store/apps/details?id=com.oneshoe.yellowbrick",
+    "genre": "Travel & Local"
+  },
+  "com.outdooractive.Outdooractive": {
+    "title": "Outdooractive. Hike and Ride",
+    "icon": "https://wsrv.nl/?url=play-lh.googleusercontent.com/zykBMnBm66Da5zhW5bwOvnKkC5HHtijjc4l9Iu2Y25vaWamn7nlhNWg6LmLPji-9bdkQ",
+    "storeUrl": "https://play.google.com/store/apps/details?id=com.outdooractive.Outdooractive",
+    "genre": "Travel & Local"
+  },
+  "com.squareup": {
+    "title": "Square Point of Sale: Payment",
+    "icon": "https://wsrv.nl/?url=play-lh.googleusercontent.com/e_TGMFjziCV5DYSF_a4fDNS7E63S378Fa5Qlfx0xpwLn74dt6Kpa7idl4S_Fl2NIgg",
+    "storeUrl": "https://play.google.com/store/apps/details?id=com.squareup",
+    "genre": "Business"
+  },
+  "de.deutscherfahrschulverlag.fsc": {
+    "title": "Fahrschulcard",
+    "icon": "https://wsrv.nl/?url=play-lh.googleusercontent.com/lSOccfzOXbZZlxJr7yurhgaLR9M_GcGfLslrTO-xixZZyOB4Yow-9C2E1qojEoTob-Y",
+    "storeUrl": "https://play.google.com/store/apps/details?id=de.deutscherfahrschulverlag.fsc",
+    "genre": "Education"
+  },
+  "in.usefulapp.timelybills": {
+    "title": "Bill Payment Reminder, Budgets",
+    "icon": "https://wsrv.nl/?url=play-lh.googleusercontent.com/ipXkzafQJODKP0HwfAA7JosvqVZWVZ4nUAjpfsGXJ2quYpiCxpbTP9W4gx57ySloObY",
+    "storeUrl": "https://play.google.com/store/apps/details?id=in.usefulapp.timelybills",
+    "genre": "Finance"
+  },
+  "live.vkplay.app": {
+    "title": "VK Видео Live: стримы, общение",
+    "icon": "https://wsrv.nl/?url=play-lh.googleusercontent.com/GJOYBjMnWxw22mVwMI02LxxFray3YXk77k5N-2pdDEqJN6TY4Kt9wOSw58wIgfIWZ3Q",
+    "storeUrl": "https://play.google.com/store/apps/details?id=live.vkplay.app",
+    "genre": "Entertainment"
+  },
+  "org.owline.kasirpintar": {
+    "title": "Kasir Pintar® - POS & PPOB",
+    "icon": "https://wsrv.nl/?url=play-lh.googleusercontent.com/9jGm4rUKUyt01IXVQVNg5sLeTQlR3gQlnyqqR0gEem0YjCs1bebGromdMuDt5oZpkh2x",
+    "storeUrl": "https://play.google.com/store/apps/details?id=org.owline.kasirpintar",
+    "genre": "Business"
+  },
+  "za.co.pnp.smartshopper": {
+    "title": "Pick n Pay asap + SmartShopper",
+    "icon": "https://wsrv.nl/?url=play-lh.googleusercontent.com/D6WkPVxJ6owDjZsXbqEyw-r93qfizAjMApUoYd3-JuHgrQOwwPDbh9g1W_wNMhlDwcg",
+    "storeUrl": "https://play.google.com/store/apps/details?id=za.co.pnp.smartshopper",
+    "genre": "Shopping"
+  },
+  "com.aircash.aircash": {
+    "title": "Aircash",
+    "icon": "https://wsrv.nl/?url=play-lh.googleusercontent.com/S-lzRrZLF-FexA3TEfMuo6XW7_5YGGCM5wuHGMYVH0yZkeCOpsLIOlNyemF5hw372PU",
+    "storeUrl": "https://play.google.com/store/apps/details?id=com.aircash.aircash",
+    "genre": "Finance"
+  },
+  "com.dogusdigital.puhutv": {
+    "title": "puhutv",
+    "icon": "https://wsrv.nl/?url=play-lh.googleusercontent.com/ApOkPoOADP6eKQDZS3eopFVWFC1XsQpM1--hbmA8tk0bxi6FcMvo4_0MztUffMnubSI",
+    "storeUrl": "https://play.google.com/store/apps/details?id=com.dogusdigital.puhutv",
+    "genre": "Entertainment"
+  },
+  "com.hootsuite.droid.full": {
+    "title": "Hootsuite: Schedule Posts",
+    "icon": "https://wsrv.nl/?url=play-lh.googleusercontent.com/y_jHa50vnsNDh3gScIVlywiR9HeDDceCcVvWIwFLmWqqqOlXXz6sIrtpUoo0UXmaPCX-",
+    "storeUrl": "https://play.google.com/store/apps/details?id=com.hootsuite.droid.full",
+    "genre": "Social"
+  },
+  "com.lockeirs.filelocker": {
+    "title": "File Locker With App Lock",
+    "icon": "https://wsrv.nl/?url=play-lh.googleusercontent.com/vRTOI7tHm7pj5Wohl5S8akrGjHfd4IhvkHHLQhrhLzy3Mlb_xAaEuk76n-B9D2TXfXc",
+    "storeUrl": "https://play.google.com/store/apps/details?id=com.lockeirs.filelocker",
+    "genre": "Tools"
+  },
+  "com.sfr.android.moncompte": {
+    "title": "SFR & Moi",
+    "icon": "https://wsrv.nl/?url=play-lh.googleusercontent.com/aNNCystw4PT-QnMh0kGxAo1CwJlWlEbaL3kN1tVP1muFFL6q8511ySRdaokt7IBSEw",
+    "storeUrl": "https://play.google.com/store/apps/details?id=com.sfr.android.moncompte",
+    "genre": "Tools"
+  },
+  "com.whering.app": {
+    "title": "Whering:Digital Closet Stylist",
+    "icon": "https://wsrv.nl/?url=play-lh.googleusercontent.com/4eAxzmbc1XIwGXsW4SSBBEYtnf-bS8mpyTzJhAtHDhqpf7tphotXAEVpiyBQMbUR",
+    "storeUrl": "https://play.google.com/store/apps/details?id=com.whering.app",
+    "genre": "Lifestyle"
+  },
+  "kr.eggbun.eggconvo": {
+    "title": "Eggbun: Learn Korean Fun",
+    "icon": "https://wsrv.nl/?url=play-lh.googleusercontent.com/W7IHiirVldNP4dED-uiDIrUKqHOfz4lMI-0FYnxWf0HRUElKIRqemlvlKrhXp-k3WR0",
+    "storeUrl": "https://play.google.com/store/apps/details?id=kr.eggbun.eggconvo",
+    "genre": "Education"
+  },
+  "rti.business": {
+    "title": "RTI Business",
+    "icon": "https://wsrv.nl/?url=play-lh.googleusercontent.com/2rGj2R70oxxHZH2SzjhQg49S9kuIuMlCdRa-z6i1EJOTntmtjCZqdjONMgE_FVut-iO_",
+    "storeUrl": "https://play.google.com/store/apps/details?id=rti.business",
+    "genre": "Finance"
+  },
+  "uz.i_tv.player": {
+    "title": "iTV – кино, мультфильмы и ТВ",
+    "icon": "https://wsrv.nl/?url=play-lh.googleusercontent.com/0UeqK37qarUPPp6FczP5kBe59Ee1_5-WZOGiG8o48xWlQkO92yEca8DY0XO7FJL1-FumxB9xst7uyLCG5t7qNg",
+    "storeUrl": "https://play.google.com/store/apps/details?id=uz.i_tv.player",
+    "genre": "Entertainment"
+  }
+}

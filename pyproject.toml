@@ -1,0 +1,25 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "osint-android-email"
+version = "1.0.2"
+description = "Check email registration across hundreds of Android app APIs."
+readme = "README.md"
+license = { file = "LICENSE" }
+requires-python = ">=3.10"
+dependencies = [
+    "httpx[http2]>=0.27.0",
+    "rich>=13.0.0",
+]
+
+[project.scripts]
+osint-android-email = "main:main"
+
+[tool.setuptools]
+py-modules = ["main"]
+packages   = ["core", "ui"]
+
+[tool.setuptools.package-data]
+core = ["data/*.json"]
