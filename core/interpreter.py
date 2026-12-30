@@ -8,6 +8,28 @@ from typing import Any
 
 Verdict = str  # "found" | "not_found" | "error" | "needs_auth" | "unknown"
 
+# Returned by _get_path when the field does not exist (a field set to null gives None)
+_MISSING = object()
+
+
+def _same(a: Any, b: Any) -> bool:
+    """Strict equality, like === in the TypeScript version: True is not 1."""
+    if isinstance(a, bool) != isinstance(b, bool):
+        return False
+    return a == b
+
+
+def _text(value: Any) -> str:
+    """Write a value the way the API does: true, false, null."""
+    if value is None or isinstance(value, bool):
+        return json.dumps(value)
+    return str(value)
+
+
+def _truthy(value: Any) -> bool:
+    """Same rule as the TypeScript version: an empty list or object counts as true."""
+    return isinstance(value, (dict, list)) or bool(value)
+
 
 def _get_path(obj: Any, path: str) -> Any:
     """
@@ -46,17 +68,15 @@ def _get_path(obj: Any, path: str) -> Any:
 
     current: Any = obj
     for part in parts:
-        if current is None:
-            return None
         if isinstance(current, list):
             try:
                 current = current[int(part)]
             except (ValueError, IndexError):
-                return None
+                return _MISSING
         elif isinstance(current, dict):
-            current = current.get(part)
+            current = current.get(part, _MISSING)
         else:
-            return None
+            return _MISSING
 
     return current
 
@@ -125,48 +145,54 @@ def interpret_response(
         if isinstance(body, str) and cfg["unknown_if_body_contains"] in body:
             return "unknown", f"body contains: {cfg['unknown_if_body_contains']}"
 
-    if "unknown_if_field_value" in cfg and cfg.get("field_path") and isinstance(body, dict):
+    if "unknown_if_field_value" in cfg and cfg.get("field_path") and isinstance(body, (dict, list)):
         val = _get_path(body, cfg["field_path"])
-        if val == cfg["unknown_if_field_value"]:
-            return "unknown", f"{cfg['field_path']}: {val}"
+        if _same(val, cfg["unknown_if_field_value"]):
+            return "unknown", f"{cfg['field_path']}: {_text(val)}"
 
     # ── Service-error field ──────────────────────────────────────────────────
-    if "error_if_field" in cfg and isinstance(body, dict):
+    if "error_if_field" in cfg and isinstance(body, (dict, list)):
         val = _get_path(body, cfg["error_if_field"])
-        if val == cfg.get("error_if_field_value"):
-            return "error", f"{cfg['error_if_field']}: {val}"
+        if _same(val, cfg.get("error_if_field_value")):
+            return "error", f"{cfg['error_if_field']}: {_text(val)}"
 
     # ── Error-code strategy ──────────────────────────────────────────────────
-    if "error_field" in cfg and isinstance(body, dict):
+    if "error_field" in cfg and isinstance(body, (dict, list)):
         raw = _get_path(body, cfg["error_field"])
-        if raw is not None:
-            val = str(raw)
+        if raw is not None and raw is not _MISSING:
+            val = _text(raw)
             not_found_val = cfg.get("not_found_error_value")
             found_val     = cfg.get("found_error_value")
-            if not_found_val is not None and str(not_found_val) in val:
+            # Exact match first: the not-found text can be the start of the found text
+            if found_val and val == str(found_val):
+                return "found", f"{cfg['error_field']}: {val}"
+            if not_found_val and str(not_found_val) in val:
                 return "not_found", f"{cfg['error_field']}: {val}"
-            if found_val is not None and str(found_val) in val:
+            if found_val and str(found_val) in val:
                 return "found", f"{cfg['error_field']}: {val}"
             if cfg.get("not_found_error_exclusive"):
                 return "found", f"{cfg['error_field']}: {val}"
 
     # ── Raw body matching ────────────────────────────────────────────────────
-    if "not_found_if_body_equals" in cfg and body == cfg["not_found_if_body_equals"]:
-        return "not_found", f"body: {body}"
+    if "not_found_if_body_equals" in cfg and _same(body, cfg["not_found_if_body_equals"]):
+        return "not_found", f"body: {_text(body)}"
 
     if "not_found_if_body_contains" in cfg:
         if isinstance(body, str) and cfg["not_found_if_body_contains"] in body:
             return "not_found", cfg["not_found_if_body_contains"]
+
+    if "found_if_body_equals" in cfg and _same(body, cfg["found_if_body_equals"]):
+        return "found", f"body: {_text(body)}"
 
     if "found_if_body_contains" in cfg:
         if isinstance(body, str) and cfg["found_if_body_contains"] in body:
             return "found", cfg["found_if_body_contains"]
 
     # ── Secondary field override ─────────────────────────────────────────────
-    if "not_found_override_field_path" in cfg and isinstance(body, dict):
+    if "not_found_override_field_path" in cfg and isinstance(body, (dict, list)):
         override_val = _get_path(body, cfg["not_found_override_field_path"])
-        if override_val == cfg.get("not_found_override_field_value"):
-            return "not_found", f"{cfg['not_found_override_field_path']}: {override_val}"
+        if _same(override_val, cfg.get("not_found_override_field_value")):
+            return "not_found", f"{cfg['not_found_override_field_path']}: {_text(override_val)}"
 
     # ── HTTP-status overrides ────────────────────────────────────────────────
     if cfg.get("found_if_http") and http_status in cfg["found_if_http"]:
@@ -175,29 +201,43 @@ def interpret_response(
         return "not_found", f"HTTP {http_status}"
 
     # ── Field-path strategy ──────────────────────────────────────────────────
-    if "field_path" in cfg and body:
+    if cfg.get("field_path") and _truthy(body):
         val = _get_path(body, cfg["field_path"])
 
-        if val is None and cfg.get("not_found_if_field_absent"):
+        if val is _MISSING and cfg.get("not_found_if_field_absent"):
             return "not_found", f"{cfg['field_path']}: absent"
 
-        if val is not None:
+        if val is not _MISSING:
             if cfg.get("found_if_nonempty") and isinstance(val, list):
                 if val:
-                    return "found",     f"{cfg['field_path']}: [{', '.join(str(v) for v in val)}]"
+                    return "found",     f"{cfg['field_path']}: [{', '.join(_text(v) for v in val)}]"
                 else:
                     return "not_found", f"{cfg['field_path']}: []"
 
             if cfg.get("available_means_not_found"):
-                return ("not_found" if val is True else "found"), f"{cfg['field_path']}: {val}"
+                return ("not_found" if val is True else "found"), f"{cfg['field_path']}: {_text(val)}"
 
-            found_value = cfg.get("found_value")
-            is_found = (val == found_value) if found_value is not None else bool(val)
-            return ("found" if is_found else "not_found"), f"{cfg['field_path']}: {val}"
+            if "found_values" in cfg:
+                is_found = any(_same(val, v) for v in cfg["found_values"])
+            elif "found_value" in cfg:
+                is_found = _same(val, cfg["found_value"])
+            else:
+                is_found = _truthy(val)
+            return ("found" if is_found else "not_found"), f"{cfg['field_path']}: {_text(val)}"
 
     # ── Semantic helpers ─────────────────────────────────────────────────────
     if cfg.get("empty_array_is_not_found") and isinstance(body, list) and len(body) == 0:
         return "not_found", "Empty array — no auth methods"
+    if cfg.get("found_if_nonempty") and not cfg.get("field_path") and isinstance(body, list) and body:
+        return "found", "Non-empty array"
 
     # ── Auto heuristics ──────────────────────────────────────────────────────
-    return _auto_interpret(http_status, body)
+    verdict, detail = _auto_interpret(http_status, body)
+
+    # The service has a rule but the answer does not match it (rate limit, maintenance,
+    # changed API…): a plain HTTP 200 does not prove that the account exists
+    has_rule = any(key != "notes" for key in cfg)
+    if has_rule and verdict == "found" and detail == f"HTTP {http_status}":
+        return "unknown", f"Unexpected response (HTTP {http_status})"
+
+    return verdict, detail

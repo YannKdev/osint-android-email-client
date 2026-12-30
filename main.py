@@ -220,7 +220,7 @@ def _export(collector: ResultCollector, path: Path) -> None:
 def main() -> None:
     parser = argparse.ArgumentParser(
         prog="osint-android-email",
-        description="Check email registration across 284 Android app APIs.",
+        description="Check email registration across 236 Android app APIs.",
     )
     parser.add_argument("email", help="Target email address")
     parser.add_argument(

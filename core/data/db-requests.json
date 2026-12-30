@@ -13,22 +13,7 @@
       "polarr-client-type": "Android"
     },
     "bodyType": "json",
-    "encoding": "plain",
-    "oracle_body": {
-      "path": "/v1/iam/auth/login",
-      "errors": [
-        {
-          "code": "2:1:4:8",
-          "message": "The username or password is incorrect."
-        }
-      ],
-      "message": "The username or password is incorrect.",
-      "timestamp": "2026-03-15T22:20:15.488Z",
-      "statusCode": 400,
-      "correlationId": "2444C330-20BD-11F1-9822-418BE98CEB38"
-    },
-    "oracle_email": "test@gmail.com",
-    "oracle_status": 400
+    "encoding": "plain"
   },
   "com.HolidayExtras.Tripapp": {
     "url": "https://www.holidayextras.com/dock-yard/traveller-api/graphql",
@@ -39,9 +24,9 @@
       "accept": "*/*",
       "origin": "https://www.holidayextras.com",
       "referer": "https://www.holidayextras.com/static/?",
-      "session-id": "df60cc08019c1000fe37ed8421494cb4",
+      "session-id": "ab34ef78901f3456ef90cd3456789fa2",
       "user-agent": "Mozilla/5.0 (Linux; Android 11; sdk_gphone_x86 Build/RSR1.240422.006; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/83.0.4103.106 Mobile Safari/537.36",
-      "visitor-id": "df60cf3c019c1000f93984d9ebe72acf",
+      "visitor-id": "ab34ef7b901f3456e89012e4abc89fab",
       "content-type": "application/json",
       "sec-fetch-dest": "empty",
       "sec-fetch-mode": "cors",
@@ -50,19 +35,7 @@
       "x-requested-with": "com.HolidayExtras.Tripapp"
     },
     "bodyType": "json",
-    "encoding": "plain",
-    "oracle_body": {
-      "data": {
-        "accountHintsForEmailAddress": {
-          "email": "test@gmail.com",
-          "userExtId": "87924606b4131a8aceeeae8868531fbb9712aaa07a5d3a756b26ce0f5d6ca674",
-          "__typename": "AccountHints",
-          "hasAccount": true
-        }
-      }
-    },
-    "oracle_email": "test@gmail.com",
-    "oracle_status": 200
+    "encoding": "plain"
   },
   "com.adobe.psmobile": {
     "url": "https://auth.services.adobe.com/signin/v2/users/accounts",
@@ -71,9 +44,9 @@
     "headers": {
       "accept": "application/json, text/plain, */*",
       "origin": "https://auth.services.adobe.com",
-      "referer": "https://auth.services.adobe.com/en_US/index.html?callback=https%3A%2F%2Fims-na1.adobelogin.com%2Fims%2Fadobeid%2FPSXAndroid3%2FAdobeID%2Fdevice%3Fredirect_uri%3Dhttps%253A%252F%252Ffake.domain.adobe.com%26hashed_device_id%3DwDIzR2IW0YRYLmGq8Z0qUAoD6ya-qaLg_XmzBbMdnA8%26device_name%3Dsdk_gphone_x86%26code_challenge_method%3Dplain%26use_ms_for_expiry%3Dfalse&client_id=PSXAndroid3&scope=creative_sdk%2CAdobeID%2Cfirefly_api%2Caccount_cluster.read&relay=9357acb7-1e8e-49cf-bdc3-69e7137ad14b&locale=en_US&flow_type=device&dctx_id=v%3A2%2Cs%2C1e03db90-6796-11f0-bae3-c13d0bca4b82&idp_flow_type=login&prompt=login&ab_test=clear-state%2Cgroup-transitions%2Cram3-avoid-race-condition%2Capply-new-params%7Cclear-state%2Cgroup-transitions%2Cram3-avoid-race-condition%2Capply-new-params&response_type=device&device_name=sdk_gphone_x86&hashed_device_id=wDIzR2IW0YRYLmGq8Z0qUAoD6ya-qaLg_XmzBbMdnA8&code_challenge_method=plain&redirect_uri=https%3A%2F%2Ffake.domain.adobe.com&use_ms_for_expiry=false&client_version=Adobe+Photoshop+Express_17.9.22",
+      "referer": "https://auth.services.adobe.com/en_US/index.html?callback=https%3A%2F%2Fims-na1.adobelogin.com%2Fims%2Fadobeid%2FPSXAndroid3%2FAdobeID%2Fdevice%3Fredirect_uri%3Dhttps%253A%252F%252Ffake.domain.adobe.com%26hashed_device_id%3DwDIzR2IW0YRYLmGq8Z0qUAoD6ya-qaLg_XmzBbMdnA8%26device_name%3Dsdk_gphone_x86%26code_challenge_method%3Dplain%26use_ms_for_expiry%3Dfalse&client_id=PSXAndroid3&scope=creative_sdk%2CAdobeID%2Cfirefly_api%2Caccount_cluster.read&relay=00000000-0000-4000-8000-000000000000&locale=en_US&flow_type=device&dctx_id=v%3A2%2Cs%2C1e03db90-6796-11f0-bae3-c13d0bca4b82&idp_flow_type=login&prompt=login&ab_test=clear-state%2Cgroup-transitions%2Cram3-avoid-race-condition%2Capply-new-params%7Cclear-state%2Cgroup-transitions%2Cram3-avoid-race-condition%2Capply-new-params&response_type=device&device_name=sdk_gphone_x86&hashed_device_id=wDIzR2IW0YRYLmGq8Z0qUAoD6ya-qaLg_XmzBbMdnA8&code_challenge_method=plain&redirect_uri=https%3A%2F%2Ffake.domain.adobe.com&use_ms_for_expiry=false&client_version=Adobe+Photoshop+Express_17.9.22",
       "user-agent": "Mozilla/5.0 (Linux; Android 11; sdk_gphone_x86 Build/RSR1.201013.001; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/83.0.4103.106 Mobile Safari/537.36",
-      "x-debug-id": "9357acb7-1e8e-49cf-bdc3-69e7137ad14b",
+      "x-debug-id": "00000000-0000-4000-8000-000000000000",
       "content-type": "application/json",
       "sec-fetch-dest": "empty",
       "sec-fetch-mode": "cors",
@@ -83,33 +56,7 @@
       "x-requested-with": "com.adobe.psmobile"
     },
     "bodyType": "json",
-    "encoding": "plain",
-    "oracle_body": [
-      {
-        "type": "individual",
-        "images": {
-          "50": "https://pps.services.adobe.com/api/profile/image/default/bb99dbb8-eab4-438d-ab41-f2f9f1b8ead3/50",
-          "100": "https://pps.services.adobe.com/api/profile/image/default/bb99dbb8-eab4-438d-ab41-f2f9f1b8ead3/100",
-          "115": "https://pps.services.adobe.com/api/profile/image/default/bb99dbb8-eab4-438d-ab41-f2f9f1b8ead3/115",
-          "138": "https://pps.services.adobe.com/api/profile/image/default/bb99dbb8-eab4-438d-ab41-f2f9f1b8ead3/138",
-          "230": "https://pps.services.adobe.com/api/profile/image/default/bb99dbb8-eab4-438d-ab41-f2f9f1b8ead3/230",
-          "276": "https://pps.services.adobe.com/api/profile/image/default/bb99dbb8-eab4-438d-ab41-f2f9f1b8ead3/276"
-        },
-        "status": {
-          "code": "passwordResetRequired",
-          "reason": null
-        },
-        "hasT2ELinked": true,
-        "authenticationMethods": [
-          {
-            "id": "facebook",
-            "url": "https://adobeid-na1.services.adobe.com/renga-idprovider/social/v2/signin/facebook"
-          }
-        ]
-      }
-    ],
-    "oracle_email": "test@gmail.com",
-    "oracle_status": 200
+    "encoding": "plain"
   },
   "com.adobe.scan.android": {
     "url": "https://auth.services.adobe.com/signin/v2/users/accounts",
@@ -128,33 +75,7 @@
       "x-requested-with": "com.adobe.scan.android"
     },
     "bodyType": "json",
-    "encoding": "plain",
-    "oracle_body": [
-      {
-        "type": "individual",
-        "images": {
-          "50": "https://pps.services.adobe.com/api/profile/image/default/bb99dbb8-eab4-438d-ab41-f2f9f1b8ead3/50",
-          "100": "https://pps.services.adobe.com/api/profile/image/default/bb99dbb8-eab4-438d-ab41-f2f9f1b8ead3/100",
-          "115": "https://pps.services.adobe.com/api/profile/image/default/bb99dbb8-eab4-438d-ab41-f2f9f1b8ead3/115",
-          "138": "https://pps.services.adobe.com/api/profile/image/default/bb99dbb8-eab4-438d-ab41-f2f9f1b8ead3/138",
-          "230": "https://pps.services.adobe.com/api/profile/image/default/bb99dbb8-eab4-438d-ab41-f2f9f1b8ead3/230",
-          "276": "https://pps.services.adobe.com/api/profile/image/default/bb99dbb8-eab4-438d-ab41-f2f9f1b8ead3/276"
-        },
-        "status": {
-          "code": "passwordResetRequired",
-          "reason": null
-        },
-        "hasT2ELinked": true,
-        "authenticationMethods": [
-          {
-            "id": "facebook",
-            "url": "https://adobeid-na1.services.adobe.com/renga-idprovider/social/v2/signin/facebook"
-          }
-        ]
-      }
-    ],
-    "oracle_email": "test@gmail.com",
-    "oracle_status": 200
+    "encoding": "plain"
   },
   "com.arcsoft.perfect365": {
     "url": "https://user.perfect365.com/account/account/services",
@@ -166,14 +87,20 @@
       "content-type": "application/x-www-form-urlencoded"
     },
     "bodyType": "form",
-    "encoding": "url",
-    "oracle_body": {
-      "msg": "timestamp is invalid",
-      "code": 305,
-      "data": null
+    "encoding": "url"
+  },
+  "com.atistudios.mondly.hi": {
+    "url": "https://api.mondlylanguages.com/v3/android/user/login",
+    "body": "{\"email\":\"{EMAIL}\",\"password\":\"password#1A\",\"authToken\":null,\"analytics_logs\":[],\"installation_analytics\":{\"app_version\":\"10.6.2\",\"app_build\":\"82163\",\"time_zone\":\"Etc/UTC\",\"device_token\":\"00000000-0000-4000-8000-000000000000\"},\"revenue_data\":{\"adjust_id\":null,\"singular_id\":null,\"google_ad_id\":null,\"android_id\":null},\"version\":14,\"ab_tests_query\":{\"app_name\":\"com.atistudios.mondly.hi\",\"app_code\":82163,\"api_version\":1,\"os_code\":30}}",
+    "method": "POST",
+    "headers": {
+      "user-agent": "okhttp/4.4.1",
+      "content-type": "application/json"
     },
-    "oracle_email": "test@gmail.com",
-    "oracle_status": 200
+    "bodyType": "json",
+    "encoding": "plain",
+    "use_python_proxy": true,
+    "use_nordvpn": true
   },
   "com.balaji.alt": {
     "url": "https://api.altt.studio/automatorapi/v10/user/lookup",
@@ -182,17 +109,10 @@
     "headers": {
       "connection": "Keep-Alive",
       "user-agent": "Dalvik/2.1.0 (Linux; U; Android 11; sdk_gphone_x86 Build/RSR1.201013.001)",
-      "content-type": "application/x-www-form-urlencoded; charset=UTF-8",
-      "authorization": "ZXlKaGJHY2lPaUpJVXpJMU5pSXNJblI1Y0NJNklrcFhWQ0o5LmV5SmhjSEJmYVdRaU9qRXdOakVzSW1Gd2NGOXVZVzFsSWpvaVpHVm1ZWFZzZEY5aFpHMXBiaUlzSW1GMWRHaHZjbWw2WldRaU9uUnlkV1VzSW1WNGNDSTZNVGMzTXpZMk5UYzVNQ3dpYjNkdVpYSmZhV1FpT2preU9Td2lkRzlyWlc0aU9pSjBSazlZWkRCNGNqSnRXVXBHZERRaUxDSjFjMlZ5Ym1GdFpTSTZJbVJsWm1GMWJIUmZZV1J0YVc0aWZRLm5rMTZZR0hmSk5RcWYtektxbnJOU3VBRlotUlpTanhYUUg2QXJIWC0tM1k="
+      "content-type": "application/x-www-form-urlencoded; charset=UTF-8"
     },
     "bodyType": "form",
-    "encoding": "url",
-    "oracle_body": {
-      "code": 1,
-      "result": "Valid Email"
-    },
-    "oracle_email": "test@gmail.com",
-    "oracle_status": 200
+    "encoding": "url"
   },
   "com.bandlab.bandlab": {
     "url": "https://accounts.bandlab.com/oauth/connect/token",
@@ -207,17 +127,7 @@
       "x-client-version": "11180200"
     },
     "bodyType": "form",
-    "encoding": "url",
-    "oracle_body": {
-      "error": "invalid_request",
-      "message": "Invalid username or password.",
-      "errorCode": 3,
-      "errorData": {},
-      "error_code": 3,
-      "error_description": "invalid_credentials"
-    },
-    "oracle_email": "test@gmail.com",
-    "oracle_status": 400
+    "encoding": "url"
   },
   "com.basecamp.bc3": {
     "url": "https://launchpad.37signals.com/api/authentication/profile.json?username={EMAIL_ENCODED}",
@@ -225,20 +135,11 @@
     "method": "GET",
     "headers": {
       "accept": "application/json",
-      "baggage": "sentry-environment=production,sentry-public_key=ed1fc987306a41fca2db6a6e6fabe247,sentry-release=com.basecamp.bc3%404.21.9%2B452,sentry-sample_rand=0.5735838858954327,sentry-trace_id=9acf421589af4469a65d8a87a29d71ec",
       "user-agent": "BC3 Android/4.21.9 (build 452; sdk_gphone_x86; Android 11;) Hotwire Native Android; Turbo Native Android; bridge-components: [trix];",
-      "sentry-trace": "9acf421589af4469a65d8a87a29d71ec-f2bbb4d999e048f0",
       "authorization": "Bearer null"
     },
     "bodyType": null,
-    "encoding": "url",
-    "oracle_body": {
-      "strategies": [
-        "password"
-      ]
-    },
-    "oracle_email": "john@gmail.com",
-    "oracle_status": 200
+    "encoding": "url"
   },
   "com.bitstrips.imoji": {
     "url": "https://us-east-1-bitmoji.api.snapchat.com/api/user/find",
@@ -247,15 +148,10 @@
     "headers": {
       "user-agent": "iMoji/11.83.0.1 (Google; sdk_gphone_x86; Android 30)",
       "content-type": "application/x-www-form-urlencoded; charset=UTF-8",
-      "bitmoji-user-agent": "1|com.bitstrips.imoji|11.83.0.1|Android|11|Google sdk_gphone_x86|47cd6c6a3acaa201|2.75|en_US"
+      "bitmoji-user-agent": "1|com.bitstrips.imoji|11.83.0.1|Android|11|Google sdk_gphone_x86|12cd5f7b9defa456|2.75|en_US"
     },
     "bodyType": "form",
-    "encoding": "url",
-    "oracle_body": {
-      "account_type": "bitmoji"
-    },
-    "oracle_email": "test@gmail.com",
-    "oracle_status": 200
+    "encoding": "url"
   },
   "com.bookinggroup2.economybookings": {
     "url": "https://www.economybookings.com/gapi",
@@ -269,28 +165,7 @@
       "mobile-app-version": "6.6.5"
     },
     "bodyType": "json",
-    "encoding": "plain",
-    "oracle_body": {
-      "data": {
-        "bcrm": {
-          "logIn": {
-            "guid": null,
-            "mail": null,
-            "error": 29,
-            "errorCode": null,
-            "sessionId": null,
-            "faultMessage": null,
-            "isNewRegistered": false,
-            "sentPrimaryEmailConfirmation": null
-          }
-        }
-      },
-      "extensions": {
-        "runTime": 20
-      }
-    },
-    "oracle_email": "test@gmail.com",
-    "oracle_status": 200
+    "encoding": "plain"
   },
   "com.codingiot.co.fit": {
     "url": "https://api.iot-solution.net/kotlinweb/appuser/signin",
@@ -301,44 +176,7 @@
       "content-type": "application/x-www-form-urlencoded"
     },
     "bodyType": "form",
-    "encoding": "url",
-    "oracle_body": {
-      "code": 2004,
-      "data": null,
-      "mesg": "The user does not exist, please log out and log in again",
-      "requestID": "BtMy2xYU"
-    },
-    "oracle_email": "test@gmail.com",
-    "oracle_status": 200
-  },
-  "com.viberse.www": {
-    "url": "https://api.viberse-app.com/v1/email-checker",
-    "body": "{\"email\":\"{EMAIL}\"}",
-    "method": "POST",
-    "headers": {
-      "user-agent": "okhttp/5.0.0-alpha.14",
-      "x-vbs-uuid": "9a564205-451e-4e47-915e-798213ec2076",
-      "content-type": "application/json; charset=UTF-8",
-      "x-vbs-source": "store",
-      "authorization": "Bearer",
-      "x-vbs-version": "2.12.0",
-      "x-vbs-location": "US",
-      "x-vbs-speed-level": "1",
-      "x-vbs-device-version": "30",
-      "x-vbs-device-platform": "android"
-    },
-    "bodyType": "json",
-    "encoding": "plain",
-    "oracle_body": {
-      "code": "200000",
-      "data": {
-        "type": "EMAIL",
-        "exists": true
-      },
-      "message": "OK"
-    },
-    "oracle_email": "test@gmail.com",
-    "oracle_status": 200
+    "encoding": "url"
   },
   "com.disney.starwarshub_goo": {
     "url": "https://registerdisney.go.com/jgc/v8/client/DI-STARWARSAPPS.AND-PROD/guest-flow?langPref=en-US&feature=no-password-reuse",
@@ -353,25 +191,17 @@
       "user-agent": "Mozilla/5.0 (Linux; Android 11; sdk_gphone_x86 Build/RSR1.240422.006; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/83.0.4103.106 Mobile Safari/537.36",
       "content-type": "application/json",
       "cache-control": "no-cache",
-      "correlation-id": "414168a4-6119-4742-84da-125597c7418a",
+      "correlation-id": "00000000-0000-4000-8000-000000000000",
       "sec-fetch-dest": "empty",
       "sec-fetch-mode": "cors",
       "sec-fetch-site": "same-site",
       "accept-language": "en-US,en;q=0.9",
-      "conversation-id": "36e6d2b3-df86-4cfb-8f26-14b6506967f2",
+      "conversation-id": "00000000-0000-4000-8000-000000000000",
       "oneid-reporting": "eyJjb252ZXJzYXRpb25JZCI6IjM2ZTZkMmIzLWRmODYtNGNmYi04ZjI2LTE0YjY1MDY5NjdmMiJ9",
       "x-requested-with": "com.disney.starwarshub_goo"
     },
     "bodyType": "json",
-    "encoding": "plain",
-    "oracle_body": {
-      "data": {
-        "guestFlow": "LOGIN_FLOW"
-      },
-      "error": null
-    },
-    "oracle_email": "john@gmail.com",
-    "oracle_status": 200
+    "encoding": "plain"
   },
   "com.duolingo": {
     "url": "https://android-api-cf.duolingo.com/2017-06-30/users?email={EMAIL_ENCODED}&fields=users%7BadsConfig%7Bunits%7D%2Cid%2CbetaStatus%2CblockerUserIds%2CblockedUserIds%2CclassroomLeaderboardsEnabled%2Ccourses%7BalphabetsPathProgressKey%2Cid%2Csubject%2Ctopic%2Cxp%2CauthorId%2ChealthEnabled%2CfromLanguage%2ClearningLanguage%7D%2CcreationDate%2CcurrentCourseId%2Cemail%2CemailAnnouncement%2CemailFollow%2CemailPass%2CemailPromotion%2CemailResearch%2CemailStreakFreezeUsed%2CemailWeeklyProgressReport%2CfacebookId%2CfeedbackProperties%2CfromLanguage%2CgemsConfig%7Bgems%2CgemsPerSkill%2CuseGems%7D%2CgoogleId%2ChasFacebookId%2ChasGoogleId%2ChasRecentActivity15%2Chealth%7BeligibleForFreeRefill%2ChealthEnabled%2CuseHealth%2Chearts%2CmaxHearts%2CsecondsPerHeartSegment%2CsecondsUntilNextHeartSegment%2CnextHeartEpochTimeMs%2CunlimitedHeartsAvailable%7D%2CinviteURL%2CemailUniversalPractice%2CpushUniversalPractice%2CjoinedClassroomIds%2ClastResurrectionTimestamp%2ClearningLanguage%2Cname%2CfirstName%2ClastName%2CobservedClassroomIds%2CoptionalFeatures%7Bid%2Cstatus%7D%2CpersistentNotifications%2CphoneNumber%2Cpicture%2CplusDiscounts%7BexpirationEpochTime%2CdiscountType%2CsecondsUntilExpiration%2CisActivated%7D%2CprivacySettings%2CpushAnnouncement%2CpushEarlyBird%2CpushFamilyPlanNudge%2CpushFriendStreakNudge%2CpushFriendsQuestNudge%2CpushNightOwl%2CpushFollow%2CpushLeaderboards%2CpushPassed%2CpushPromotion%2CpushStreakFreezeUsed%2CpushStreakSaver%2CpushSchoolsAssignment%2CrewardBundles%7Bid%2CrewardBundleType%2Crewards%7Bid%2Cconsumed%2Camount%2CitemId%2Ccurrency%2CeligibleThreshold%2CrewardType%2Citems%7BitemType%2Camount%7D%2Cweight%2CisAdReward%7D%7D%2Croles%2CshakeToReportEnabled%2CshouldForceConnectPhoneNumber%2CshouldPreventMonetizationForSchoolsUser%2CsmsAll%2CshopItems%7Bid%2CpurchaseDate%2CpurchasePrice%2Cquantity%2CsubscriptionInfo%7Bcurrency%2CexpectedExpiration%2CisFreeTrialPeriod%2CperiodLength%2Cprice%2CproductId%2Crenewer%2Crenewing%2CvendorPurchaseId%7D%2CexpectedExpirationDate%2CpurchaseId%2CpurchasedByUserId%2CremainingEffectDurationInSeconds%2CxpBoostMultiplier%2CexpirationEpochTime%2CfamilyPlanInfo%7BownerId%2CsecondaryMembers%2CinviteToken%2CpendingInvites%7BfromUserId%2CtoUserId%2Cstatus%2CsubscriptionItemType%2CsentTime%7D%2CupgradeNudge%7BreceiverId%2CsenderId%2CeventTimestamp%2Ctracking%7D%7D%2Ccontext%7D%2Cstreak%2CstreakData%7Blength%2CstartTimestamp%2CupdatedTimestamp%2CupdatedTimeZone%2CxpGoal%7D%2CsubscriptionConfigs%7BisInBillingRetryPeriod%2CisInGracePeriod%2CvendorPurchaseId%2CproductId%2CpauseStart%2CpauseEnd%2CreceiptSource%7D%2Ctimezone%2CtotalXp%2CtrackingProperties%2CuniversalPracticeNotifyTime%2Cusername%2CuseUniversalSmartReminderTime%2CxpGains%7Btime%2Cxp%2CeventType%2CskillId%7D%2CxpGoal%2CzhTw%2CtimerBoostConfig%7BtimerBoosts%2CtimePerBoost%2ChasFreeTimerBoost%7D%2CenableSpeaker%2CchinaUserModerationRecords%7Bcontent%2Cdecision%2Crecord_identifier%2Crecord_type%2Csubmission_time%2Cuser_id%7D%2ChasPlus%2CsubscriberLevel%2CadRequestAgeGroup%7D",
@@ -379,31 +209,10 @@
     "method": "GET",
     "headers": {
       "accept": "application/json",
-      "user-agent": "Duodroid/6.69.3 Dalvik/2.1.0 (Linux; U; Android 11; sdk_gphone_x86 Build/RSR1.240422.006)",
-      "x-amzn-trace-id": "User=0"
+      "user-agent": "Duodroid/6.69.3 Dalvik/2.1.0 (Linux; U; Android 11; sdk_gphone_x86 Build/RSR1.240422.006)"
     },
     "bodyType": null,
-    "encoding": "url",
-    "oracle_body": {
-      "users": [
-        {
-          "id": 0,
-          "name": "",
-          "roles": [],
-          "streak": 0,
-          "courses": [],
-          "hasPlus": false,
-          "picture": "https://simg-ssl.duolingo.com/ssr-avatars/235830/SSR-xCeMCQ6OUd",
-          "username": "",
-          "hasGoogleId": false,
-          "fromLanguage": "",
-          "hasFacebookId": false,
-          "hasRecentActivity15": false
-        }
-      ]
-    },
-    "oracle_email": "test@gmail.com",
-    "oracle_status": 200
+    "encoding": "url"
   },
   "com.epic.docubay": {
     "url": "https://newuiprod-dbapi.docubay.com/users/check/account?auth_token=Wu2nqxjpernTOXNm36v7Zi1ae0EWmACO",
@@ -418,15 +227,7 @@
       "cache-control": "public, max-age=5"
     },
     "bodyType": "json",
-    "encoding": "plain",
-    "oracle_body": {
-      "device": "app_android",
-      "message": "Success",
-      "success": true,
-      "is_exist": true
-    },
-    "oracle_email": "test@gmail.com",
-    "oracle_status": 200
+    "encoding": "plain"
   },
   "com.fiton.android": {
     "url": "https://api.fitonapp.com/api/v1/user/exist",
@@ -434,7 +235,7 @@
     "method": "POST",
     "headers": {
       "_n": "YBQ06HCB",
-      "_s": "waCZXYNGQ6I/wQANgb4lVix2/L0Llq9NEmpjyLTJTl0=",
+      "_s": "abCDEFABC0E/fABCde8aBcd3/F5Bcd9FAbcdeFABCd1=",
       "_t": "2026-03-09T23:41:43Z",
       "platform": "Android",
       "timezone": "Etc/UTC",
@@ -446,17 +247,7 @@
       "show-move-based-workouts": "1"
     },
     "bodyType": "json",
-    "encoding": "plain",
-    "oracle_body": {
-      "msg": "",
-      "code": 200,
-      "data": {
-        "exist": true
-      },
-      "status": "OK"
-    },
-    "oracle_email": "test@gmail.com",
-    "oracle_status": 200
+    "encoding": "plain"
   },
   "com.frograms.wplay": {
     "url": "https://watcha.com/api/validations/email.json",
@@ -466,30 +257,22 @@
       "accept": "application/vnd.frograms+json;version=5",
       "user-agent": "Dalvik/2.1.0 (Linux; U; Android 11; sdk_gphone_x86 Build/RSR1.240422.006)/WatchaPlay-Android/1.21.0",
       "content-type": "application/x-www-form-urlencoded",
-      "x-frograms-ad-id": "5558d16a-2fa7-43d6-9851-cf353d587ab3",
+      "x-frograms-ad-id": "00000000-0000-4000-8000-000000000000",
       "x-frograms-client": "Mars-Android",
       "x-frograms-version": "1.21.0",
       "x-frograms-app-code": "mars",
       "x-frograms-os-version": "30",
       "x-frograms-device-name": "Google sdk_gphone_x86",
-      "x-frograms-firebase-id": "f6pHkNZRRZm5X3_kWEJbpy",
+      "x-frograms-firebase-id": "a2cDeFABCDe2A4_cDEFabc",
       "x-frograms-mars-screen": "2340x1080/2.8/440/xxhdpi",
       "x-frograms-mars-ui-mode": "normal",
-      "x-frograms-firebase-token": "f6pHkNZRRZm5X3_kWEJbpy:APA91bF2fjeLh_zX9rAgcI1TF2K_stZA5Lbi-kr294LhmQfvze7Fm8YEUCFJIaqj4Bn9Pcp0rriDEyULKGmPC_gGoEjaksgGrsDPr4X0Yc459-SMLNCfBV8",
       "x-frograms-network-status": "cellular",
-      "x-frograms-device-identifier": "R29vZ2xlIHNka19ncGhvbmVfeDg2LTc4YmNjYzVlLTFlYTEtNDNkZC04ZWU5LTJmYWYzMzU4N2IyMw==",
+      "x-frograms-device-identifier": "A23dE6abCDEfa45deFabcdEfaBc8EFa2CdEfAbCdEFAbCDEfABCdEF56CDE0ABCdEFAbCdE2A4CdEf==",
       "x-frograms-user-signed-in-flag": "0",
       "x-frograms-push-notification-flag": "1"
     },
     "bodyType": "form",
-    "encoding": "url",
-    "oracle_body": {
-      "valid": false,
-      "message": "test@gmail.com으로 가입하셨던 것 같아요. 비밀번호를 입력하고 이메일로 로그인해주세요.",
-      "invalid_reason": "taken"
-    },
-    "oracle_email": "test@gmail.com",
-    "oracle_status": 200
+    "encoding": "url"
   },
   "com.glovo": {
     "url": "https://api.glovoapp.com/v3/customers/auth/{EMAIL}/methods",
@@ -500,10 +283,10 @@
       "user-agent": "android-customer/5.360.1-388640-Production",
       "glovo-app-type": "customer",
       "accept-language": "en",
-      "glovo-adjust-id": "803e1aabcc5d5bcc1fb7415cc33cd6a9",
+      "glovo-adjust-id": "123d5fabcd1f3bcd7fa0123fa67de0a2",
       "glovo-app-build": "388640",
-      "glovo-device-urn": "glv:device:ddb7c841-a0a2-48fa-8f0f-90af07dedb60",
-      "glovo-request-id": "510c7809-8fdb-42ea-9672-550567fd0ad3",
+      "glovo-device-urn": "glv:device:00000000-0000-4000-8000-000000000000",
+      "glovo-request-id": "00000000-0000-4000-8000-000000000000",
       "glovo-api-version": "14",
       "glovo-app-version": "5.360.1",
       "glovo-client-info": "android-customer/5.360.1-388640-Production",
@@ -511,27 +294,18 @@
       "glovo-app-platform": "Android",
       "glovo-language-code": "en",
       "glovo-device-osversion": "11",
-      "glovo-perseus-client-id": "1773585975830.132292102788118286.cV7aFeCd7X",
-      "glovo-dynamic-session-id": "8495fc3a-8464-4d2c-93d6-f865285eeef4",
-      "glovo-perseus-session-id": "1773585975831.226218699640175745.blbKLDvEfe",
+      "glovo-perseus-client-id": "1234567890123.456789012345678901.bC4eFaBc0E",
+      "glovo-dynamic-session-id": "00000000-0000-4000-8000-000000000000",
+      "glovo-perseus-session-id": "1234567890123.456789012345678901.bcdEFAbCde",
       "glovo-app-development-state": "Production",
       "glovo-current-location-accuracy": "5.0",
-      "glovo-current-location-latitude": "39.237255",
+      "glovo-current-location-latitude": "40.4168",
       "glovo-perseus-session-timestamp": "1773585975832",
-      "glovo-current-location-longitude": "-123.1500317",
+      "glovo-current-location-longitude": "-3.7038",
       "glovo-current-location-timestamp": "1773585983622"
     },
     "bodyType": null,
-    "encoding": "plain",
-    "oracle_body": {
-      "data": {
-        "authenticationMethods": [
-          "PASSWORD"
-        ]
-      }
-    },
-    "oracle_email": "test@gmail.com",
-    "oracle_status": 200
+    "encoding": "plain"
   },
   "com.houzz.app": {
     "url": "https://api.houzz.com/api?version=193&method=createUser&format=json&deviceType=andrphone&dateFormat=sec&req=953b5602-b064-4794-99f7-5aa3f8e8e034_13&build=32664&gqlTypes=ababa4ba3bc2a4%7Ea%7Ea4%7Ea2&&email={EMAIL_ENCODED}&ev=1&",
@@ -540,7 +314,7 @@
     "headers": {
       "x-ol-mid": "-1",
       "user-agent": "okhttp/4.12.0",
-      "x-ol-flow-id": "7cdf725d-fa15-4d9b-8ad8-e0342e4a3213",
+      "x-ol-flow-id": "00000000-0000-4000-8000-000000000000",
       "x-ol-product": "Houzz",
       "ztml-version": "1",
       "x-houzz-api-ts": "1773535334869",
@@ -563,19 +337,8 @@
     },
     "bodyType": null,
     "encoding": "url",
-    "oracle_body": {
-      "Ack": "Success",
-      "UserId": "",
-      "Version": "193",
-      "Username": "",
-      "AuthToken": "",
-      "Timestamp": "1773616675",
-      "UserCreated": "false",
-      "SSLAuthToken": "",
-      "isExistingUser": "true"
-    },
-    "oracle_email": "test@gmail.com",
-    "oracle_status": 200
+    "use_python_proxy": true,
+    "use_nordvpn": true
   },
   "com.hulu.plus": {
     "url": "https://home.hulu.com/v2/users/status?email={EMAIL_ENCODED}",
@@ -587,27 +350,11 @@
       "x-hulu-user-agent": "androidv4/6.23.0+14737115-google/5fe3ec61720c8861;OS_30,MODEL_sdk_gphone_x86"
     },
     "bodyType": null,
-    "encoding": "url",
-    "oracle_body": {
-      "dss_identity": {
-        "idp_id": "{{REDACTED}}",
-        "blocked": false,
-        "pending_delete": false,
-        "security_flagged": false,
-        "password_reset_required": true
-      },
-      "hulu_account": {
-        "id": 0,
-        "status": "incomplete:password_not_set"
-      },
-      "is_converged": true
-    },
-    "oracle_email": "test@gmail.com",
-    "oracle_status": 200
+    "encoding": "url"
   },
   "app.threesome.dating": {
     "url": "https://www.3ndr.app/unite/app/login",
-    "body": "password=password%231A&clientType=2&deviceUniqueID=-920917260-a9fb1de9-2c53-48e7-ab00-fe994d18fc5c&device=sdk_gphone_x86&version=3.0.1&email={EMAIL_ENCODED}",
+    "body": "password=password%231A&clientType=2&deviceUniqueID=-920917260-00000000-0000-4000-8000-000000000000&device=sdk_gphone_x86&version=3.0.1&email={EMAIL_ENCODED}",
     "method": "POST",
     "headers": {
       "connection": "Keep-Alive",
@@ -615,10 +362,20 @@
       "content-type": "application/x-www-form-urlencoded"
     },
     "bodyType": "form",
-    "encoding": "url",
-    "oracle_body": null,
-    "oracle_email": "test@gmail.com",
-    "oracle_status": 200
+    "encoding": "url"
+  },
+  "com.atistudios.ispeak.fr": {
+    "url": "https://api.mondlylanguages.com/v3/android/user/login",
+    "body": "{\"email\":\"{EMAIL}\",\"password\":\"password#1A\",\"authToken\":null,\"analytics_logs\":[],\"installation_analytics\":{\"app_version\":\"10.16.3\",\"app_build\":\"82606\",\"time_zone\":\"Etc/UTC\",\"device_token\":\"00000000-0000-4000-8000-000000000000\"},\"revenue_data\":{\"adjust_id\":null,\"singular_id\":null,\"google_ad_id\":null,\"android_id\":null},\"version\":15,\"ab_tests_query\":{\"app_name\":\"com.atistudios.ispeak.fr\",\"app_code\":82606,\"api_version\":1,\"os_code\":30}}",
+    "method": "POST",
+    "headers": {
+      "user-agent": "okhttp/4.11.0",
+      "content-type": "application/json"
+    },
+    "bodyType": "json",
+    "encoding": "plain",
+    "use_python_proxy": true,
+    "use_nordvpn": true
   },
   "com.stridehealth.drive": {
     "url": "https://proxy.stridehealth.com/user/service/gateway-auth/login",
@@ -626,18 +383,12 @@
     "method": "POST",
     "headers": {
       "user-agent": "Stride/26.1.0 (variant:com.stridehealth.drive; Android; Android 11; google sdk_gphone_x86)",
-      "x-device-id": "539486e4-dd57-40ba-8282-d9f4910beaa5",
+      "x-device-id": "00000000-0000-4000-8000-000000000000",
       "content-type": "application/json; charset=UTF-8",
       "accept-language": "en-US"
     },
     "bodyType": "json",
-    "encoding": "plain",
-    "oracle_body": {
-      "status": "ERROR",
-      "message": "User not found"
-    },
-    "oracle_email": "test@gmail.com",
-    "oracle_status": 404
+    "encoding": "plain"
   },
   "com.manoramaonline.mmtv": {
     "url": "https://id.manoramaonline.com/token?sso_version=2",
@@ -650,13 +401,7 @@
       "x-certificate-fingerprint": "FD:E4:DF:DE:2A:6F:0A:2D:07:DF:2A:D2:0B:85:C1:0D:E0:BA:F7:6E"
     },
     "bodyType": "form",
-    "encoding": "url",
-    "oracle_body": {
-      "error": "invalid_grant",
-      "error_description": "Email and Password do not match"
-    },
-    "oracle_email": "john@gmail.com",
-    "oracle_status": 400
+    "encoding": "url"
   },
   "com.viva.vivaone": {
     "url": "https://www.googleapis.com/identitytoolkit/v3/relyingparty/verifyPassword?key=AIzaSyB11zdZFXrNJs0hWJGfzNrLSDOC9rAH1Rc",
@@ -674,22 +419,7 @@
       "x-firebase-client": "H4sIAAAAAAAAAKtWykhNLCpJSk0sKVayio7VUSpLLSrOzM9TslIyUqoFAFyivEQfAAAA"
     },
     "bodyType": "json",
-    "encoding": "plain",
-    "oracle_body": {
-      "error": {
-        "code": 400,
-        "errors": [
-          {
-            "domain": "global",
-            "reason": "invalid",
-            "message": "INVALID_PASSWORD"
-          }
-        ],
-        "message": "INVALID_PASSWORD"
-      }
-    },
-    "oracle_email": "test@gmail.com",
-    "oracle_status": 400
+    "encoding": "plain"
   },
   "com.microsoft.designer": {
     "url": "https://odc.officeapps.live.com/odc/v2.1/idp?hm=0&emailAddress={EMAIL_ENCODED}&_=1773273189540",
@@ -703,7 +433,7 @@
       "sec-fetch-mode": "cors",
       "sec-fetch-site": "same-origin",
       "accept-language": "en-US,en;q=0.9",
-      "x-correlationid": "b6b0b35b-7211-4495-90a7-4df3def845be",
+      "x-correlationid": "00000000-0000-4000-8000-000000000000",
       "x-oneauth-appid": "com.microsoft.designer",
       "x-requested-with": "XMLHttpRequest",
       "x-office-platform": "Android",
@@ -713,12 +443,7 @@
       "enlightened-hrd-client": "1"
     },
     "bodyType": null,
-    "encoding": "url",
-    "oracle_body": {
-      "account": "MSAccount"
-    },
-    "oracle_email": "test@gmail.com",
-    "oracle_status": 200
+    "encoding": "url"
   },
   "com.microsoft.teams": {
     "url": "https://odc.officeapps.live.com/odc/emailhrd/getidp?hm=1&emailAddress={EMAIL}",
@@ -728,7 +453,7 @@
       "connection": "Keep-Alive",
       "hrd-prefer": "EDPS",
       "user-agent": "Dalvik/2.1.0 (Linux; U; Android 11; sdk_gphone_x86 Build/RSR1.240422.006)",
-      "x-correlationid": "5bf8a0cf-961f-46b7-a759-42a8bd05ac5a",
+      "x-correlationid": "00000000-0000-4000-8000-000000000000",
       "x-oneauth-appid": "com.microsoft.teams",
       "x-office-version": "1416/1.0.0.2026033106",
       "x-office-platform": "Android",
@@ -739,10 +464,7 @@
       "x-office-platform-version": "30"
     },
     "bodyType": null,
-    "encoding": "plain",
-    "oracle_body": "MSAccount",
-    "oracle_email": "test@gmail.com",
-    "oracle_status": 200
+    "encoding": "plain"
   },
   "com.mmtv.manoramamax.android": {
     "url": "https://id.manoramaonline.com/token?sso_version=2",
@@ -755,30 +477,7 @@
       "x-certificate-fingerprint": "84:5F:C4:C3:4D:C7:5E:F5:C8:09:4C:4B:B5:D9:FE:23:83:41:4E:74"
     },
     "bodyType": "form",
-    "encoding": "url",
-    "oracle_body": {
-      "error": "invalid_grant",
-      "error_description": "Email and Password do not match"
-    },
-    "oracle_email": "john@gmail.com",
-    "oracle_status": 400
-  },
-  "com.nordpass.android.app.password.manager": {
-    "url": "https://api.nordpass.com/v1/users/oauth/providers?email={EMAIL_ENCODED}",
-    "body": null,
-    "method": "GET",
-    "headers": {
-      "user-agent": "NordPass android (playstore/5.10.3 501003) Android 11",
-      "x-request-id": "android-18222ad1-09e2-4350-826fd76e096b5783"
-    },
-    "bodyType": null,
-    "encoding": "url",
-    "oracle_body": {
-      "region": "us",
-      "provider": "business_auth"
-    },
-    "oracle_email": "test@gmail.com",
-    "oracle_status": 200
+    "encoding": "url"
   },
   "com.orange.owtv": {
     "url": "https://api.sso-f.orange.fr/v3/authenticate/authnmeansavailability?authnMeansType=mobileConnect%2CpermanentPassword%2CauthnByApp&login={EMAIL_ENCODED}&loginType=email",
@@ -791,42 +490,11 @@
       "x-signature": "SDKAPI-nh5kQ2Q8zC6hmWlE91f5nbb9xBN7fQTCsb//YaMsJY8=",
       "x-timestamp": "20260315T011504+0000",
       "x-package-id": "com.orange.owtv",
-      "x-csso-deviceid": "450330d9-6648-7f5c-69a1-af6be75e26e9",
+      "x-csso-deviceid": "00000000-0000-4000-8000-000000000000",
       "x-csso-deviceidtype": "APPSET_APP"
     },
     "bodyType": null,
-    "encoding": "url",
-    "oracle_body": {
-      "code": "2085",
-      "message": "temporary password",
-      "location": "https://login.orange.fr/mdp/?login=test@gmail.com"
-    },
-    "oracle_email": "test@gmail.com",
-    "oracle_status": 403
-  },
-  "com.petsmart.consumermobile": {
-    "url": "https://apim.petsmart.com/mobile/v1/customers/email",
-    "body": "{\"email\":\"{EMAIL}\",\"locale\":\"en-US\",\"xPetmConsumer\":\"DemandWareUS\"}",
-    "method": "POST",
-    "headers": {
-      "baggage": "sentry-environment=prod,sentry-public_key=0fcaf90d40c92bf1ca3e235d14965be8,sentry-release=com.petsmart.consumermobile%4014.4.0%2B323,sentry-replay_id=2cb89fc573c849ad845e80ae72362389,sentry-sample_rand=0.8323199951006819,sentry-trace_id=c4eba5cdb7fa46b2b5b02ec77a43ad30",
-      "user-agent": "PetSmart-release Build Number: 14.4.0 Android OS: 11 API: 30-okhttp",
-      "content-type": "application/json",
-      "sentry-trace": "c4eba5cdb7fa46b2b5b02ec77a43ad30-f0e5031e2276404e",
-      "x-petm-channel": "Android",
-      "x-petm-consumer-country": "US",
-      "ocp-apim-subscription-key": "nJ6tWCNkBachwJNjk0GgfcCYukWd9xr8AGepzBgY4ops1uj6"
-    },
-    "bodyType": "json",
-    "encoding": "plain",
-    "oracle_body": {
-      "errors": {},
-      "result": "AccountExists",
-      "isFailure": false,
-      "isSuccess": true
-    },
-    "oracle_email": "test@gmail.com",
-    "oracle_status": 200
+    "encoding": "url"
   },
   "com.safetyculture.iauditor": {
     "url": "https://app.safetyculture.com/api/v3/identity/v1/authentication:LoginType",
@@ -846,15 +514,7 @@
       "x-requested-with": "com.safetyculture.iauditor"
     },
     "bodyType": "json",
-    "encoding": "plain",
-    "oracle_body": {
-      "type": 1,
-      "connections": [],
-      "mfa_preferences": null,
-      "principal_username": "admin@gmail.com"
-    },
-    "oracle_email": "admin@gmail.com",
-    "oracle_status": 200
+    "encoding": "plain"
   },
   "com.sspt.aol": {
     "url": "https://api.artofliving.app/artoflivingapi/v10/user/lookup",
@@ -862,19 +522,10 @@
     "method": "POST",
     "headers": {
       "user-agent": "okhttp/5.0.0-alpha.2",
-      "content-type": "application/x-www-form-urlencoded",
-      "authorization": "ZXlKaGJHY2lPaUpJVXpJMU5pSXNJblI1Y0NJNklrcFhWQ0o5LmV5SmhkWFJvYjNKcGVtVmtJanAwY25WbExDSjFjMlZ5Ym1GdFpTSTZJbVJsWm1GMWJIUmZZV1J0YVc0aUxDSjBiMnRsYmlJNklqVm1aREZqWmpKbVl6bG1ORFVpTENKaGNIQmZhV1FpT2pjeE55d2liM2R1WlhKZmFXUWlPalUzTUN3aVlYQndYMjVoYldVaU9pSmtaV1poZFd4MFgyRmtiV2x1SWl3aVpYaHdJam94TnpjME5EYzFPVFF4ZlEuWUhvVHZXTktaZGNQQ3psdEkxbVBwSmMyMnRmejMzS2RETGljdjV4ak1Qcw=="
+      "content-type": "application/x-www-form-urlencoded"
     },
     "bodyType": "form",
-    "encoding": "url",
-    "oracle_body": {
-      "code": 1,
-      "result": "Valid Email",
-      "status": "active",
-      "user_id": 173758
-    },
-    "oracle_email": "test@gmail.com",
-    "oracle_status": 200
+    "encoding": "url"
   },
   "com.yog4lyf.beginneryoga": {
     "url": "https://www.googleapis.com/identitytoolkit/v3/relyingparty/verifyPassword?key=AIzaSyCgBf2Fs8YF3F8KEGK6EuuQZZtzehjq9sE",
@@ -893,42 +544,7 @@
       "x-firebase-appcheck": "eyJlcnJvciI6IlVOS05PV05fRVJST1IifQ=="
     },
     "bodyType": "json",
-    "encoding": "plain",
-    "oracle_body": {
-      "error": {
-        "code": 400,
-        "errors": [
-          {
-            "domain": "global",
-            "reason": "invalid",
-            "message": "INVALID_PASSWORD"
-          }
-        ],
-        "message": "INVALID_PASSWORD"
-      }
-    },
-    "oracle_email": "john@gmail.com",
-    "oracle_status": 400
-  },
-  "de.metro.alex.customer.digitalcard.metro": {
-    "url": "https://idam.metrosystems.net/authorize/api/oauth2/access_token",
-    "body": "grant_type=password&client_id=MCOMPANION_ANDROID_361&client_secret=BmqkddxMSF&realm_id=ALEX_REALM&username={EMAIL_ENCODED}&password=password%231A&user_type=CUST",
-    "method": "POST",
-    "headers": {
-      "calltreeid": "57cffca7-1a22-43b3-96f4-a8a3439e9aa0",
-      "user-agent": "Companion/;de.metro.alex.customer.digitalcard.metro (3.79.1/33251); Google sdk_gphone_x86 (Android 11); en_US",
-      "content-type": "application/x-www-form-urlencoded",
-      "x-correlation-id": "57cffca7-1a22-43b3-96f4-a8a3439e9aa0"
-    },
-    "bodyType": "form",
-    "encoding": "url",
-    "oracle_body": {
-      "error": "invalid_grant",
-      "error_uri": "https://confluence.metrosystems.net/display/IDAM/IDAM+APIs+Error+Codes",
-      "error_description": "0201002"
-    },
-    "oracle_email": "test@gmail.com",
-    "oracle_status": 400
+    "encoding": "plain"
   },
   "net.dotpicko.dotpict": {
     "url": "https://www.googleapis.com/identitytoolkit/v3/relyingparty/verifyPassword?key=AIzaSyAioFuONBdnrUJ5WRFlAUtX4k48gZ3b1UQ",
@@ -946,22 +562,7 @@
       "x-firebase-client": "H4sIAAAAAAAAAKtWykhNLCpJSk0sKVayio7VUSpLLSrOzM9TslIyUqoFAFyivEQfAAAA"
     },
     "bodyType": "json",
-    "encoding": "plain",
-    "oracle_body": {
-      "error": {
-        "code": 400,
-        "errors": [
-          {
-            "domain": "global",
-            "reason": "invalid",
-            "message": "INVALID_PASSWORD"
-          }
-        ],
-        "message": "INVALID_PASSWORD"
-      }
-    },
-    "oracle_email": "test@gmail.com",
-    "oracle_status": 400
+    "encoding": "plain"
   },
   "org.owline.kasirpintarpro": {
     "url": "https://api.kasirpintar.co.id/api/v3/checkEmail",
@@ -973,46 +574,7 @@
       "content-type": "application/x-www-form-urlencoded"
     },
     "bodyType": "form",
-    "encoding": "url",
-    "oracle_body": {
-      "otp": [
-        {
-          "name": "otp_wa_web",
-          "value_int": 1,
-          "value_float": 2
-        },
-        {
-          "name": "otp_sms_web",
-          "value_int": 0,
-          "value_float": 0
-        },
-        {
-          "name": "otp_sms_pro",
-          "value_int": 0,
-          "value_float": 0
-        },
-        {
-          "name": "otp_sms_free",
-          "value_int": 0,
-          "value_float": 0
-        },
-        {
-          "name": "otp_wa_free",
-          "value_int": 0,
-          "value_float": 3
-        },
-        {
-          "name": "otp_wa_web2",
-          "value_int": 0,
-          "value_float": 3
-        }
-      ],
-      "mode": 1,
-      "exist": 1,
-      "status": "email-exist"
-    },
-    "oracle_email": "test@gmail.com",
-    "oracle_status": 200
+    "encoding": "url"
   },
   "com.onshape.app": {
     "url": "https://cad.onshape.com/api/v12/users/logininfo",
@@ -1025,17 +587,7 @@
       "accept-language": "en-US"
     },
     "bodyType": "json",
-    "encoding": "plain",
-    "oracle_body": {
-      "code": 0,
-      "status": 409,
-      "message": "Email is already in use.",
-      "moreInfoUrl": "",
-      "errorMessageCode": 0,
-      "conflictingObjectId": null
-    },
-    "oracle_email": "test@gmail.com",
-    "oracle_status": 409
+    "encoding": "plain"
   },
   "com.ant.cozum.izle": {
     "url": "https://test.antrenmanyayincilik.com/cozumizle/user_login.php",
@@ -1047,17 +599,11 @@
       "content-type": "application/x-www-form-urlencoded; charset=UTF-8"
     },
     "bodyType": "form",
-    "encoding": "url",
-    "oracle_body": {
-      "result": "false",
-      "message": "Kullanıcı hesabınız aktif değil. Giriş için lütfen kayıt sonrası mail adresinize gönderilen onay linkine tıklayarak hesabınızı aktif hale getiriniz."
-    },
-    "oracle_email": "test@gmail.com",
-    "oracle_status": 200
+    "encoding": "url"
   },
   "com.kannadamatrimony": {
     "url": "https://g.bharatmatrimony.com/",
-    "body": "{\"operationName\":\"loginWithPassword\",\"variables\":{\"credential\":{\"password\":\"password#1A\",\"appType\":\"MOBILE\",\"userId\":{\"email\":\"{EMAIL}\",\"type\":\"EMAIL\"}},\"input\":{\"appType\":136,\"appVersion\":12.8,\"appVersionCode\":366,\"authType\":2,\"source\":\"DIRECT\",\"device\":{\"brand\":\"Google\",\"device\":\"generic_x86_arm\",\"display\":\"\",\"fingerprint\":\"google/raven/raven:11/RSR1.201013.001/6903271:user/release-keys\",\"id\":\"e64e7cb2a52f9e5f\",\"manufacturer\":\"Google\",\"model\":\"Sdk_gphone_x86\",\"sku\":\"\",\"product\":\"sdk_gphone_x86\",\"user\":\"\",\"os\":\"11\",\"codename\":\"12.8\",\"release\":\"11\",\"serialNumber\":\"\",\"name\":\"\",\"webPackage\":\"com.google.android.webview\",\"webVersion\":\"83.0.4103.106\",\"webVersionCode\":\"410410681\",\"notificationChannels\":\"{\\\"Promotions\\\":3,\\\"User+Communications\\\":3,\\\"Instance+Notifications\\\":4,\\\"System+Alerts\\\":3}\"},\"loginCount\":0,\"networkInfo\":{\"carrierName\":\"T-Mobile+-+US\",\"networkType\":\"WIFI\",\"signalStrength\":\"SignalStrength:{mCdma=CellSignalStrengthCdma:+cdmaDbm=2147483647+cdmaEcio=2147483647+evdoDbm=2147483647+evdoEcio=2147483647+evdoSnr=2147483647+level=0,mGsm=CellSignalStrengthGsm:+rssi=2147483647+ber=2147483647+mTa=2147483647+mLevel=0,mWcdma=CellSignalStrengthWcdma:+ss=2147483647+ber=2147483647+rscp=2147483647+ecno=2147483647+level=0,mTdscdma=CellSignalStrengthTdscdma:+rssi=2147483647+ber=2147483647+rscp=2147483647+level=0,mLte=CellSignalStrengthLte:+rssi=2147483647+rsrp=-100+rsrq=-10+rssnr=3+cqi=7+ta=200+level=3+parametersUseForLevel=0,mNr=CellSignalStrengthNr:{+csiRsrp+=+2147483647+csiRsrq+=+2147483647+csiSinr+=+2147483647+ssRsrp+=+2147483647+ssRsrq+=+2147483647+ssSinr+=+2147483647+level+=+0+parametersUseForLevel+=+0+},primary=CellSignalStrengthLte}\"},\"deviceToken\":\"\",\"sessionFlag\":true,\"userType\":\"EMAIL\",\"pushNotificationSetting\":1}},\"query\":\"query loginWithPassword($input: LoginInput!, $credential: PasswordCredentialInput, $userInfoCredential2: commonInput) {\\n  loginWithPassword(input: $input, credential: $credential) {\\n    userId\\n    tokenInfo {\\n      accessToken\\n      expiresIn\\n      refreshToken\\n      refreshExpiresIn\\n      tokenType\\n      __typename\\n    }\\n    userInfo(input: $input, credential: $userInfoCredential2) {\\n      matriId\\n      name\\n      userDetail {\\n        bouncedEmail\\n        catalogVersion\\n        chatPaymentAssistanceURL\\n        chatURL\\n        sessionId\\n        daysSinceRegistration\\n        featureFlags\\n        gender\\n        helpLineNumber {\\n          payment\\n          paid\\n          prime\\n          whatsApp\\n          __typename\\n        }\\n        intermediatePage {\\n          buildParams\\n          type\\n          url\\n          intermediatePageType\\n          __typename\\n        }\\n        ipCountry\\n        isAppUpdateAvailable\\n        isPaid\\n        isPhoneVerified\\n        isUpdateMandatory\\n        notificationTrackType\\n        photoDomain\\n        profileCreatedBy\\n        profileStatus\\n        responseCode\\n        rewardPoints\\n        webviewURL\\n        __typename\\n      }\\n      userId\\n      tokenId\\n      encId\\n      __typename\\n    }\\n    __typename\\n  }\\n}\"}",
+    "body": "{\"operationName\":\"loginWithPassword\",\"variables\":{\"credential\":{\"password\":\"password#1A\",\"appType\":\"MOBILE\",\"userId\":{\"email\":\"{EMAIL}\",\"type\":\"EMAIL\"}},\"input\":{\"appType\":136,\"appVersion\":12.8,\"appVersionCode\":366,\"authType\":2,\"source\":\"DIRECT\",\"device\":{\"brand\":\"Google\",\"device\":\"generic_x86_arm\",\"display\":\"\",\"fingerprint\":\"google/raven/raven:11/RSR1.201013.001/6903271:user/release-keys\",\"id\":\"a23d5fa8c01f3b5d\",\"manufacturer\":\"Google\",\"model\":\"Sdk_gphone_x86\",\"sku\":\"\",\"product\":\"sdk_gphone_x86\",\"user\":\"\",\"os\":\"11\",\"codename\":\"12.8\",\"release\":\"11\",\"serialNumber\":\"\",\"name\":\"\",\"webPackage\":\"com.google.android.webview\",\"webVersion\":\"83.0.4103.106\",\"webVersionCode\":\"410410681\",\"notificationChannels\":\"{\\\"Promotions\\\":3,\\\"User+Communications\\\":3,\\\"Instance+Notifications\\\":4,\\\"System+Alerts\\\":3}\"},\"loginCount\":0,\"networkInfo\":{\"carrierName\":\"T-Mobile+-+US\",\"networkType\":\"WIFI\",\"signalStrength\":\"SignalStrength:{mCdma=CellSignalStrengthCdma:+cdmaDbm=2147483647+cdmaEcio=2147483647+evdoDbm=2147483647+evdoEcio=2147483647+evdoSnr=2147483647+level=0,mGsm=CellSignalStrengthGsm:+rssi=2147483647+ber=2147483647+mTa=2147483647+mLevel=0,mWcdma=CellSignalStrengthWcdma:+ss=2147483647+ber=2147483647+rscp=2147483647+ecno=2147483647+level=0,mTdscdma=CellSignalStrengthTdscdma:+rssi=2147483647+ber=2147483647+rscp=2147483647+level=0,mLte=CellSignalStrengthLte:+rssi=2147483647+rsrp=-100+rsrq=-10+rssnr=3+cqi=7+ta=200+level=3+parametersUseForLevel=0,mNr=CellSignalStrengthNr:{+csiRsrp+=+2147483647+csiRsrq+=+2147483647+csiSinr+=+2147483647+ssRsrp+=+2147483647+ssRsrq+=+2147483647+ssSinr+=+2147483647+level+=+0+parametersUseForLevel+=+0+},primary=CellSignalStrengthLte}\"},\"deviceToken\":\"\",\"sessionFlag\":true,\"userType\":\"EMAIL\",\"pushNotificationSetting\":1}},\"query\":\"query loginWithPassword($input: LoginInput!, $credential: PasswordCredentialInput, $userInfoCredential2: commonInput) {\\n  loginWithPassword(input: $input, credential: $credential) {\\n    userId\\n    tokenInfo {\\n      accessToken\\n      expiresIn\\n      refreshToken\\n      refreshExpiresIn\\n      tokenType\\n      __typename\\n    }\\n    userInfo(input: $input, credential: $userInfoCredential2) {\\n      matriId\\n      name\\n      userDetail {\\n        bouncedEmail\\n        catalogVersion\\n        chatPaymentAssistanceURL\\n        chatURL\\n        sessionId\\n        daysSinceRegistration\\n        featureFlags\\n        gender\\n        helpLineNumber {\\n          payment\\n          paid\\n          prime\\n          whatsApp\\n          __typename\\n        }\\n        intermediatePage {\\n          buildParams\\n          type\\n          url\\n          intermediatePageType\\n          __typename\\n        }\\n        ipCountry\\n        isAppUpdateAvailable\\n        isPaid\\n        isPhoneVerified\\n        isUpdateMandatory\\n        notificationTrackType\\n        photoDomain\\n        profileCreatedBy\\n        profileStatus\\n        responseCode\\n        rewardPoints\\n        webviewURL\\n        __typename\\n      }\\n      userId\\n      tokenId\\n      encId\\n      __typename\\n    }\\n    __typename\\n  }\\n}\"}",
     "method": "POST",
     "headers": {
       "accept": "application/json, text/plain, */*",
@@ -1072,23 +618,7 @@
       "x-requested-with": "com.kannadamatrimony"
     },
     "bodyType": "json",
-    "encoding": "plain",
-    "oracle_body": {
-      "data": {
-        "loginWithPassword": null
-      },
-      "errors": [
-        {
-          "code": "LOGIN_FAILED_ATTEMPT_1",
-          "type": 1,
-          "reason": "",
-          "message": "LOGIN_FAILED_ATTEMPT_1",
-          "messagePlacementId": ""
-        }
-      ]
-    },
-    "oracle_email": "test@gmail.com",
-    "oracle_status": 200
+    "encoding": "plain"
   },
   "com.mirraw.android.sarees": {
     "url": "https://api.mirraw.com/api/v1/accounts/verify_email_before_login",
@@ -1097,7 +627,7 @@
     "headers": {
       "country": "FR",
       "sub-app": "Sarees",
-      "device-id": "9a66ca720e891646",
+      "device-id": "1b34ef789d123456",
       "fcm-token": "",
       "app_source": "Android",
       "connection": "Keep-Alive",
@@ -1106,15 +636,7 @@
       "content-type": "application/json; charset=UTF-8"
     },
     "bodyType": "json",
-    "encoding": "plain",
-    "oracle_body": {
-      "error": false,
-      "message": "",
-      "sms_sent": false,
-      "account_status_new": false
-    },
-    "oracle_email": "test@gmail.com",
-    "oracle_status": 200
+    "encoding": "plain"
   },
   "com.microsoft.flow": {
     "url": "https://odc.officeapps.live.com/odc/v2.1/idp?hm=0&emailAddress={EMAIL_ENCODED}&idp=none&_=1773599424249",
@@ -1128,7 +650,7 @@
       "sec-fetch-mode": "cors",
       "sec-fetch-site": "same-origin",
       "accept-language": "en-US,en;q=0.9",
-      "x-correlationid": "f61e0b1a-ba03-6a9b-e300-0fa8e77c8c27",
+      "x-correlationid": "00000000-0000-4000-8000-000000000000",
       "x-oneauth-appid": "com.microsoft.flow",
       "x-requested-with": "XMLHttpRequest",
       "x-office-platform": "Android",
@@ -1138,16 +660,11 @@
       "enlightened-hrd-client": "1"
     },
     "bodyType": null,
-    "encoding": "url",
-    "oracle_body": {
-      "account": "MSAccount"
-    },
-    "oracle_email": "test@gmail.com",
-    "oracle_status": 200
+    "encoding": "url"
   },
   "com.mysecondline.app": {
     "url": "https://autobizline.com/secondline/user/has_user/",
-    "body": "api_token=S%28FNMSLDFKSD%29FLKSlsdflkladf09asdfsafdasdf90123iksf%3D%21%40*%23&from_channel=android&device_id=04b8b442-ce0c-4a63-9739-7bc5f59ebdb6&user_number={EMAIL_ENCODED}",
+    "body": "api_token=&from_channel=android&device_id=00000000-0000-4000-8000-000000000000&user_number={EMAIL_ENCODED}",
     "method": "POST",
     "headers": {
       "connection": "Keep-Alive",
@@ -1155,14 +672,7 @@
       "content-type": "application/x-www-form-urlencoded"
     },
     "bodyType": "form",
-    "encoding": "url",
-    "oracle_body": {
-      "result": "success",
-      "has_user": "yes",
-      "has_account": "yes"
-    },
-    "oracle_email": "test@gmail.com",
-    "oracle_status": 200
+    "encoding": "url"
   },
   "to.tawk.android": {
     "url": "https://dashboard.tawk.to/m/v3/login?platform=android&appver=479&osver=11",
@@ -1176,13 +686,7 @@
       "content-type": "application/json"
     },
     "bodyType": "json",
-    "encoding": "plain",
-    "oracle_body": {
-      "error": "REQUIRES_PASSWORD_RESET",
-      "success": false
-    },
-    "oracle_email": "test@gmail.com",
-    "oracle_status": 200
+    "encoding": "plain"
   },
   "com.bitdefender.vpn": {
     "url": "https://api.login.bitdefender.com/v1/user/lookup",
@@ -1203,28 +707,12 @@
       "sec-fetch-site": "same-site",
       "accept-language": "en-US,en;q=0.9",
       "x-requested-with": "com.bitdefender.vpn",
-      "x-nimbus-clientid": "bfd4e379-2aa2-4bf2-9089-516d69564a38",
+      "x-nimbus-clientid": "00000000-0000-4000-8000-000000000000",
       "x-client-timestamp": "1773454526020",
       "x-client-timestamp-offset": "0"
     },
     "bodyType": "json",
-    "encoding": "url",
-    "oracle_body": {
-      "users": [
-        {
-          "pk": false,
-          "user": "test@gmail.com",
-          "partner_id": "com.bitdefender",
-          "fingerprint": "131ed5693f585404744d0a248623ba25c77e70557e68b859c397b4cad73eec31",
-          "skip_password": false,
-          "default_login_method": "auto"
-        }
-      ],
-      "status": "ok",
-      "user_token": "eyJraWQiOiJoWlVOcVVabiIsImFsZyI6IkVTMjU2In0.eyJpc3MiOiJodHRwczovL2FwaS5sb2dpbi5iaXRkZWZlbmRlci5jb20iLCJwaWQiOm51bGwsInNpZCI6ImNiNzlhZTY5OTc5NTU2NTY0NzUzNTQ2ZTU5YTY3Y2M1YzVjYTVlMTAiLCJzdWIiOm51bGwsImF1ZCI6ImxvZ2luLWJpdGRlZmVuZGVyLXVzZXItdG9rZW4iLCJleHAiOjE3NzM3MDA2ODcsIm5iZiI6MTc3MzYxNDI4NywiaWF0IjoxNzczNjE0Mjg3LCJqdGkiOiI4ODJjMDY1Ni0wNWI0LTRiMGUtODE4Ny0wNTRmYjU0ODhkNzkifQ.p1pbjMT16NmurnCcZF1SS15iklKKmJQCOB859TQY7-uZHpitOyYspVffW7Zg9bl-t5Rmr36XQF-gKpmcVn13fw"
-    },
-    "oracle_email": "test@gmail.com",
-    "oracle_status": 200
+    "encoding": "url"
   },
   "com.driivz.mobile.android.evgo.driver": {
     "url": "https://www.googleapis.com/identitytoolkit/v3/relyingparty/verifyPassword?key=AIzaSyB3lt9BT-8YCybXkXuMmL9MXV9zc3823tc",
@@ -1242,22 +730,7 @@
       "x-firebase-client": "H4sIAAAAAAAAAKtWykhNLCpJSk0sKVayio7VUSpLLSrOzM9TslIyUqoFAFyivEQfAAAA"
     },
     "bodyType": "json",
-    "encoding": "plain",
-    "oracle_body": {
-      "error": {
-        "code": 400,
-        "errors": [
-          {
-            "domain": "global",
-            "reason": "invalid",
-            "message": "INVALID_PASSWORD"
-          }
-        ],
-        "message": "INVALID_PASSWORD"
-      }
-    },
-    "oracle_email": "test@gmail.com",
-    "oracle_status": 400
+    "encoding": "plain"
   },
   "com.savexrising.fbactive": {
     "url": "http://fireboltt.microwear.com:9799/api/",
@@ -1270,22 +743,7 @@
       "content-type": "application/json"
     },
     "bodyType": "json",
-    "encoding": "plain",
-    "oracle_body": {
-      "mac": "",
-      "code": "9999",
-      "fail": true,
-      "lang": "en",
-      "cmdID": "2002",
-      "osType": "1",
-      "msgType": 1,
-      "success": false,
-      "version": "1.1.8",
-      "messsage": "wrong password",
-      "deviceType": 100
-    },
-    "oracle_email": "test@gmail.com",
-    "oracle_status": 200
+    "encoding": "plain"
   },
   "br.com.classapp.ClassApp": {
     "url": "https://app.classapp.com.br/graphql?client_id=93d3955e0d2ee16e764b8a90d1ee395d&locale=en&tz_offset=0",
@@ -1299,41 +757,20 @@
       "authorization": "null"
     },
     "bodyType": "json",
-    "encoding": "plain",
-    "oracle_body": {
-      "data": {
-        "getAuthenticationMethod": {
-          "isNewUser": true,
-          "__typename": "getAuthenticationMethodPayload",
-          "authenticationMethod": "oauthCode"
-        }
-      }
-    },
-    "oracle_email": "test@gmail.com",
-    "oracle_status": 200
+    "encoding": "plain"
   },
-  "com.swingbyswing": {
-    "url": "https://auth.swingu.com/api/v1/player/email-check",
-    "body": "{\"email\":\"{EMAIL}\"}",
+  "com.atistudios.italk.it": {
+    "url": "https://api.mondlylanguages.com/v3/android/user/login",
+    "body": "{\"email\":\"{EMAIL}\",\"password\":\"password#1A\",\"authToken\":null,\"analytics_logs\":[],\"installation_analytics\":{\"app_version\":\"10.13.0\",\"app_build\":\"82459\",\"time_zone\":\"Etc/UTC\",\"device_token\":\"00000000-0000-4000-8000-000000000000\"},\"revenue_data\":{\"adjust_id\":null,\"singular_id\":null,\"google_ad_id\":null,\"android_id\":null},\"version\":14,\"ab_tests_query\":{\"app_name\":\"com.atistudios.italk.it\",\"app_code\":82459,\"api_version\":1,\"os_code\":30}}",
     "method": "POST",
     "headers": {
-      "user-agent": "okhttp/4.12.0",
-      "x-swingu-os": "11",
-      "content-type": "application/json",
-      "x-swingu-client": "2e004568-7381-4bb5-92cd-d778f265806b",
-      "x-swingu-device": "android",
-      "x-swingu-auth-version": "2",
-      "x-swingu-application-version": "9.8.1"
+      "user-agent": "okhttp/4.11.0",
+      "content-type": "application/json"
     },
     "bodyType": "json",
     "encoding": "plain",
-    "oracle_body": {
-      "data": {
-        "exists": true
-      }
-    },
-    "oracle_email": "test@gmail.com",
-    "oracle_status": 200
+    "use_python_proxy": true,
+    "use_nordvpn": true
   },
   "ru.alexandermalikov.protectednotes": {
     "url": "https://www.googleapis.com/identitytoolkit/v3/relyingparty/verifyPassword?key=AIzaSyCjtqb2KHUS6TTw_ed24LKoURL3FI2PLUU",
@@ -1352,22 +789,7 @@
       "x-firebase-appcheck": "eyJlcnJvciI6IlVOS05PV05fRVJST1IifQ=="
     },
     "bodyType": "json",
-    "encoding": "plain",
-    "oracle_body": {
-      "error": {
-        "code": 400,
-        "errors": [
-          {
-            "domain": "global",
-            "reason": "invalid",
-            "message": "INVALID_PASSWORD"
-          }
-        ],
-        "message": "INVALID_PASSWORD"
-      }
-    },
-    "oracle_email": "test@gmail.com",
-    "oracle_status": 400
+    "encoding": "plain"
   },
   "com.cheapflightsapp.flightbooking": {
     "url": "https://www.googleapis.com/identitytoolkit/v3/relyingparty/createAuthUri?key=AIzaSyC7hisveHhwL4xA9_6nycDwYiFFnBNBWVY",
@@ -1385,14 +807,7 @@
       "x-firebase-client": "H4sIAAAAAAAAAKtWykhNLCpJSk0sKVayio7VUSpLLSrOzM9TslIyUqoFAFyivEQfAAAA"
     },
     "bodyType": "json",
-    "encoding": "plain",
-    "oracle_body": {
-      "kind": "identitytoolkit#CreateAuthUriResponse",
-      "sessionId": "VjLGC8uZszuT0lNEdV_xk21G0Ho",
-      "registered": false
-    },
-    "oracle_email": "test@gmail.com",
-    "oracle_status": 200
+    "encoding": "plain"
   },
   "com.onedio.androidside": {
     "url": "https://api-onedio-production.onedio.com/v3.5/auth/login?authVersion=v2",
@@ -1403,14 +818,7 @@
       "content-type": "application/json; charset=UTF-8"
     },
     "bodyType": "json",
-    "encoding": "plain",
-    "oracle_body": {
-      "code": 3001,
-      "status": "error",
-      "message": "Kullanıcı adı, e-posta ya da şifre hatalıdır."
-    },
-    "oracle_email": "test@gmail.com",
-    "oracle_status": 401
+    "encoding": "plain"
   },
   "com.olx.southasia": {
     "url": "https://api.olx.in/v2/auth/authenticate",
@@ -1423,16 +831,11 @@
       "x-acf-sensor-data": "default-mobile",
       "x-origin-panamera": "Production",
       "x-panamera-client-id": "android",
-      "x-panamera-fingerprint": "fe5270bdc9300a61",
+      "x-panamera-fingerprint": "ab3456abc0123b56",
       "x-panamera-client-version": "19087013"
     },
     "bodyType": "json",
-    "encoding": "plain",
-    "oracle_body": {
-      "errorType": "user_banned"
-    },
-    "oracle_email": "test@gmail.com",
-    "oracle_status": 401
+    "encoding": "plain"
   },
   "com.sandrobot.aprovado": {
     "url": "https://aprovadoapp.com/service/Mobile/Associar",
@@ -1445,74 +848,30 @@
       "content-type": "application/json"
     },
     "bodyType": "json",
-    "encoding": "plain",
-    "oracle_body": [
-      {
-        "Campo": null,
-        "Codigo": "UsuarioUsuarioSenhaInvalidos",
-        "Mensagem": "Usuário ou senha inválidos."
-      }
-    ],
-    "oracle_email": "test@gmail.com",
-    "oracle_status": 400
+    "encoding": "plain"
   },
-  "ru.wz.android": {
-    "url": "https://work-zilla.com/api/identity/v4/login-code/send",
-    "body": "{\"destination\":\"{EMAIL}\",\"method\":0}",
+  "com.atistudios.mondly.ko": {
+    "url": "https://api.mondlylanguages.com/v3/android/user/login",
+    "body": "{\"email\":\"{EMAIL}\",\"password\":\"password#1A\",\"authToken\":null,\"analytics_logs\":[],\"installation_analytics\":{\"app_version\":\"10.16.3\",\"app_build\":\"82606\",\"time_zone\":\"Etc/UTC\",\"device_token\":\"00000000-0000-4000-8000-000000000000\"},\"revenue_data\":{\"adjust_id\":null,\"singular_id\":null,\"google_ad_id\":null,\"android_id\":null},\"version\":15,\"ab_tests_query\":{\"app_name\":\"com.atistudios.mondly.ko\",\"app_code\":82606,\"api_version\":1,\"os_code\":30}}",
     "method": "POST",
     "headers": {
-      "accept": "application/json",
-      "agentid": "c04f0b0b-9264-3b0b-b91b-d827526e8e24",
-      "user-agent": "okhttp/5.1.0",
-      "content-type": "application/json; charset=utf-8",
-      "accepted-language": "ru"
+      "user-agent": "okhttp/4.11.0",
+      "content-type": "application/json"
     },
     "bodyType": "json",
     "encoding": "plain",
-    "oracle_body": {
-      "result": 1303
-    },
-    "oracle_email": "test@gmail.com",
-    "oracle_status": 200
+    "use_python_proxy": true,
+    "use_nordvpn": true
   },
   "flipboard.app": {
-    "url": "https://fbprod.flipboard.com/v1/flipboard/checkEmail/0?email={EMAIL_ENCODED}&ver=4.3.41.5507&device=aphone-Google-sdk_gphone_x86-30&locale=en_US&lang=en&locale_cg=en_US&screensize=5.3&app=flipboard&userid=0&jobid=a-ip299e1t&udid=a528aafeca5a3619f588cff3ffe7b0845029bc66&tuuid=5df81d36-2f15-454b-bd28-7c7c27bd6995",
+    "url": "https://fbprod.flipboard.com/v1/flipboard/checkEmail/0?email={EMAIL_ENCODED}&ver=4.3.41.5507&device=abcdef-Abcdef-abc_defabc_d34-56&locale=en_US&lang=en&locale_cg=en_US&screensize=5.3&app=flipboard&userid=0&jobid=a-ip299e1t&udid=a234efabcd1f3456e890cde4abc8e0123456ab90&tuuid=00000000-0000-4000-8000-000000000000",
     "body": null,
     "method": "GET",
     "headers": {
       "user-agent": "Mozilla/5.0 (Linux; Android 11; sdk_gphone_x86 Build/RSR1.240422.006; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/83.0.4103.106 Mobile Safari/537.36 Flipboard/4.3.41/5507,4.3.41.5507"
     },
     "bodyType": null,
-    "encoding": "url",
-    "oracle_body": {
-      "code": 200,
-      "time": 41,
-      "valid": false,
-      "reason": "Another account is already associated with this email address",
-      "success": true,
-      "errorcode": 3109
-    },
-    "oracle_email": "john@gmail.com",
-    "oracle_status": 200
-  },
-  "lequipe.fr": {
-    "url": "https://secure.lequipe.fr/user/account/check-email-availability?version=1.0&email={EMAIL_ENCODED}",
-    "body": null,
-    "method": "GET",
-    "headers": {
-      "user-agent": "Dalvik/2.1.0 (Linux; U; Android 11; sdk_gphone_x86 Build/RSR1.240422.006) MOBILE-LEQUIPE/ANDROID/PHONE/10.57.1/NONABONNE/NONCONNECTE/aad29e416123a7cd",
-      "x-recaptcha-token": "Adqf4-SOjyu2cX_4P3AzNaCBuPlTqQXSAtZ9iQ94OGh6nVI348DcJoW-rH0WWcrYNOP3OMNYusQwUs-6hZEehCxe8PjVYcmvFlYv05PgzNm7AjefC4QYAUwaHcXFr4iL-02zMG54piUPHVsh4T-wfq7J0Paem-lIVy3Qw3-kUovfHWhmE8AoaFip1XRBSQ:U=39ff27dcb9000000",
-      "x-recaptcha-android": "true"
-    },
-    "bodyType": null,
-    "encoding": "url",
-    "oracle_body": {
-      "__type": "simple_response",
-      "message": "Cette adresse mail est déjà associée à un compte.",
-      "success": false
-    },
-    "oracle_email": "test@gmail.com",
-    "oracle_status": 200
+    "encoding": "url"
   },
   "com.bandcamp.android": {
     "url": "https://bandcamp.com/api/mobile/26/prime?username_or_email={EMAIL_ENCODED}&platform=a&version=220459",
@@ -1521,16 +880,11 @@
     "headers": {
       "connection": "Keep-Alive",
       "user-agent": "Dalvik/2.1.0 (Linux; U; Android 11; sdk_gphone_x86 Build/RSR1.201013.001)",
-      "x-bandcamp-dm": "ea1ef1f21fbbfab51be75efb8982f8b51c97f52c",
+      "x-bandcamp-dm": "ab3de6a89defabc67fa01def5678e0a23d56a89d",
       "x-requested-with": "com.bandcamp.android"
     },
     "bodyType": null,
-    "encoding": "url",
-    "oracle_body": {
-      "ok": true
-    },
-    "oracle_email": "john@gmail.com",
-    "oracle_status": 200
+    "encoding": "url"
   },
   "com.mobiledatalabs.mileiq": {
     "url": "https://id.mileiq.com/users/realm?username={EMAIL_ENCODED}",
@@ -1543,13 +897,7 @@
       "x-mileiq-application-id": "3912A8A5-9438-4AC2-9595-8D6202C1A162"
     },
     "bodyType": null,
-    "encoding": "url",
-    "oracle_body": {
-      "realm": 1,
-      "user_exists": true
-    },
-    "oracle_email": "test@gmail.com",
-    "oracle_status": 200
+    "encoding": "url"
   },
   "com.viamichelin.android.gm21": {
     "url": "https://api.prod.r53.tablethotels.com/account/v1/user-email/",
@@ -1560,14 +908,7 @@
       "content-type": "application/json"
     },
     "bodyType": "json",
-    "encoding": "plain",
-    "oracle_body": {
-      "type": 1,
-      "is_active": true,
-      "first_name": "Test"
-    },
-    "oracle_email": "test@gmail.com",
-    "oracle_status": 200
+    "encoding": "plain"
   },
   "com.surfline.android": {
     "url": "https://services.surfline.com/user/validateemail?email={EMAIL_ENCODED}",
@@ -1579,38 +920,7 @@
       "cache-control": "no-cache"
     },
     "bodyType": null,
-    "encoding": "url",
-    "oracle_body": {
-      "email": "test@gmail.com",
-      "hasPassword": true
-    },
-    "oracle_email": "test@gmail.com",
-    "oracle_status": 200
-  },
-  "com.ideawork.icrunch": {
-    "url": "https://crunch-fitness.netpulse.com/np/exerciser/login",
-    "body": "password=password%231A&username={EMAIL_ENCODED}",
-    "method": "POST",
-    "headers": {
-      "accept": "application/json",
-      "user-agent": "okhttp/4.12.0",
-      "content-type": "application/x-www-form-urlencoded",
-      "x-np-user-agent": "clientType=MOBILE_DEVICE; devicePlatform=ANDROID; deviceUid=6b33ea8b8e3c9f28::sdk_gphone_x86; applicationName=Crunch; applicationVersion=5.15.0; applicationVersionCode=556; containerName=crunch-fitness-container",
-      "x-np-api-version": "1.5",
-      "x-np-app-version": "5.15.0"
-    },
-    "bodyType": "form",
-    "encoding": "url",
-    "oracle_body": {
-      "data": {
-        "originalErrorMessage": "Wrong username/password",
-        "showOriginalErrorMessage": true
-      },
-      "cause": "externalServiceFailure",
-      "message": "Username or password does not match"
-    },
-    "oracle_email": "test@gmail.com",
-    "oracle_status": 401
+    "encoding": "url"
   },
   "com.nuazure.bookbuffet": {
     "url": "https://www.pubu.com.tw/api/mobile/login",
@@ -1623,10 +933,7 @@
       "content-type": "application/x-www-form-urlencoded;charset=UTF-8"
     },
     "bodyType": "form",
-    "encoding": "url",
-    "oracle_body": 1,
-    "oracle_email": "test@gmail.com",
-    "oracle_status": 200
+    "encoding": "url"
   },
   "es.inmovens.badi": {
     "url": "https://api.badiapp.com/oauth/token/",
@@ -1647,15 +954,7 @@
       "badi-location-enabled": "2"
     },
     "bodyType": "json",
-    "encoding": "plain",
-    "oracle_body": {
-      "error": {
-        "code": "incorrect_password",
-        "message": "The given password is incorrect"
-      }
-    },
-    "oracle_email": "test@gmail.com",
-    "oracle_status": 401
+    "encoding": "plain"
   },
   "com.mewe": {
     "url": "https://mewe.com/api/v2/auth/check/user/email",
@@ -1667,15 +966,7 @@
       "content-type": "application/json; charset=UTF-8"
     },
     "bodyType": "json",
-    "encoding": "plain",
-    "oracle_body": {
-      "trc": "2758af40-8dc2-43e8-a889-7f5287e77ebf",
-      "dsnp": false,
-      "exists": true,
-      "otpPreferred": true
-    },
-    "oracle_email": "test@gmail.com",
-    "oracle_status": 200
+    "encoding": "plain"
   },
   "com.creditkarma.mobile": {
     "url": "https://accounts.creditkarma.com/access",
@@ -1687,39 +978,23 @@
       "ck-os-type": "Android",
       "connection": "Keep-Alive",
       "user-agent": "CkAndroidApp/26.11 CKAA/1.0",
-      "x-b3-spanid": "b63cca34426e4e6b",
-      "ck-open-udid": "bf903a008ef2d4dd5af4987f21263fa41b75ffe5",
+      "ck-open-udid": "ab345f789de2a4cd7fa0123f56789fa23d56abc0",
       "content-type": "application/x-www-form-urlencoded",
-      "x-b3-sampled": "0",
-      "x-b3-traceid": "1e9d86059bac4305849454d0490d817b",
       "ck-device-dpi": "2.75",
       "ck-os-version": "11",
       "ck-app-version": "26.11",
       "ck-client-name": "android",
       "ck-device-type": "Mobile",
       "ck-device-model": "sdk_gphone_x86",
-      "ck-persistent-id": "bf903a008ef2d4dd5af4987f21263fa41b75ffe5",
-      "ck-app-session-id": "5a85c11a-55f6-4cc0-8775-8a04024c0b63",
-      "x-b3-parentspanid": "903f7206c7404eef",
-      "ck-app-advertising-id": "efff1edf-1058-460d-b69f-07272d0bdccd",
+      "ck-persistent-id": "ab345f789de2a4cd7fa0123f56789fa23d56abc0",
+      "ck-app-session-id": "00000000-0000-4000-8000-000000000000",
+      "ck-app-advertising-id": "00000000-0000-4000-8000-000000000000",
       "ck-device-screen-width": "392.0",
       "ck-gql-queries-version": "3.149.0",
       "ck-device-screen-height": "757.0"
     },
     "bodyType": "form",
-    "encoding": "url",
-    "oracle_body": {
-      "options": [
-        {
-          "type": "PASSWORD",
-          "details": {
-            "value": "t**t@g****.com"
-          }
-        }
-      ]
-    },
-    "oracle_email": "test@gmail.com",
-    "oracle_status": 200
+    "encoding": "url"
   },
   "com.ivuu": {
     "url": "https://www.googleapis.com/identitytoolkit/v3/relyingparty/createAuthUri?key=AIzaSyA9CqWjguP6Dd8TKGoL-CaEMondGaWkip8",
@@ -1737,21 +1012,7 @@
       "x-firebase-client": "H4sIAAAAAAAAAKtWykhNLCpJSk0sKVayio7VUSpLLSrOzM9TslIyUqoFAFyivEQfAAAA"
     },
     "bodyType": "json",
-    "encoding": "plain",
-    "oracle_body": {
-      "kind": "identitytoolkit#CreateAuthUriResponse",
-      "sessionId": "JV2vbYgXwX0Qi3eqqHbJlLUaldU",
-      "registered": true,
-      "allProviders": [
-        "password"
-      ],
-      "signinMethods": [
-        "password"
-      ],
-      "captchaRequired": true
-    },
-    "oracle_email": "test@gmail.com",
-    "oracle_status": 200
+    "encoding": "plain"
   },
   "com.microsoft.launcher": {
     "url": "https://odc.officeapps.live.com/odc/v2.1/idp?hm=0&emailAddress={EMAIL_ENCODED}&_=1773580335815",
@@ -1765,7 +1026,7 @@
       "sec-fetch-mode": "cors",
       "sec-fetch-site": "same-origin",
       "accept-language": "en-US,en;q=0.9",
-      "x-correlationid": "50257954-8396-4b2e-96f5-ba7696c1b067",
+      "x-correlationid": "00000000-0000-4000-8000-000000000000",
       "x-oneauth-appid": "com.microsoft.launcher",
       "x-requested-with": "XMLHttpRequest",
       "x-office-platform": "Android",
@@ -1775,12 +1036,7 @@
       "enlightened-hrd-client": "1"
     },
     "bodyType": null,
-    "encoding": "url",
-    "oracle_body": {
-      "account": "MSAccount"
-    },
-    "oracle_email": "test@gmail.com",
-    "oracle_status": 200
+    "encoding": "url"
   },
   "com.mango.android": {
     "url": "https://connect.mangolanguages.com/api/v5/sessions/preflight?login={EMAIL_ENCODED}",
@@ -1792,50 +1048,20 @@
       "accept-language": "en-US"
     },
     "bodyType": "json",
-    "encoding": "url",
-    "oracle_body": {
-      "success": true,
-      "accounts": [
-        {
-          "id": null,
-          "name": null,
-          "locations": [],
-          "mango_link": "",
-          "short_name": null,
-          "user_state": "active",
-          "user_active": true,
-          "account_type": null,
-          "account_state": null,
-          "allows_direct_login": true,
-          "user_needs_activation": false
-        }
-      ],
-      "status_message": null
-    },
-    "oracle_email": "john@gmail.com",
-    "oracle_status": 200
+    "encoding": "url"
   },
-  "com.pepapp": {
-    "url": "https://main.letspepapp.com/api/auth/login",
-    "body": "email={EMAIL_ENCODED}&password=password%231A",
+  "com.jaga.ibraceletplus.aigoband": {
+    "url": "http://api.keeprapid.com:8081/ronaldo-member",
+    "body": "{\"action_cmd\":\"login\",\"seq_id\":\"1773606218451\",\"version\":\"1.0\",\"body\":{\"username\":\"{EMAIL_ENCODED}\",\"pwd\":\"4c0ab2a4dfbdee6756bde94f544b0105\",\"vid\":\"000001001003\",\"phone_id\":\"352635525644243\",\"phone_name\":\"Google+sdk_gphone_x86\",\"phone_os\":\"Android%3A11\",\"app_version\":\"3.39.18\",\"nation\":\"US\"}}",
     "method": "POST",
     "headers": {
-      "accept": "application/json",
-      "app-data": "{\"OS\":\"Android 11\",\"Model\":\"Googlesdk_gphone_x86\",\"AppVersion\":\"7.3.6\",\"Network\":\"WIFI\"}",
-      "user-agent": "okhttp/4.10.0",
-      "content-type": "application/x-www-form-urlencoded",
-      "accept-language": "en",
-      "x-user-timezone": "UTC"
+      "connection": "Keep-Alive",
+      "user-agent": "Apache-HttpClient/UNAVAILABLE (java 1.4)",
+      "content-type": "text/plain; charset=ISO-8859-1"
     },
-    "bodyType": "form",
+    "bodyType": null,
     "encoding": "url",
-    "oracle_body": {
-      "code": "auth.invalid",
-      "title": "Error",
-      "message": "Invalid e-mail address or password."
-    },
-    "oracle_email": "test@gmail.com",
-    "oracle_status": 400
+    "use_python_proxy": true
   },
   "arab.chatweb.online": {
     "url": "https://www.googleapis.com/identitytoolkit/v3/relyingparty/verifyPassword?key=AIzaSyAN6d1RXvTSKDY7r_HAHRFfDL_if-fudbc",
@@ -1854,22 +1080,7 @@
       "x-firebase-appcheck": "eyJlcnJvciI6IlVOS05PV05fRVJST1IifQ=="
     },
     "bodyType": "json",
-    "encoding": "plain",
-    "oracle_body": {
-      "error": {
-        "code": 400,
-        "errors": [
-          {
-            "domain": "global",
-            "reason": "invalid",
-            "message": "INVALID_PASSWORD"
-          }
-        ],
-        "message": "INVALID_PASSWORD"
-      }
-    },
-    "oracle_email": "test@gmail.com",
-    "oracle_status": 400
+    "encoding": "plain"
   },
   "com.melodis.midomiMusicIdentifier.freemium": {
     "url": "https://data.midomi.com/v2/?method=loginSHUser&reauth=false",
@@ -1877,19 +1088,16 @@
     "method": "POST",
     "headers": {
       "connection": "Keep-Alive",
-      "user-agent": "AppNumber=31 AppVersion=10.5.6b APIVersion=2.0.0 BRAND=google MODEL=sdk_gphone_x86 MFR=Google PROD=sdk_gphone_x86 DEV=generic_x86_arm ADID=efff1edf-1058-460d-b69f-07272d0bdccd ADOPTOUT=0 advertId=efff1edf-1058-460d-b69f-07272d0bdccd UID=1a7bf4f8-e04f-47ba-bcba-2b52c499ab16 deviceId=1a7bf4f8-e04f-47ba-bcba-2b52c499ab16 FIRMWARE=11_6903271 iid=1a7bf4f8-e04f-47ba-bcba-2b52c499ab16 TZ=+00:00 LANG=en_US FORM=p 6IMSI=310260 COUNTRY=us MAPS=0",
+      "user-agent": "AppNumber=31 AppVersion=10.5.6b APIVersion=2.0.0 BRAND=google MODEL=sdk_gphone_x86 MFR=Google PROD=sdk_gphone_x86 DEV=generic_x86_arm ADID=00000000-0000-4000-8000-000000000000 ADOPTOUT=0 advertId=00000000-0000-4000-8000-000000000000 UID=00000000-0000-4000-8000-000000000000 deviceId=00000000-0000-4000-8000-000000000000 FIRMWARE=11_6903271 iid=00000000-0000-4000-8000-000000000000 TZ=+00:00 LANG=en_US FORM=p 6IMSI=310260 COUNTRY=us MAPS=0",
       "content-type": "application/xml; charset=UTF-8",
       "cache-control": "no-cache"
     },
     "bodyType": null,
-    "encoding": "plain",
-    "oracle_body": "<?xml version=\"1.0\" encoding=\"UTF-8\"?>\n<melodis><login_sh_user logged_in=\"0\" error=\"auth_fail\">\n        </login_sh_user></melodis>\n",
-    "oracle_email": "john@gmail.com",
-    "oracle_status": 200
+    "encoding": "plain"
   },
   "com.clearchannel.iheartradio.controller": {
     "url": "https://us.api.iheart.com/api/v1/account/login",
-    "body": "userName={EMAIL_ENCODED}&password=password%231A&host=android.mobile.us&deviceId=494ca2b2-7f3b-3311-9e8a-671789a63642&deviceName=sdk_gphone_x86&setCurrentStreamer=false&generateToken=true",
+    "body": "userName={EMAIL_ENCODED}&password=password%231A&host=android.mobile.us&deviceId=00000000-0000-4000-8000-000000000000&deviceName=sdk_gphone_x86&setCurrentStreamer=false&generateToken=true",
     "method": "POST",
     "headers": {
       "connection": "Keep-Alive",
@@ -1898,34 +1106,7 @@
       "accept-language": "en"
     },
     "bodyType": "form",
-    "encoding": "url",
-    "oracle_body": {
-      "errors": [
-        {
-          "code": 106,
-          "httpCode": 400,
-          "debugInfo": null,
-          "description": "Incorrect password"
-        }
-      ],
-      "oauths": null,
-      "duration": 9,
-      "profileId": 0,
-      "sessionId": null,
-      "firstError": {
-        "code": 106,
-        "httpCode": 400,
-        "debugInfo": null,
-        "description": "Incorrect password"
-      },
-      "accountType": null,
-      "countryCode": null,
-      "currentTime": null,
-      "userSubscription": null,
-      "deauthorizedDeviceName": null
-    },
-    "oracle_email": "john@gmail.com",
-    "oracle_status": 400
+    "encoding": "url"
   },
   "ru.litres.android.readfree": {
     "url": "https://api.litres.ru/foundation/api/auth/login-available?art_groups=1",
@@ -1933,7 +1114,7 @@
     "method": "POST",
     "headers": {
       "app-id": "24",
-      "session-id": "635h9vb5bv1e614dd55f2c430wfe37aq",
+      "session-id": "123d5fa8cd1f345de89b1d345bcd90ab",
       "user-agent": "Android LitRes ReadFree app, v.3.149.1(0)-gp (726021900)",
       "client-host": "android-free.litres.ru",
       "ui-currency": "RUB",
@@ -1943,21 +1124,10 @@
       "mindboxdeviceuuid": ""
     },
     "bodyType": "json",
-    "encoding": "plain",
-    "oracle_body": {
-      "error": null,
-      "status": 200,
-      "payload": {
-        "data": {
-          "available": false
-        }
-      }
-    },
-    "oracle_email": "test@gmail.com",
-    "oracle_status": 200
+    "encoding": "plain"
   },
   "com.everycircuit.free": {
-    "url": "https://mmcloudone.appspot.com/_ah/api/everycircuitapi/v1/signInUserGeneral/{EMAIL}/password%231A?deviceDetails=29d16782-71cf-4d2a-8194-ef14564faf1e%7C0%7C73%7C0%7C11%7Csdk_gphone_x86%7C",
+    "url": "https://mmcloudone.appspot.com/_ah/api/everycircuitapi/v1/signInUserGeneral/{EMAIL}/password%231A?deviceDetails=00000000-0000-4000-8000-000000000000%7C0%7C73%7C0%7C11%7Csdk_gphone_x86%7C",
     "body": null,
     "method": "POST",
     "headers": {
@@ -1968,22 +1138,7 @@
       "x-goog-api-client": "gl-java/0.0.0 gdcl/1.30.3 linux/5.4.61"
     },
     "bodyType": "form",
-    "encoding": "plain",
-    "oracle_body": {
-      "error": {
-        "code": 404,
-        "errors": [
-          {
-            "domain": "global",
-            "reason": "notFound",
-            "message": "MMM|4015 invalid password password#1A|MMM"
-          }
-        ],
-        "message": "MMM|4015 invalid password password#1A|MMM"
-      }
-    },
-    "oracle_email": "test@gmail.com",
-    "oracle_status": 404
+    "encoding": "plain"
   },
   "com.chrono24.mobile": {
     "url": "https://chrono24.app/api/auth/user/authenticate-password.json?SETLANG=en_US&SETCURR=USD",
@@ -2008,29 +1163,7 @@
       "shippingcountry": "US"
     },
     "bodyType": "json",
-    "encoding": "plain",
-    "oracle_body": {
-      "errors": [
-        {
-          "field": "global",
-          "details": [
-            {
-              "type": "Default.Unauthorized",
-              "message": "The email address or password you entered was incorrect. Please check your entries and try again.",
-              "htmlMessage": {
-                "html": "The email address or password you entered was incorrect. Please check your entries and try again.",
-                "__unsafe_raw_html__": 1
-              }
-            }
-          ],
-          "messages": [
-            "The email address or password you entered was incorrect. Please check your entries and try again."
-          ]
-        }
-      ]
-    },
-    "oracle_email": "test@gmail.com",
-    "oracle_status": 401
+    "encoding": "plain"
   },
   "com.datacamp": {
     "url": "https://mobile-api.datacamp.com/graphql",
@@ -2039,33 +1172,13 @@
     "headers": {
       "accept": "*/*",
       "x-dc-lang": "en-US",
-      "tracestate": "dd=s:1;o:rum;p:b814a02870323b69;t.rsid:425e0830-fc81-42be-a023-d5f9510ae50b",
       "user-agent": "okhttp/4.12.0",
-      "traceparent": "00-69b6fc8e00000000afbd39291e64e4c1-b814a02870323b69-01",
       "content-type": "application/json",
       "x-app-version": "150.0.0",
-      "x-datadog-tags": "_dd.p.tid=69b6fc8e00000000,_dd.p.rsid=425e0830-fc81-42be-a023-d5f9510ae50b",
-      "x-datadog-origin": "rum",
-      "x-datadog-trace-id": "12663340576002073793",
-      "x-datadog-parent-id": "13264402898054429545",
-      "x-graphql-operation-name": "getSSOSettings",
-      "x-datadog-sampling-priority": "1"
+      "x-graphql-operation-name": "getSSOSettings"
     },
     "bodyType": "json",
-    "encoding": "plain",
-    "oracle_body": {
-      "data": {
-        "ssoSettings": {
-          "__typename": "SSOSettings",
-          "ssoEnabled": false,
-          "userExists": true,
-          "ssoRequired": false,
-          "ssoInformation": []
-        }
-      }
-    },
-    "oracle_email": "test@gmail.com",
-    "oracle_status": 200
+    "encoding": "plain"
   },
   "com.money.on": {
     "url": "https://s-money18.on.cc/cgi-bin/mem_fin/login.cgi?platform=android&t=20260315201726280",
@@ -2076,49 +1189,32 @@
       "content-type": "application/x-www-form-urlencoded; charset=utf-8"
     },
     "bodyType": "form",
-    "encoding": "plain",
-    "oracle_body": "ERROR_WRONG_PASSWORD",
-    "oracle_email": "test@gmail.com",
-    "oracle_status": 200
+    "encoding": "plain"
   },
   "com.topstep.dbt": {
     "url": "https://fitcloud.hetangsmart.com/auth/login",
     "body": "userName={EMAIL_ENCODED}&password=password%231A&channelId=1&platform=0",
     "method": "POST",
     "headers": {
-      "baggage": "sentry-environment=production,sentry-public_key=3ef4afdc35e37e82353fdad7035f6e40,sentry-release=com.topstep.dbt%402.0.7%2B107,sentry-trace_id=096a53ee91fa46a09c24a867b1ddd5a1",
       "user-agent": "GoBoultTrack/2.0.7 Mozilla/5.0 (Linux; Android 11; sdk_gphone_x86 Build/RSR1.240422.006; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/83.0.4103.106 Mobile Safari/537.36",
       "x-app-name": "GoBoultTrack",
-      "content-type": "application/x-www-form-urlencoded",
-      "sentry-trace": "096a53ee91fa46a09c24a867b1ddd5a1-acf1b84f41df44b9"
-    },
-    "bodyType": "form",
-    "encoding": "url",
-    "oracle_body": {
-      "data": null,
-      "errorMsg": "密码不正确",
-      "errorCode": 1006
-    },
-    "oracle_email": "test@gmail.com",
-    "oracle_status": 200
-  },
-  "com.dunnes.valueclubcard": {
-    "url": "https://my.buymie.eu/connect/token",
-    "body": "client_id=1dd774a1-3562-49bf-afc6-962ea32307ca&username={EMAIL_ENCODED}&password=password%231A&grant_type=password",
-    "method": "POST",
-    "headers": {
-      "accept": "application/json; charset=utf-8",
-      "user-agent": "okhttp/4.12.0",
       "content-type": "application/x-www-form-urlencoded"
     },
     "bodyType": "form",
-    "encoding": "url",
-    "oracle_body": {
-      "error": "invalid_grant",
-      "error_description": "Incorrect password, please try again."
+    "encoding": "url"
+  },
+  "com.atistudios.italk.es": {
+    "url": "https://api.mondlylanguages.com/v3/android/user/login",
+    "body": "{\"email\":\"{EMAIL}\",\"password\":\"password#1A\",\"authToken\":null,\"analytics_logs\":[],\"installation_analytics\":{\"app_version\":\"10.13.0\",\"app_build\":\"82459\",\"time_zone\":\"Etc/UTC\",\"device_token\":\"00000000-0000-4000-8000-000000000000\"},\"revenue_data\":{\"adjust_id\":null,\"singular_id\":null,\"google_ad_id\":null,\"android_id\":null},\"version\":14,\"ab_tests_query\":{\"app_name\":\"com.atistudios.italk.es\",\"app_code\":82459,\"api_version\":1,\"os_code\":30}}",
+    "method": "POST",
+    "headers": {
+      "user-agent": "okhttp/4.11.0",
+      "content-type": "application/json"
     },
-    "oracle_email": "test@gmail.com",
-    "oracle_status": 401
+    "bodyType": "json",
+    "encoding": "plain",
+    "use_python_proxy": true,
+    "use_nordvpn": true
   },
   "com.plickers.client.android": {
     "url": "https://api.plickers.com/sessions",
@@ -2133,10 +1229,7 @@
       "accept-charset": "UTF-8"
     },
     "bodyType": "json",
-    "encoding": "plain",
-    "oracle_body": null,
-    "oracle_email": "test@gmail.com",
-    "oracle_status": 401
+    "encoding": "plain"
   },
   "com.hammersecurity": {
     "url": "https://www.googleapis.com/identitytoolkit/v3/relyingparty/verifyPassword?key=AIzaSyCFBzVWIszs0XO_g4xJJnCGz4PIgPFqcsc",
@@ -2200,7 +1293,7 @@
       "accept-language": "en,en-US;q=0.9",
       "x-requested-with": "com.keralamatrimony"
     },
-    "body": "{\"operationName\":\"loginWithPassword\",\"variables\":{\"credential\":{\"password\":\"password#1A\",\"appType\":\"MOBILE\",\"userId\":{\"email\":\"{EMAIL}\",\"type\":\"EMAIL\"}},\"input\":{\"appType\":132,\"appVersion\":12.8,\"appVersionCode\":366,\"authType\":2,\"source\":\"DIRECT\",\"device\":{\"brand\":\"Google\",\"device\":\"generic_x86_arm\",\"display\":\"\",\"fingerprint\":\"google/raven/raven:11/RSR1.201013.001/6903271:user/release-keys\",\"id\":\"f3094530301db05d\",\"manufacturer\":\"Google\",\"model\":\"Sdk_gphone_x86\",\"sku\":\"\",\"product\":\"sdk_gphone_x86\",\"user\":\"\",\"os\":\"11\",\"codename\":\"12.8\",\"release\":\"11\",\"serialNumber\":\"\",\"name\":\"\",\"webPackage\":\"com.google.android.webview\",\"webVersion\":\"83.0.4103.106\",\"webVersionCode\":\"410410681\"},\"loginCount\":0,\"networkInfo\":{\"carrierName\":\"T-Mobile+-+US\",\"networkType\":\"WIFI\"},\"deviceToken\":\"\",\"sessionFlag\":true,\"userType\":\"EMAIL\",\"pushNotificationSetting\":1}},\"query\":\"query loginWithPassword($input: LoginInput!, $credential: PasswordCredentialInput) {\\n  loginWithPassword(input: $input, credential: $credential) {\\n    userId\\n    __typename\\n  }\\n}\"}",
+    "body": "{\"operationName\":\"loginWithPassword\",\"variables\":{\"credential\":{\"password\":\"password#1A\",\"appType\":\"MOBILE\",\"userId\":{\"email\":\"{EMAIL}\",\"type\":\"EMAIL\"}},\"input\":{\"appType\":132,\"appVersion\":12.8,\"appVersionCode\":366,\"authType\":2,\"source\":\"DIRECT\",\"device\":{\"brand\":\"Google\",\"device\":\"generic_x86_arm\",\"display\":\"\",\"fingerprint\":\"google/raven/raven:11/RSR1.201013.001/6903271:user/release-keys\",\"id\":\"a2345678901fa45d\",\"manufacturer\":\"Google\",\"model\":\"Sdk_gphone_x86\",\"sku\":\"\",\"product\":\"sdk_gphone_x86\",\"user\":\"\",\"os\":\"11\",\"codename\":\"12.8\",\"release\":\"11\",\"serialNumber\":\"\",\"name\":\"\",\"webPackage\":\"com.google.android.webview\",\"webVersion\":\"83.0.4103.106\",\"webVersionCode\":\"410410681\"},\"loginCount\":0,\"networkInfo\":{\"carrierName\":\"T-Mobile+-+US\",\"networkType\":\"WIFI\"},\"deviceToken\":\"\",\"sessionFlag\":true,\"userType\":\"EMAIL\",\"pushNotificationSetting\":1}},\"query\":\"query loginWithPassword($input: LoginInput!, $credential: PasswordCredentialInput) {\\n  loginWithPassword(input: $input, credential: $credential) {\\n    userId\\n    __typename\\n  }\\n}\"}",
     "bodyType": "json"
   },
   "com.manomano": {
@@ -2212,7 +1305,7 @@
       "x-mm-market": "b2c",
       "content-type": "application/json",
       "x-mm-platform": "GB",
-      "x-mm-visitor-id": "c57be552-c452-439b-a856-dd207a3a6c99",
+      "x-mm-visitor-id": "00000000-0000-4000-8000-000000000000",
       "x-mm-app-version": "4.66.1 - 12312500"
     },
     "body": null,
@@ -2225,7 +1318,7 @@
       "connection": "Keep-Alive",
       "hrd-prefer": "EDPS",
       "user-agent": "Dalvik/2.1.0 (Linux; U; Android 11; sdk_gphone_x86 Build/RSR1.201013.001)",
-      "x-correlationid": "4135dfca-fbe2-4470-a01b-6199f861ce7e",
+      "x-correlationid": "00000000-0000-4000-8000-000000000000",
       "x-oneauth-appid": "com.microsoft.planner",
       "x-office-version": "1.18.36",
       "x-office-platform": "Android",
@@ -2253,7 +1346,7 @@
       "client-device-os": "11",
       "client-device-brand": "Google",
       "client-device-model": "sdk_gphone_x86",
-      "client-device-identifier": "efcef2c4-3520-4965-a18e-7dac5d1a6d5c",
+      "client-device-identifier": "00000000-0000-4000-8000-000000000000",
       "client-accept-audio-codecs": "AAC",
       "client-accept-video-codecs": "VP9,H264"
     },
@@ -2266,29 +1359,14 @@
     "method": "POST",
     "headers": {
       "user-agent": "vivareal-app-android-6.619.0",
-      "x-deviceid": "cmmt2jtc20000u8882q7fvfux",
+      "x-deviceid": "abcd5fab90123b5678a0cdefa",
       "content-type": "application/x-www-form-urlencoded",
-      "x-trackingid": "cmmt2jtc20000u8882q7fvfux",
+      "x-trackingid": "abcd5fab90123b5678a0cdefa",
       "x-confirmation": "1",
       "x-account-client-id": "mobile"
     },
     "body": "username={EMAIL_ENCODED}&password=password%231A&grant_type=password&portal=VR_BR",
     "bodyType": "form"
-  },
-  "com.selabs.speak": {
-    "url": "https://api.usespeak.com/v1/util/login-provider?email={EMAIL_ENCODED}",
-    "method": "GET",
-    "headers": {
-      "baggage": "sentry-environment=production,sentry-public_key=a63a18aace0759ab0a42cbc77a4b2962,sentry-release=com.selabs.speak%404.39.0%2B20722,sentry-sample_rand=0.6556538584880851,sentry-trace_id=1dbbab02d63142c2a614693df8ad3930",
-      "x-api-key": "7b674f40-444b-4db2-8053-15edf27162d8",
-      "connection": "Keep-Alive",
-      "user-agent": "Speak-Android/4.39.0(20722) Android/11(30) Device/Google(sdk_gphone_x86)",
-      "sentry-trace": "1dbbab02d63142c2a614693df8ad3930-b9759095f3164a98",
-      "x-request-id": "b30a86d0-0201-4eb3-b529-863ce861dd24",
-      "x-client-info": "appVersion=4.39.0;appVersionCode=20722;platform=android;platformVersion=30;device=sdk_gphone_x86;timezone=Etc/UTC;appLocale=en-US;deviceLocale=en-US;anonymousId=11a29eb4-2027-4c9d-9293-57aaef10df29;uid=null;storefrontCountryCode=null"
-    },
-    "body": null,
-    "bodyType": null
   },
   "com.telugumatrimony": {
     "url": "https://g.bharatmatrimony.com/",
@@ -2305,7 +1383,7 @@
       "accept-language": "en,en-US;q=0.9",
       "x-requested-with": "com.telugumatrimony"
     },
-    "body": "{\"operationName\":\"loginWithPassword\",\"variables\":{\"credential\":{\"password\":\"password#1A\",\"appType\":\"MOBILE\",\"userId\":{\"email\":\"{EMAIL}\",\"type\":\"EMAIL\"}},\"input\":{\"appType\":134,\"appVersion\":12.8,\"appVersionCode\":366,\"authType\":2,\"source\":\"DIRECT\",\"device\":{\"brand\":\"Google\",\"device\":\"generic_x86_arm\",\"display\":\"\",\"fingerprint\":\"google/raven/raven:11/RSR1.201013.001/6903271:user/release-keys\",\"id\":\"738d12a607863954\",\"manufacturer\":\"Google\",\"model\":\"Sdk_gphone_x86\",\"sku\":\"\",\"product\":\"sdk_gphone_x86\",\"user\":\"\",\"os\":\"11\",\"codename\":\"12.8\",\"release\":\"11\",\"serialNumber\":\"\",\"name\":\"\",\"webPackage\":\"com.google.android.webview\",\"webVersion\":\"83.0.4103.106\",\"webVersionCode\":\"410410681\"},\"loginCount\":0,\"networkInfo\":{\"carrierName\":\"T-Mobile+-+US\",\"networkType\":\"WIFI\"},\"deviceToken\":\"\",\"sessionFlag\":true,\"userType\":\"EMAIL\",\"pushNotificationSetting\":1}},\"query\":\"query loginWithPassword($input: LoginInput!, $credential: PasswordCredentialInput) {\\n  loginWithPassword(input: $input, credential: $credential) {\\n    userId\\n    __typename\\n  }\\n}\"}",
+    "body": "{\"operationName\":\"loginWithPassword\",\"variables\":{\"credential\":{\"password\":\"password#1A\",\"appType\":\"MOBILE\",\"userId\":{\"email\":\"{EMAIL}\",\"type\":\"EMAIL\"}},\"input\":{\"appType\":134,\"appVersion\":12.8,\"appVersionCode\":366,\"authType\":2,\"source\":\"DIRECT\",\"device\":{\"brand\":\"Google\",\"device\":\"generic_x86_arm\",\"display\":\"\",\"fingerprint\":\"google/raven/raven:11/RSR1.201013.001/6903271:user/release-keys\",\"id\":\"123d56a890123456\",\"manufacturer\":\"Google\",\"model\":\"Sdk_gphone_x86\",\"sku\":\"\",\"product\":\"sdk_gphone_x86\",\"user\":\"\",\"os\":\"11\",\"codename\":\"12.8\",\"release\":\"11\",\"serialNumber\":\"\",\"name\":\"\",\"webPackage\":\"com.google.android.webview\",\"webVersion\":\"83.0.4103.106\",\"webVersionCode\":\"410410681\"},\"loginCount\":0,\"networkInfo\":{\"carrierName\":\"T-Mobile+-+US\",\"networkType\":\"WIFI\"},\"deviceToken\":\"\",\"sessionFlag\":true,\"userType\":\"EMAIL\",\"pushNotificationSetting\":1}},\"query\":\"query loginWithPassword($input: LoginInput!, $credential: PasswordCredentialInput) {\\n  loginWithPassword(input: $input, credential: $credential) {\\n    userId\\n    __typename\\n  }\\n}\"}",
     "bodyType": "json"
   },
   "com.trulia.android": {
@@ -2319,8 +1397,6 @@
       "authorization": "Token",
       "x-room-for-rent": "1",
       "x-apollo-cache-key": "a3d808fa500c003bead28b7c85970fbc",
-      "x-px-authorization": "4",
-      "x-px-bypass-reason": "PX bypass",
       "x-apollo-operation-id": "65b820b2f340ffcfb80c9c22b6c3b51880ef5c156c5fcd913e308878463eedb8",
       "x-apollo-operation-name": "signIn",
       "x-apollo-cache-fetch-policy": "NETWORK_ONLY",
@@ -2337,7 +1413,7 @@
       "user-agent": "Dalvik/2.1.0 (Linux; U; Android 11; sdk_gphone_x86 Build/RSR1.201013.001)",
       "content-type": "application/json; charset=utf-8"
     },
-    "body": "{\"email\":\"{EMAIL}\",\"password\":\"password#1A\",\"uuid\":\"26de55a9-4d00-4399-9273-51501f6c23fa\",\"device\":\"Google sdk_gphone_x86\",\"os\":\"11\"}",
+    "body": "{\"email\":\"{EMAIL}\",\"password\":\"password#1A\",\"uuid\":\"00000000-0000-4000-8000-000000000000\",\"device\":\"Google sdk_gphone_x86\",\"os\":\"11\"}",
     "bodyType": "json"
   },
   "pl.modivo.modivoapp": {
@@ -2345,25 +1421,23 @@
     "method": "POST",
     "headers": {
       "accept": "application/json",
-      "baggage": "sentry-environment=production,sentry-public_key=55a1d00ebfa842886e6770e4f2c7940d,sentry-release=pl.modivo.modivoapp%405.10.0.17-gms%2B51000017,sentry-sample_rand=0.546002191548651,sentry-trace_id=f5b699eb0bb44391bcc015182977730c",
       "x-scope": "x3",
       "x-market": "pl",
       "x-channel": "mobile",
       "user-agent": "ModivoApp/5.10.0.17-gms (Android;Android/11;sdk_gphone_x86;OkHttp/4.12.0)",
       "x-platform": "android",
       "content-type": "application/json; charset=UTF-8",
-      "sentry-trace": "f5b699eb0bb44391bcc015182977730c-9dbbfea98ea54e02",
       "x-app-locale": "pl_PL",
       "x-os-version": "30",
-      "x-request-id": "9f068ccc-d377-4834-a455-0740127c1f68",
-      "x-session-id": "b3e8a211-08b0-499d-9a37-1939a404ae86",
+      "x-request-id": "00000000-0000-4000-8000-000000000000",
+      "x-session-id": "00000000-0000-4000-8000-000000000000",
       "x-api-version": "1.41.225",
       "x-app-version": "5.10.0.17-gms",
-      "x-instance-id": "4a7a3381-f132-4c24-b1b5-d821686a4082",
-      "x-causation-id": "7a1f5d20-fb53-4b9a-898f-d8af73b14bc2",
+      "x-instance-id": "00000000-0000-4000-8000-000000000000",
+      "x-causation-id": "00000000-0000-4000-8000-000000000000",
       "x-device-model": "sdk_gphone_x86",
       "x-system-locale": "en_US",
-      "x-correlation-id": "a5f560a3-d0d5-4f47-b1be-529bfe995c46",
+      "x-correlation-id": "00000000-0000-4000-8000-000000000000",
       "x-client-category": "women",
       "x-causation-origin": "mod-mobile-android",
       "x-app-config-version": "1.418.5",
@@ -2380,16 +1454,16 @@
     "headers": {
       "x-date": "2026-03-16T06:43:38+0000",
       "user-agent": "Dalvik/2.1.0 (Linux; U; Android 11; sdk_gphone_x86 Build/RSR1.201013.001) SuperJob (applicant/6.87 29905 release)",
-      "x-device-id": "12862c3fca11bbea",
+      "x-device-id": "12345f7bcd12abcd",
       "content-type": "application/vnd.api+json",
       "x-api-app-id": "v2.r.0.7687744b2db1c78032ea7d40e6ada442f71abfd79fdee060e87d06ae15fbb952_android.0.1564830098.95b007949bd5ec77396a4f30d50a586523b696e3",
       "x-os-version": "Android 11",
-      "x-session-id": "8a0de8f8-c558-460c-a3cc-b6f364754d75",
+      "x-session-id": "00000000-0000-4000-8000-000000000000",
       "x-app-version": "6.87",
       "x-code-version": "29905",
       "x-device-brand": "google",
       "x-device-model": "google sdk_gphone_x86 Google",
-      "x-installation-id": "b2d8e397-317b-4836-9d4b-de9b7f68cf15",
+      "x-installation-id": "00000000-0000-4000-8000-000000000000",
       "x-device-manufacturer": "Google"
     },
     "body": "{\"data\":{\"type\":\"checkContact\",\"id\":\"8aab1082-30ca-4efc-9e29-4e08a7cf0693\",\"relationships\":{\"params\":{\"data\":{\"type\":\"checkContactParams\",\"id\":\"72214487-a74d-49f3-9fa4-83c5ad168106\"}}}},\"included\":[{\"type\":\"checkContactParams\",\"id\":\"72214487-a74d-49f3-9fa4-83c5ad168106\",\"relationships\":{\"contacts\":{\"data\":[{\"type\":\"contact\",\"id\":\"7c22c517-a823-4fa3-9418-2e366d2fe307\"}]}}},{\"type\":\"contact\",\"id\":\"7c22c517-a823-4fa3-9418-2e366d2fe307\",\"attributes\":{\"contactType\":\"email\",\"value\":\"{EMAIL}\"}}]}",
@@ -2403,7 +1477,7 @@
       "user-agent": "lifebox%2F538+%28google+sdk_gphone_x86%3B+build%2F41.1%3B+Android+11+%28API+30%29%3B+en%29+okhttp%2F3.10.0",
       "content-type": "application/json; charset=UTF-8"
     },
-    "body": "{\"deviceInfo\":{\"appVersion\":\"41.1\",\"deviceType\":\"ANDROID\",\"language\":\"en\",\"name\":\"sdk_gphone_x86\",\"newDevice\":\"true\",\"osVersion\":\"11\",\"uuid\":\"efff1edf-1058-460d-b69f-07272d0bdccd\"},\"loginChannel\":\"LIFEBOX_LOGIN\",\"password\":\"password#1A\",\"username\":\"{EMAIL}\"}",
+    "body": "{\"deviceInfo\":{\"appVersion\":\"41.1\",\"deviceType\":\"ANDROID\",\"language\":\"en\",\"name\":\"sdk_gphone_x86\",\"newDevice\":\"true\",\"osVersion\":\"11\",\"uuid\":\"00000000-0000-4000-8000-000000000000\"},\"loginChannel\":\"LIFEBOX_LOGIN\",\"password\":\"password#1A\",\"username\":\"{EMAIL}\"}",
     "bodyType": "json"
   },
   "com.hv.replaio": {
@@ -2414,7 +1488,7 @@
       "connection": "Keep-Alive",
       "user-agent": "Replaio 3.3.9 (Linux; Android 11; sdk_gphone_x86 Build/RSR1.201013.001)",
       "x-app-icon": "Standard Icon 0",
-      "x-app-uuid": "015a98b5-cdef-42b3-88fa-de6f76596e37",
+      "x-app-uuid": "00000000-0000-4000-8000-000000000000",
       "x-app-build": "PlayStore",
       "x-app-theme": "Color 0",
       "content-type": "application/x-www-form-urlencoded",
@@ -2427,25 +1501,6 @@
     },
     "body": "email={EMAIL_ENCODED}",
     "bodyType": "form"
-  },
-  "org.brilliant.android": {
-    "url": "https://brilliant.org/api/v2/login/",
-    "method": "POST",
-    "headers": {
-      "x-b-a": "9e632f978035d8be632de8dc60c991d086e66df6d7e30e34b97728f3660a1290fw1v2CrAu98kSSCDsyU823dvKstWTa19",
-      "accept": "application/json",
-      "baggage": "sentry-environment=release,sentry-public_key=b7c8fdd0754541028b25a478b32c7bce,sentry-release=org.brilliant.android%409.28.0%2B536,sentry-sample_rand=0.8265389999022701,sentry-trace_id=422fc829be944dcaaacc3190a01ef3c6",
-      "referer": "https://brilliant.org",
-      "user-agent": "Mozilla/5.0 (Linux; Android 11; sdk_gphone_x86 Build/RSR1.201013.001; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/83.0.4103.106 Mobile Safari/537.36 brilliant-android-9.28.0",
-      "x-csrftoken": "KmbCGDcCC8q9Sp5HZldFj1arKAUDicxd",
-      "content-type": "application/json; charset=UTF-8",
-      "sentry-trace": "422fc829be944dcaaacc3190a01ef3c6-917a6e282cfc4230",
-      "x-b-app-version": "android-9.28.0",
-      "x-b-user-identity": "kbdVyaaV1497FefYKstoarBcouwwUlrU",
-      "x-b-client-install-identity": "8c0d35d5-a7fc-4de0-8864-1b7ce5d23eb8"
-    },
-    "body": "{\"login\":\"{EMAIL}\",\"password\":\"password#1A\"}",
-    "bodyType": "json"
   },
   "br.com.fitastic.appaluno": {
     "url": "https://apiappaluno.nextfit.com.br/api/Auth/v2/RecuperarPorIdentificacao?dtc=1773691712303&identificacao={EMAIL_ENCODED}",
@@ -2483,6 +1538,27 @@
     "body": "{\"email\":\"{EMAIL}\"}",
     "bodyType": "json"
   },
+  "com.guidebook.android": {
+    "url": "https://builder.guidebook.com/ua/v1/login/",
+    "method": "POST",
+    "headers": {
+      "accept": "*/*",
+      "x-gb-uid": "00000000-0000-4000-8000-000000000000",
+      "gb-appuid": "AbCdefa8cDefabcDE8ABCDeFAbcDeFabcD5faBCdeFa4CdEf9b",
+      "x-gb-suid": "-1234567890",
+      "api-client": "GuidebookMobileApp",
+      "connection": "close",
+      "user-agent": "Guidebook/9.5.0_294 (sdk_gphone_x86; Android 11; en_US)",
+      "x-gb-appid": "13",
+      "gb-spaceuid": "AbCdefa8cDefabcDE8ABCDeFAbcDeFabcD5faBCdeFa4CdEf9b",
+      "content-type": "multipart/form-data; boundary=41fa5f8e-1f91-4b47-8950-81ffafcdca57",
+      "gbversioncode": "294",
+      "accept-language": "en-us"
+    },
+    "body": "--41fa5f8e-1f91-4b47-8950-81ffafcdca57\r\nContent-Disposition: form-data; name=\"provider\"\r\nContent-Transfer-Encoding: binary\r\nContent-Type: text/plain; charset=utf-8\r\nContent-Length: 9\r\n\r\nguidebook\r\n--41fa5f8e-1f91-4b47-8950-81ffafcdca57\r\nContent-Disposition: form-data; name=\"username\"\r\nContent-Transfer-Encoding: binary\r\nContent-Type: text/plain; charset=utf-8\r\nContent-Length: 15\r\n\r\n{EMAIL}\r\n--41fa5f8e-1f91-4b47-8950-81ffafcdca57\r\nContent-Disposition: form-data; name=\"password\"\r\nContent-Transfer-Encoding: binary\r\nContent-Type: text/plain; charset=utf-8\r\nContent-Length: 12\r\n\r\npassword#1A\r\n--41fa5f8e-1f91-4b47-8950-81ffafcdca57--\r\n",
+    "bodyType": "form",
+    "use_python_proxy": true
+  },
   "com.meditationmoments.meditationmoments": {
     "url": "https://api.meditationmoments.com/v2/client/otp/send",
     "method": "POST",
@@ -2506,9 +1582,8 @@
       "x-signature": "SDKAPI-eOkBk5gEMOa+9sLvtCQvcfjBeNZ/6gXiR7oqA2qEYgo=",
       "x-timestamp": "20260316T152407+0000",
       "x-package-id": "com.orange.mysosh",
-      "x-csso-deviceid": "5a95db03-5912-253b-5d06-4f8bca094181",
-      "x-csso-deviceidtype": "APPSET_APP",
-      "cookie": "trust=5c46b491-eac6-457b-9801-be5965962207"
+      "x-csso-deviceid": "00000000-0000-4000-8000-000000000000",
+      "x-csso-deviceidtype": "APPSET_APP"
     },
     "body": null,
     "bodyType": null
@@ -2540,9 +1615,9 @@
       "device-model": "google sdk_gphone_x86",
       "authorization": "Basic YzgwMWE2NmEtNDJlMC00ZTZhLThiZTMtOTIwYzExNWY4NWJkOjU1NTM0MTFjLWIxNjMtNDYyNi1iYWU2LTk2YTczMjMzNzMyMQ==",
       "device-platform": "android",
-      "installation-id": "E0F5C9E3-DC80-4EC9-A2FB-A59BB223FA5E",
+      "installation-id": "00000000-0000-4000-8000-000000000000",
       "auth-client-name": "android-app",
-      "device-fingerprint": "397159fa8f42092e",
+      "device-fingerprint": "123456ab9d12345d",
       "auth-client-version": "1.86.0",
       "device-operating-system": "R (30)"
     },
@@ -2581,38 +1656,6 @@
       "x-acf-sensor-data": "default-mobile"
     },
     "body": "TzLocale=6&ServiceClientId=4&Version=2.6&Email={EMAIL_ENCODED}",
-    "bodyType": "form"
-  },
-  "com.vikatanapp": {
-    "url": "https://ev.anandavikatan.com/ic/api/userProfile/searchByIdentifiers/email_address?realmName=default_realm&serviceName=registration&email_address={EMAIL_ENCODED}",
-    "method": "GET",
-    "headers": {
-      "accept": "application/json",
-      "user-agent": "okhttp/4.8.0",
-      "content-type": "application/json",
-      "authorization": "Evolok evolok.api.service=registration evolok.api.sessionId="
-    },
-    "body": null,
-    "bodyType": "json"
-  },
-  "de.buhl.steuerphone": {
-    "url": "https://www.steuer-web.de/cluster/33040/rest/membership/loginUser",
-    "method": "POST",
-    "headers": {
-      "ptai": "1773693311823-6715743389352502680",
-      "accept": "*/*",
-      "ptfaii": "a3111d93ad3d2d4a4320f97de4bee453",
-      "ptamode": "LIVE",
-      "ptfmode": "LIVE",
-      "clientid": "WISO Steuer-Android 33.04.1.13650",
-      "reststate": "{\"appId\":\"STEUER_PHONE_ANDROID\",\"appSecret\":\"X&m:Ock(7_QI]PP\"}",
-      "user-agent": "WISO Steuer 2026/33.04.1.13650/Android 11/sdk_gphone_x86",
-      "content-type": "application/x-www-form-urlencoded",
-      "phoneosversion": "11",
-      "accept-language": "en-us",
-      "cookie": "Stweb33040_Live_IngressCookie=stweb33040-live-8b9b8c77d-cvz42; BIGipServerzVXHXEHErECL2jGUi2QmLw=!B+8na5du4YmLnrE3d4vvkfaP56Oolf2VKJ8QI4csjV8wY6Ywwpwt/WvKl00r5eGFw0sPFg1yehPYlLu7Bzpix2cI/oygrYjIxLYl9ZsifaM=; TS01cb2041=01d63f478413f4c22af5f11e43123aa50f0d08888b47b19dbc7da3e72f9048d72cd6859938c903d0c16e0ced88f573c961c8e55ad8"
-    },
-    "body": "userEmail={EMAIL_ENCODED}&userPassword=password%231A",
     "bodyType": "form"
   },
   "io.wylr.joko": {
@@ -2661,7 +1704,7 @@
       "user-agent": "android_pnet/290.0.2/EN",
       "content-type": "application/json; charset=UTF-8",
       "x-xsrf-rlac-token": "CfDJ8BgOs-WGknxPrClPZMpaMM2dH7TR4CXbVsfWUYRWB3qaCQDcZlXzqTXyYH5XBnWbgaLA9ky9o0ro7jSVgj_027bNk4D9Ehk83wGlDVd0JARuTkNPngTArNH64TgRLzXYWY9KeOQUHDuwsa8v7W_rCsM",
-      "cookie": ".AspNetCore.Antiforgery.wvKeFR1tGVk=CfDJ8BgOs-WGknxPrClPZMpaMM33Zw1l15B_-s3iJzGTt8TSKeZVVgsff2rmkTuRM0mYxnDS_RRKNnBxyYgFCq7G0rWHjy7OatDdoGlRuBgkbyNRhAzo_EXLCY3LTtv9WwCikyYBD1vqWIO3WwgkObZZC7g;XSRF-RLAC-TOKEN=CfDJ8BgOs-WGknxPrClPZMpaMM2dH7TR4CXbVsfWUYRWB3qaCQDcZlXzqTXyYH5XBnWbgaLA9ky9o0ro7jSVgj_027bNk4D9Ehk83wGlDVd0JARuTkNPngTArNH64TgRLzXYWY9KeOQUHDuwsa8v7W_rCsM;anonymousUserId=15e15447-42ff-1ec9-52a2-77b4d89cfcef;USER_HASH_ID=15e15447-42ff-1ec9-52a2-77b4d89cfcef;VISITOR_ID=66fa53048a728b7aa9e3d96e55796204; 16-Mar-2027 20:15:08 GMT"
+      "cookie": ".AspNetCore.Antiforgery.wvKeFR1tGVk=CfDJ8BgOs-WGknxPrClPZMpaMM33Zw1l15B_-s3iJzGTt8TSKeZVVgsff2rmkTuRM0mYxnDS_RRKNnBxyYgFCq7G0rWHjy7OatDdoGlRuBgkbyNRhAzo_EXLCY3LTtv9WwCikyYBD1vqWIO3WwgkObZZC7g;XSRF-RLAC-TOKEN=CfDJ8BgOs-WGknxPrClPZMpaMM2dH7TR4CXbVsfWUYRWB3qaCQDcZlXzqTXyYH5XBnWbgaLA9ky9o0ro7jSVgj_027bNk4D9Ehk83wGlDVd0JARuTkNPngTArNH64TgRLzXYWY9KeOQUHDuwsa8v7W_rCsM;anonymousUserId=00000000-0000-4000-8000-000000000000;USER_HASH_ID=15e15447-42ff-1ec9-52a2-77b4d89cfcef;VISITOR_ID=66fa53048a728b7aa9e3d96e55796204; 16-Mar-2027 20:15:08 GMT"
     },
     "body": "{\"email\":\"{EMAIL}\"}",
     "bodyType": "json"
@@ -2675,7 +1718,7 @@
       "x-mm-market": "b2b",
       "content-type": "application/json",
       "x-mm-platform": "GB",
-      "x-mm-visitor-id": "452a5341-da01-4c99-8b75-f1fbf439b498",
+      "x-mm-visitor-id": "00000000-0000-4000-8000-000000000000",
       "x-mm-app-version": "4.66.1 - 1001569"
     },
     "body": null,
@@ -2688,8 +1731,8 @@
       "accept": "application/json",
       "os-version": "30",
       "user-agent": "Dalvik/2.1.0 (Linux; U; Android 11; sdk_gphone_x86 Build/RSR1.201013.001)",
-      "x-client-id": "b0ddd7c5b0dca494",
-      "x-session-id": "00ffb38e-e700-4db0-97be-6dd27fb80168",
+      "x-client-id": "a2cde6a8c0efa456",
+      "x-session-id": "00000000-0000-4000-8000-000000000000",
       "accept-language": "en-US,en;q=0.8",
       "remind101-tablet": "false",
       "remind101-client-name": "teacher",
@@ -2709,7 +1752,7 @@
       "user-agent": "okhttp/4.11.0",
       "content-type": "application/x-www-form-urlencoded"
     },
-    "body": "email={EMAIL_ENCODED}&password=e4d428718ce5f852235c47e3374fc78b&equipment_code=91b62d11259ba45a&software_code=91b62d11259ba45a&information_sources=300013&lang=en&platform=phone-app&terminal=4&token=&timestamp=1773736480404&sign=33BA78039B28C5FFD9033F8E178AB51845C36676",
+    "body": "email={EMAIL_ENCODED}&password=e4d428718ce5f852235c47e3374fc78b&equipment_code=12c45f78901fa45d&software_code=12c45f78901fa45d&information_sources=300013&lang=en&platform=phone-app&terminal=4&token=&timestamp=1773736480404&sign=33BA78039B28C5FFD9033F8E178AB51845C36676",
     "bodyType": "form"
   },
   "com.getepic.Epic": {
@@ -2717,16 +1760,13 @@
     "method": "POST",
     "headers": {
       "x-ep-os": "android",
-      "newrelic": "eyJ2IjpbMCwyXSwiZCI6eyJ0eSI6Ik1vYmlsZSIsImFjIjoiNTEwMjk2IiwiYXAiOiI5MDU1MDg5MiIsInRyIjoiZWJiOGE3ZGM5YjkwNGEyNTg4NjY1ZjQ2NjM3OWUwNzgiLCJpZCI6IjJjODQ4YjJlNTM1NjQ3YjgiLCJ0aSI6MTc3MzcyMzExMDYwNywidGsiOiI1MTAyOTYifX0=",
       "x-ep-dev": "android_sdk_gphone_x86",
-      "tracestate": "510296@nr=0-2-510296-90550892-2c848b2e535647b8----1773723110606",
       "user-agent": "Epic/10221 (Linux; U; Android 11; sdk_gphone_x86 Build/RSR1.201013.001)",
       "x-trace-id": "ee4b4729-85f6-415d-a64d-8f48ff863313",
-      "traceparent": "00-ebb8a7dc9b904a2588665f466379e078-2c848b2e535647b8-01",
       "x-ep-locale": "en_US",
       "content-type": "application/json; charset=UTF-8",
       "x-ep-version": "10221",
-      "x-ep-device-id": "c506fd01-e862-4dcf-852b-50713ee357c9",
+      "x-ep-device-id": "00000000-0000-4000-8000-000000000000",
       "x-ep-tz-offset-min": "0"
     },
     "body": "{\"login\":\"{EMAIL}\",\"pass\":\"cf38350e443718c6a8ac39f917e129ef\"}",
@@ -2755,36 +1795,25 @@
       "wm_mp": "false",
       "accept": "multipart/mixed; deferSpec=20220824, application/json",
       "x-o-bu": "WALMART-MX",
-      "baggage": "deviceType=Android,trafficType=release,requestTs=1773728362777",
-      "x-px-os": "Android",
       "x-o-mart": "B2C",
-      "x-px-vid": "096659f4-21c9-11f1-b0e8-39b61d9f1722",
-      "x-wm-sid": "8b2870d8-5490-402e-9a38-65e1aabb1992",
-      "x-wm-vid": "7021b41a-031f-4c8e-b1df-7ba48c5c9c6d",
-      "x-px-uuid": "0889d653-21c9-11f1-927f-bfd7506a0b33",
+      "x-wm-sid": "00000000-0000-4000-8000-000000000000",
+      "x-wm-vid": "00000000-0000-4000-8000-000000000000",
       "user-agent": "WMT1H-MX/26.7 Android/11",
-      "traceparent": "00-189d8c8c5f5b7d51dc98f22da9e65165-99c03cd62cfb6bdc-00",
       "wm-glass-ea": "true",
       "x-o-segment": "oaoh",
       "content-type": "application/json",
       "x-o-platform": "android",
       "x-o-vertical": "EA",
-      "x-o-device-id": "7021b41a-031f-4c8e-b1df-7ba48c5c9c6d",
-      "x-px-device-fp": "681c3baa9eabba8e",
+      "x-o-device-id": "00000000-0000-4000-8000-000000000000",
       "accept-language": "en-US",
-      "x-px-os-version": "11",
-      "device-session-id": "accertify=7ab298ac-af0e-4d2e-9e89-4deb344df7e7",
-      "x-px-device-model": "sdk_gphone_x86",
       "wm_consumer.banner": "GM",
       "x-apollo-cache-key": "3410249106e84197aaae1ec86295d298",
-      "x-px-authorization": "3:0517513f54a80833100f1da155107c8505ebccc41c2c3ae951741083ebe9193d:lUkd0KmcSWx/idVeF74jhbPl2D6khyeQcERUuqsCOC3GFOmhfQXmIZJsxegEKfGG6p28263+J/u8KztfPd/NoA==:1000:flhlpveVtD9BvgOCcCUXkz8wFEK1NcDvMypHUgLoTRTPwfM/oVTf4uFFFCINLLvWXIHZksycP96uX3SZYmkiaLJcXnGQaqI594hg5BDq3xB9J69oJndzoqDHGC1dJJnJi8BWMBcuLyYp92i3zVeF1ZZW44hSAIrDKE07SjpZt9CJ8OhqXmL3QtdR3eWX2qLNx8/kWURck5eINy1uKXeRIrzjp79CVflaMq/t5p7czzE14TtBZh91kkF/Nto/RyOTenSK1VXAncbjuvZEBCiQSLZ1h7HGp7W0oi5LrJBqXkCP43RcNnkDAuhaxYsS4ftTzJV3dikj5Wk55YSG8XcaRTruLuXiXKdRSkYBQJE1FRKsxuJJsQh5DzKi9gjwNTds",
       "x-o-platform-version": "26.7",
-      "device_profile_ref_id": "31938e52-2191-489b-8c6a-d6459761c9ee",
+      "device_profile_ref_id": "00000000-0000-4000-8000-000000000000",
       "mh-experience-enabled": "true",
       "x-apollo-operation-id": "100f2fc75e74d04ed8ea4fef7b175af464f41934def3ad6ab6dcfea9bd00def9",
-      "x-o-fuzzy-install-date": "1773700000000",
+      "x-o-fuzzy-install-date": "1234567890123",
       "x-apollo-operation-name": "GetLoginOptions",
-      "x-px-mobile-sdk-version": "3.3.0",
       "x-apollo-cache-do-not-store": "true",
       "x-apollo-cache-fetch-policy": "NETWORK_ONLY",
       "x-apollo-cache-operation-type": "query"
@@ -2800,8 +1829,8 @@
       "referer": "WW_Mobile",
       "ww-client": "android",
       "user-agent": "WWApp WWMobile/11.16.0 (Android/11; Google sdk_gphone_x86)",
-      "x-deviceid": "8c5f2c3c-8e27-e64e-c2fd-9f64d8da31ce",
-      "x-sessionid": "f0fc0736-5b5a-4693-9320-89db674e21ee",
+      "x-deviceid": "00000000-0000-4000-8000-000000000000",
+      "x-sessionid": "00000000-0000-4000-8000-000000000000",
       "content-type": "application/json; charset=UTF-8",
       "accept-language": "en-US",
       "x-ww-client-name": "app.mobile.android",
@@ -2821,11 +1850,11 @@
       "content-type": "application/json; charset=UTF-8",
       "_packfilesignature": "v0001-ac2420c22e141b4f6edb7c7d82ecae0c4d0dae4a687eb185c272657943f8de1a"
     },
-    "body": "{\"acceptLanguage\":\"en\",\"accountID\":\"\",\"clientInfo\":\"sdk_gphone_x86\",\"clientType\":\"vesyncApp\",\"clientVersion\":\"VeSync 5.8.20\",\"debugMode\":false,\"method\":\"authByPWDOrOTM\",\"osInfo\":\"Android 11\",\"terminalId\":\"21c6f0f6456b635afac57f51b5930f582\",\"timeZone\":\"Etc/UTC\",\"token\":\"\",\"traceId\":\"APP0f581773738151735-00008\",\"userCountryCode\":\"US\",\"sourceAppID\":\"eldodkfj\",\"appID\":\"eldodkfj\",\"authProtocolType\":\"generic\",\"email\":\"{EMAIL}\",\"password\":\"83c5e48d93f9cd87ce4ac207fab4cca3\"}",
+    "body": "{\"acceptLanguage\":\"en\",\"accountID\":\"\",\"clientInfo\":\"sdk_gphone_x86\",\"clientType\":\"vesyncApp\",\"clientVersion\":\"VeSync 5.8.20\",\"debugMode\":false,\"method\":\"authByPWDOrOTM\",\"osInfo\":\"Android 11\",\"terminalId\":\"12c4e6a8901f345defa01d34a6789f123\",\"timeZone\":\"Etc/UTC\",\"token\":\"\",\"traceId\":\"APP0f581773738151735-00008\",\"userCountryCode\":\"US\",\"sourceAppID\":\"eldodkfj\",\"appID\":\"eldodkfj\",\"authProtocolType\":\"generic\",\"email\":\"{EMAIL}\",\"password\":\"83c5e48d93f9cd87ce4ac207fab4cca3\"}",
     "bodyType": "json"
   },
   "com.riflexo.tradeinterceptormobile": {
-    "url": "http://static.tradeinterceptor.com:443/hostslookup/hosts.xml?phasedUserName={EMAIL_ENCODED}&secure=true&mode=LIVE",
+    "url": "https://static.tradeinterceptor.com:443/hostslookup/hosts.xml?phasedUserName={EMAIL_ENCODED}&secure=true&mode=LIVE",
     "method": "GET",
     "headers": {
       "user-agent": "Mozilla/5.0 (Windows; U; Windows NT 5.1; en-US; rv:1.9.2.10) Gecko/20100914 Firefox/3.6.10"
@@ -2856,7 +1885,7 @@
     "method": "POST",
     "headers": {
       "app-id": "7",
-      "session-id": "687h9dffbn499w2g0t6gdq5pbiak44b8",
+      "session-id": "123d5fabcd123b5d7f9bcd3fabcd90a2",
       "user-agent": "Android LitRes Listen app, v.3.149.1(0)-gp (726021900)",
       "client-host": "android-audio-en.litres.ru",
       "ui-currency": "RUB",
@@ -2868,20 +1897,31 @@
     "body": "{\"login\":\"{EMAIL}\"}",
     "bodyType": "json"
   },
+  "se.svt.duo": {
+    "url": "https://auth.prod.uno.svt.se/authentication/v5/login/email",
+    "method": "POST",
+    "headers": {
+      "user-agent": "Duo 9.2.0 (1163) Dalvik/2.1.0 (Linux; U; Android 11; sdk_gphone_x86 Build/RSR1.201013.001)",
+      "x-device-id": "00000000-0000-4000-8000-000000000000",
+      "content-type": "application/json",
+      "x-uno-client": "duo-android"
+    },
+    "body": "{\"email\":\"{EMAIL}\",\"challenge\":\"r3%2FD2VPkLkReVwq7NYirYI7JsipoqmxHlU2fLebdccQ%3D\",\"challengeMethod\":\"S256\"}",
+    "bodyType": "json",
+    "use_python_proxy": true,
+    "use_nordvpn": true
+  },
   "com.hubspot.android": {
     "url": "https://api.hubspot.com/login-api/v1/login/mobile",
     "method": "POST",
     "headers": {
-      "newrelic": "eyJ2IjpbMCwyXSwiZCI6eyJ0eSI6Ik1vYmlsZSIsImFjIjoiMTM5MzE4NCIsImFwIjoiNTY3MzgxNDIiLCJ0ciI6ImMxZjk3YTdmNzBmZjRmY2Q5OGUyMmViNDcyYjg3NmU2IiwiaWQiOiI2NDk3YTBjNWU2MzA0MTFhIiwidGkiOjE3NzM3NDY0Mjk1MDIsInRrIjoiMTM5MzE4NCJ9fQ==",
       "x-source": "CRM_UI",
-      "tracestate": "1393184@nr=0-2-1393184-56738142-6497a0c5e630411a----1773746429502",
       "user-agent": "HubSpotAndroid/4.7.1 (build:4.7.1; Android 11)",
-      "traceparent": "00-c1f97a7f70ff4fcd98e22eb472b876e6-6497a0c5e630411a-01",
       "content-type": "application/json; charset=UTF-8",
       "x-hubspot-language": "en",
       "x-hubspot-mobileapp": "Android"
     },
-    "body": "{\"deviceId\":\"d8c637e040d7a84a\",\"email\":\"{EMAIL}\",\"loginPortalId\":\"\",\"password\":\"password#1A\",\"rememberLogin\":true}",
+    "body": "{\"deviceId\":\"a2c456a890e2a45d\",\"email\":\"{EMAIL}\",\"loginPortalId\":\"\",\"password\":\"password#1A\",\"rememberLogin\":true}",
     "bodyType": "json"
   },
   "com.disney.d23fanclub_goo": {
@@ -2896,12 +1936,12 @@
       "user-agent": "Mozilla/5.0 (Linux; Android 11; sdk_gphone_x86 Build/RSR1.201013.001; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/83.0.4103.106 Mobile Safari/537.36",
       "content-type": "application/json",
       "cache-control": "no-cache",
-      "correlation-id": "e57e72b2-e920-449c-8580-a7e849143cb9",
+      "correlation-id": "00000000-0000-4000-8000-000000000000",
       "sec-fetch-dest": "empty",
       "sec-fetch-mode": "cors",
       "sec-fetch-site": "same-site",
       "accept-language": "en-US,en;q=0.9",
-      "conversation-id": "cd14a3c4-7c13-4133-9969-7b9a97a119e9",
+      "conversation-id": "00000000-0000-4000-8000-000000000000",
       "oneid-reporting": "eyJjb252ZXJzYXRpb25JZCI6ImNkMTRhM2M0LTdjMTMtNDEzMy05OTY5LTdiOWE5N2ExMTllOSJ9",
       "x-requested-with": "com.disney.d23fanclub_goo"
     },
@@ -2927,12 +1967,8 @@
     "method": "GET",
     "headers": {
       "accept": "application/json",
-      "baggage": "sentry-environment=Android-Prod-places,sentry-public_key=5dfa4f23057c43149b6219c07d177472,sentry-release=com.wix.android%402.116325.0%2B130855,sentry-sample_rand=0.3221227615036752,sentry-trace_id=bbd45763b2ad44769d89cf4c888cbac1",
       "user-agent": "Mozilla/5.0 (Linux; Android 11; sdk_gphone_x86 Build/RSR1.201013.001; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/146.0.7680.119 Mobile Safari/537.36 Wix/2.116325.0",
-      "commonconfig": "%7B%22BSI%22%3A%227733ca98-6275-4cfe-a9ba-7b47d6a58fcc%22%2C%22mobileAppId%22%3A%22spaces%22%7D",
       "content-type": "application/json",
-      "sentry-trace": "a44696cf38e44862a28d1707a93990c6-9536e27dcb0e99b9, bbd45763b2ad44769d89cf4c888cbac1-ace8ed1548504a20",
-      "x-xsrf-token": "1773791940|-9ZpVBf3bhLg",
       "x-wix-language": "en",
       "mobile_app_type": "places",
       "x-wix-mobile-app": "Wix",
@@ -2947,24 +1983,6 @@
     "bodyType": "json",
     "body": null
   },
-  "com.plangrid.android": {
-    "url": "https://io.plangrid.com/v3/sessions/auth/init",
-    "method": "POST",
-    "headers": {
-      "request-id": "36cbd48c-fc55-4b1b-8499-dde8654c35e4",
-      "user-agent": "Dalvik/2.1.0 (Linux; U; Android 11; sdk_gphone_x86 Build/RSR1.201013.001) PlanGrid/7.74.1(77401007)",
-      "content-type": "application/json; charset=UTF-8",
-      "x-request-id": "36cbd48c-fc55-4b1b-8499-dde8654c35e4",
-      "x-adsk-request-id": "36cbd48c-fc55-4b1b-8499-dde8654c35e4",
-      "x-plangrid-device": "google sdk_gphone_x86 (generic_x86_arm)",
-      "x-plangrid-version": "7.74.1",
-      "x-plangrid-platform": "Android",
-      "x-plangrid-requestid": "36cbd48c-fc55-4b1b-8499-dde8654c35e4",
-      "x-plangrid-system-version": "30"
-    },
-    "body": "{\"email\":\"{EMAIL}\",\"device_type\":\"android\"}",
-    "bodyType": "json"
-  },
   "com.mobvoi.companion.aw": {
     "url": "https://ticwear-account.mobvoi.com/v3/login?vn=8.2.0-2813.1916&region=china&pkg=com.mobvoi.companion.aw&vc=80202813&platform=android",
     "method": "POST",
@@ -2977,39 +1995,27 @@
     "body": "{\"email\":\"{EMAIL}\",\"password\":\"83c5e48d93f9cd87ce4ac207fab4cca3\"}",
     "bodyType": "json"
   },
-  "cdff.mobileapp": {
-    "url": "https://www.christiandatingforfree.com/zz_pg_redirect_native_url.php?mobile_app_webservice=TRUE&currentAppVersion=30.9&platform_id=1&sess_uid=&page_size=10&appVersionName=28&web_service_request=zz_pg_login_func_new.php&uuid=&regid=",
-    "method": "POST",
-    "headers": {
-      "token": "",
-      "user-agent": "okhttp/3.14.9",
-      "content-type": "application/json; charset=utf-8"
-    },
-    "body": "{\"u_id\":\"0\",\"device_model\":\"sdk_gphone_x86\",\"pns_registration_id\":\"\",\"device_manufacture\":\"Google\",\"u_password\":\"password#1A\",\"u_ScreenResolution\":\"1080x2148\",\"device_os\":\"11\",\"u_username\":\"{EMAIL}\"}",
-    "bodyType": "json"
-  },
   "com.dylvian.mango.activities": {
     "url": "https://api.shop.mango.com/ncs/online-customer-service/customer/v3/login",
     "method": "POST",
     "headers": {
       "user-agent": "Mango/26.04.00 (Android 11 smartphone; BuildType=prod-release)",
-      "x-dynatrace": "MT_3_6_3465450624_1-0_b2a88e11-be76-4efd-9a7b-67d403aea945_0_7803_46",
       "content-type": "application/json; charset=UTF-8",
       "x-acf-sensor-data": "default-mobile"
     },
-    "body": "{\"email\":\"{EMAIL}\",\"password\":\"password#1A\",\"origin\":\"ONBOARDING\",\"anonymousId\":\"6ec0fb6b-cc7a-454b-9968-b2502dfcecea\",\"sessionToken\":\"eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJkZXZpY2VJZCI6ImQ0NGYxN2FjNWFiOGM0YTEiLCJ0ZW5hbnRJZCI6IjdvOW1reW0zZWUybXdnYnBrYWZwMCIsImNsaWVudElkIjoiRW5heU82R2lpelJzRk5saGo3ZmliIiwia2V5SWRlbnRpZmllciI6ImZlNWZhMzhjNmJiYjIxNmU0NWQ2MjQ5NzI0NTRkYzI4ZWNjOWM5ZGQ3MzA1ZDNmMmIyYjlhNjJiNzU1YjQ5ZjMiLCJpYXQiOjE3NzM3OTM4MTQsImV4cCI6MTc3Mzg4MDIxNH0.6t8mPRoGQDnnO6xZECrK0PjClmFtO6I3OJu1ANY0TBs\",\"languageIso\":\"en\",\"countryIso\":\"US\",\"platform\":\"android\",\"autoLogin\":true,\"channel\":\"shop\"}",
+    "body": "{\"email\":\"{EMAIL}\",\"password\":\"password#1A\",\"origin\":\"ONBOARDING\",\"anonymousId\":\"00000000-0000-4000-8000-000000000000\",\"sessionToken\":\"\",\"languageIso\":\"en\",\"countryIso\":\"US\",\"platform\":\"android\",\"autoLogin\":true,\"channel\":\"shop\"}",
     "bodyType": "json"
   },
   "com.portmone2.android": {
     "url": "https://api.portmone.com.ua/auth/v3/token",
     "method": "POST",
     "headers": {
-      "x-app-uid": "d3fe4ef5587d7a33aaaacc05e67d362a",
+      "x-app-uid": "a2cd5fa8901f3b56efabcd34a67d901b",
       "user-agent": "okhttp/5.1.0",
       "content-type": "application/json",
       "accept-language": "en"
     },
-    "body": "{\"grant_type\":\"password\",\"username\":\"{EMAIL}\",\"password\":\"password#1A\",\"client_id\":\"62608e08adc29a8d6dbc9754e659f125\",\"scope\":\"https://api.portmone.com.ua/auth/client\",\"id\":\"a25a6f2d-5053-4a30-b2ae-0d05fce2cd8c\"}",
+    "body": "{\"grant_type\":\"password\",\"username\":\"{EMAIL}\",\"password\":\"password#1A\",\"client_id\":\"62608e08adc29a8d6dbc9754e659f125\",\"scope\":\"https://api.portmone.com.ua/auth/client\",\"id\":\"00000000-0000-4000-8000-000000000000\"}",
     "bodyType": "json"
   },
   "com.geozilla.family": {
@@ -3024,7 +2030,7 @@
       "client-version-code": "131771",
       "client-version-name": "6.81.4"
     },
-    "body": "{\"appsflyer_id\":\"1773792843947-5025407205005991663\",\"device_udid\":\"b202f403bc16fa26ffbf97500f9e30f2d92f708e11252f9e38f15f04bd786894\",\"email\":\"{EMAIL}\",\"fb_advertiser_id\":\"efff1edf-1058-460d-b69f-07272d0bdccd\",\"locale\":\"en_US\",\"password\":\"password#1A\",\"platform\":0,\"push_id\":\"\",\"source\":0,\"timezone_offset\":0}",
+    "body": "{\"appsflyer_id\":\"1234567890123-4567890123456789012\",\"device_udid\":\"a234e678cd12ab56efab12345b7d90a2c45f789d12345d7f90c23f56cd901234\",\"email\":\"{EMAIL}\",\"fb_advertiser_id\":\"00000000-0000-4000-8000-000000000000\",\"locale\":\"en_US\",\"password\":\"password#1A\",\"platform\":0,\"push_id\":\"\",\"source\":0,\"timezone_offset\":0}",
     "bodyType": "json"
   },
   "com.joinhandshake.student": {
@@ -3043,23 +2049,6 @@
     "body": "{\"operationName\":\"VerifyEmail\",\"variables\":{\"emailAddress\":\"{EMAIL}\",\"sendMagicEmail\":false,\"expressLogin\":false},\"query\":\"mutation VerifyEmail($emailAddress: String!, $sendMagicEmail: Boolean!, $expressLogin: Boolean!) { verifyUserEmailAddress(userEmailAddress: $emailAddress, sendMagicLink: $sendMagicEmail, express: $expressLogin) { magicLinkToken userEmailAddress userType agreedToTos school { id name handshakeManaged emailDomain emailDomains userRequestCustomMessage userRequestCustomLink userRequestCustomLinkLabel userRequestAdditionalInfoLabel smallLogoUrl region partnerType isNonTraditional locationCountry } authInformation { authType host ssoLoginUrl } } }\",\"extensions\":{\"clientLibrary\":{\"name\":\"apollo-kotlin\",\"version\":\"4.3.3\"}}}",
     "bodyType": "json"
   },
-  "com.lunarlabsoftware.grouploop": {
-    "url": "https://www.googleapis.com/identitytoolkit/v3/relyingparty/verifyPassword?key=AIzaSyAourKc0sgi8FF0XFTHT1Onsvgqhoa1Z70",
-    "method": "POST",
-    "headers": {
-      "connection": "Keep-Alive",
-      "user-agent": "Dalvik/2.1.0 (Linux; U; Android 11; sdk_gphone_x86 Build/RSR1.201013.001)",
-      "content-type": "application/json",
-      "x-android-cert": "1E569F7C1D85E4E511173A3F63AED160C4D46B2A",
-      "accept-language": "en-, en-US",
-      "x-client-version": "Android/Fallback/X22003001/FirebaseCore-Android",
-      "x-firebase-gmpid": "1:966850106788:android:e685af585fa62f6e",
-      "x-android-package": "com.lunarlabsoftware.grouploop",
-      "x-firebase-client": "H4sIAAAAAAAAAKtWykhNLCpJSk0sKVayio7VUSpLLSrOzM9TslIyUqoFAFyivEQfAAAA"
-    },
-    "body": "{\"email\":\"{EMAIL}\",\"password\":\"password#1A\",\"returnSecureToken\":true,\"clientType\":\"CLIENT_TYPE_ANDROID\"}",
-    "bodyType": "json"
-  },
   "com.punjabimatrimony": {
     "url": "https://g.bharatmatrimony.com/",
     "method": "POST",
@@ -3075,20 +2064,8 @@
       "accept-language": "en,en-US;q=0.9",
       "x-requested-with": "com.punjabimatrimony"
     },
-    "body": "{\"operationName\":\"loginWithPassword\",\"variables\":{\"credential\":{\"password\":\"password#1A\",\"appType\":\"MOBILE\",\"userId\":{\"email\":\"{EMAIL}\",\"type\":\"EMAIL\"}},\"userInfoCredential2\":{\"appType\":\"MOBILE\",\"userId\":{\"email\":\"{EMAIL}\",\"type\":\"EMAIL\"}},\"input\":{\"appType\":139,\"appVersion\":12.8,\"appVersionCode\":366,\"authType\":2,\"source\":\"DIRECT\",\"device\":{\"brand\":\"Google\",\"device\":\"generic_x86_arm\",\"display\":\"\",\"fingerprint\":\"google/raven/raven:11/RSR1.201013.001/6903271:user/release-keys\",\"id\":\"bc5cb3d3071f6b9b\",\"manufacturer\":\"Google\",\"model\":\"Sdk_gphone_x86\",\"sku\":\"\",\"product\":\"sdk_gphone_x86\",\"user\":\"\",\"os\":\"11\",\"codename\":\"12.8\",\"release\":\"11\",\"serialNumber\":\"\",\"name\":\"\",\"webPackage\":\"com.google.android.webview\",\"webVersion\":\"83.0.4103.106\",\"webVersionCode\":\"410410681\",\"notificationChannels\":\"{\\\"Promotions\\\":3,\\\"User+Communications\\\":3,\\\"Instance+Notifications\\\":4,\\\"System+Alerts\\\":3}\"},\"loginCount\":0,\"networkInfo\":{\"carrierName\":\"null\",\"networkType\":\"WIFI\",\"signalStrength\":\"null\"},\"deviceToken\":\"\",\"sessionFlag\":true,\"userType\":\"EMAIL\",\"pushNotificationSetting\":1}},\"query\":\"query loginWithPassword($input: LoginInput!, $credential: PasswordCredentialInput, $userInfoCredential2: commonInput) {\\n  loginWithPassword(input: $input, credential: $credential) {\\n    userId\\n    tokenInfo {\\n      accessToken\\n      expiresIn\\n      refreshToken\\n      refreshExpiresIn\\n      tokenType\\n      __typename\\n    }\\n    userInfo(input: $input, credential: $userInfoCredential2) {\\n      matriId\\n      name\\n      userDetail {\\n        bouncedEmail\\n        catalogVersion\\n        chatPaymentAssistanceURL\\n        chatURL\\n        sessionId\\n        daysSinceRegistration\\n        featureFlags\\n        gender\\n        helpLineNumber {\\n          payment\\n          paid\\n          prime\\n          whatsApp\\n          __typename\\n        }\\n        intermediatePage {\\n          buildParams\\n          type\\n          url\\n          intermediatePageType\\n          __typename\\n        }\\n        ipCountry\\n        isAppUpdateAvailable\\n        isPaid\\n        isPhoneVerified\\n        isUpdateMandatory\\n        notificationTrackType\\n        photoDomain\\n        profileCreatedBy\\n        profileStatus\\n        responseCode\\n        rewardPoints\\n        webviewURL\\n        __typename\\n      }\\n      userId\\n      tokenId\\n      encId\\n      __typename\\n    }\\n    __typename\\n  }\\n}\"}",
+    "body": "{\"operationName\":\"loginWithPassword\",\"variables\":{\"credential\":{\"password\":\"password#1A\",\"appType\":\"MOBILE\",\"userId\":{\"email\":\"{EMAIL}\",\"type\":\"EMAIL\"}},\"userInfoCredential2\":{\"appType\":\"MOBILE\",\"userId\":{\"email\":\"{EMAIL}\",\"type\":\"EMAIL\"}},\"input\":{\"appType\":139,\"appVersion\":12.8,\"appVersionCode\":366,\"authType\":2,\"source\":\"DIRECT\",\"device\":{\"brand\":\"Google\",\"device\":\"generic_x86_arm\",\"display\":\"\",\"fingerprint\":\"google/raven/raven:11/RSR1.201013.001/6903271:user/release-keys\",\"id\":\"ab3de6a8901f3b5d\",\"manufacturer\":\"Google\",\"model\":\"Sdk_gphone_x86\",\"sku\":\"\",\"product\":\"sdk_gphone_x86\",\"user\":\"\",\"os\":\"11\",\"codename\":\"12.8\",\"release\":\"11\",\"serialNumber\":\"\",\"name\":\"\",\"webPackage\":\"com.google.android.webview\",\"webVersion\":\"83.0.4103.106\",\"webVersionCode\":\"410410681\",\"notificationChannels\":\"{\\\"Promotions\\\":3,\\\"User+Communications\\\":3,\\\"Instance+Notifications\\\":4,\\\"System+Alerts\\\":3}\"},\"loginCount\":0,\"networkInfo\":{\"carrierName\":\"null\",\"networkType\":\"WIFI\",\"signalStrength\":\"null\"},\"deviceToken\":\"\",\"sessionFlag\":true,\"userType\":\"EMAIL\",\"pushNotificationSetting\":1}},\"query\":\"query loginWithPassword($input: LoginInput!, $credential: PasswordCredentialInput, $userInfoCredential2: commonInput) {\\n  loginWithPassword(input: $input, credential: $credential) {\\n    userId\\n    tokenInfo {\\n      accessToken\\n      expiresIn\\n      refreshToken\\n      refreshExpiresIn\\n      tokenType\\n      __typename\\n    }\\n    userInfo(input: $input, credential: $userInfoCredential2) {\\n      matriId\\n      name\\n      userDetail {\\n        bouncedEmail\\n        catalogVersion\\n        chatPaymentAssistanceURL\\n        chatURL\\n        sessionId\\n        daysSinceRegistration\\n        featureFlags\\n        gender\\n        helpLineNumber {\\n          payment\\n          paid\\n          prime\\n          whatsApp\\n          __typename\\n        }\\n        intermediatePage {\\n          buildParams\\n          type\\n          url\\n          intermediatePageType\\n          __typename\\n        }\\n        ipCountry\\n        isAppUpdateAvailable\\n        isPaid\\n        isPhoneVerified\\n        isUpdateMandatory\\n        notificationTrackType\\n        photoDomain\\n        profileCreatedBy\\n        profileStatus\\n        responseCode\\n        rewardPoints\\n        webviewURL\\n        __typename\\n      }\\n      userId\\n      tokenId\\n      encId\\n      __typename\\n    }\\n    __typename\\n  }\\n}\"}",
     "bodyType": "json"
-  },
-  "com.spareroom.spareroomuk": {
-    "url": "https://androidapp.spareroom.co.uk/flatshare/logon.pl",
-    "method": "POST",
-    "headers": {
-      "charset": "UTF-8",
-      "user-agent": "SpareRoomAppUK/2.87.3244 (Android 11; Google sdk_gphone_x86)",
-      "content-type": "application/x-www-form-urlencoded",
-      "cache-control": "no-cache"
-    },
-    "body": "api_key=502&api_sig=28f062233485f6808facb0588f81a6ff&email={EMAIL_ENCODED}&format=json&my_version=2.87.3244&password=password%231A&remember_me=Y&timezone=Etc%2FUTC",
-    "bodyType": "form"
   },
   "com.viva.vivamax": {
     "url": "https://www.googleapis.com/identitytoolkit/v3/relyingparty/verifyPassword?key=AIzaSyB11zdZFXrNJs0hWJGfzNrLSDOC9rAH1Rc",
@@ -3130,7 +2107,6 @@
       "x-lalalab-lang": "en",
       "x-lalalab-version": "11.19.0",
       "x-lalalab-platform": "android",
-      "authorization-lalalab": "AwGIZvrYLPNtEcMITXmiEKQq1e0GNKd99cQsHeSXVCZTvo9BMta2+NYPbZE5tezff8IYNh8nb1wqjbPTSNMs5oQpTISGytWea2y3HPpBNBxQBWv1womCnVIyBrCdwBBJnG0/AmSdYSxlVIW9Z0imFe/l",
       "x-lalalab-split-order": "true"
     },
     "body": null,
@@ -3146,7 +2122,6 @@
       "x-timezone": "Etc/UTC",
       "x-device-os": "android",
       "content-type": "application/json; charset=UTF-8",
-      "authorization": "Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6NDU5NjMyNTIsIm5hbWUiOiIiLCJsYXN0TmFtZSI6bnVsbCwiZW1haWwiOm51bGwsInBob25lIjpudWxsLCJsYW5ndWFnZSI6bnVsbCwiY29uc2VudCI6bnVsbCwiaXNDb3BwYSI6ZmFsc2UsInBlcm1pc3Npb25zIjpbMCwxXSwiaXNIZXJhbGQiOmZhbHNlLCJpc0Fub255bW91cyI6dHJ1ZSwidXNlckNyZWF0ZWRBdCI6IjIwMjYtMDMtMTlUMTc6MDQ6MDQuMDAwWiIsImFjY291bnRDcmVhdGVkQXQiOm51bGwsImNpdHlMb2NhdGlvbklkIjpudWxsLCJpc1N1YnNjcmliZWQiOmZhbHNlLCJkZXZpY2UiOjQ4MTE4MjE0LCJwbGF0Zm9ybSI6Imdvb2dsZSIsInVzZXJQb2xpY3lJZHMiOltdLCJzZXNzaW9uc0NvdW50IjowLCJiYW5uZWRSZWFzb24iOm51bGwsImNvbW11bml0eUlkcyI6W10sImNvaG9ydHMiOls1XSwiZXhwIjoxNzczOTQzNDQ0LCJpYXQiOjE3NzM5Mzk4NDR9.-_NNAxGnxuMmRHDRu7EPGXr2TmaqcSsQuKtoA5685ys",
       "cache-control": "max-age=0",
       "x-app-version": "12.19.2",
       "x-device-type": "phone",
@@ -3155,7 +2130,7 @@
       "x-hallow-language": "en",
       "x-device-os-version": "11",
       "x-device-screen-size": "1080x2148",
-      "x-hallow-app-session": "edbb0c65-65b6-4a88-936c-d6588d7bba69"
+      "x-hallow-app-session": "00000000-0000-4000-8000-000000000000"
     },
     "body": "{\"email\":\"{EMAIL}\"}",
     "bodyType": "json"
@@ -3198,9 +2173,9 @@
       "user-agent": "okhttp/4.12.0",
       "content-type": "application/x-www-form-urlencoded",
       "accept-language": "en",
-      "whova-client-id": "cG557M0VQ2qmTv9UT9n2sr"
+      "whova-client-id": "aB345F7BC0efAb5DE8a0cd"
     },
-    "body": "client=android-event&api_version=2&deviceid=cG557M0VQ2qmTv9UT9n2sr&version=android_11.10.0&email={EMAIL_ENCODED}",
+    "body": "client=android-event&api_version=2&deviceid=aB345F7BC0efAb5DE8a0cd&version=android_11.10.0&email={EMAIL_ENCODED}",
     "bodyType": "form"
   },
   "ru.litres.android": {
@@ -3208,7 +2183,7 @@
     "method": "POST",
     "headers": {
       "app-id": "4",
-      "session-id": "696694ahbg4lch922765en0e7rf878b2",
+      "session-id": "123456abcd1fab567890cd3f5bc890a2",
       "user-agent": "Android LitRes Books app, v.3.150.0(1)-gp (726030400)",
       "client-host": "android.litres.com",
       "device-type": "MOBILE",
@@ -3253,7 +2228,7 @@
     "headers": {
       "source": "UNIFI-APP",
       "segment": "CONSUMER",
-      "device-id": "ab7c00c267030b42",
+      "device-id": "ab3d56a890123b56",
       "user-agent": "MyUnifi/6.3.0 (1773135947) (Android 30; sdk_gphone_x86)",
       "content-type": "application/json"
     },
@@ -3264,11 +2239,10 @@
     "url": "https://chatous.com/api/login",
     "method": "POST",
     "headers": {
-      "device_id": "ed575becc8094af4",
+      "device_id": "ab345fabc0123bc6",
       "connection": "Keep-Alive",
       "user-agent": "ChatousAndroid v4.0.1 - SDK:30 - MODEL:sdk_gphone_x86 - OS-VERSION:11",
       "content-type": "application/x-www-form-urlencoded; charset=UTF-8",
-      "x-user-token": "ed575becc8094af41773762451610",
       "accept-language": "EN",
       "x-android-version": "404",
       "x-lang-preference": "EN"
@@ -3311,23 +2285,12 @@
     "body": "{\"identifier\":\"{EMAIL}\",\"continueUri\":\"http:\\/\\/localhost\"}",
     "bodyType": "json"
   },
-  "com.linguist": {
-    "url": "https://www.lingq.com/api/v2/api-token-auth/",
-    "method": "POST",
-    "headers": {
-      "accept": "application/json",
-      "user-agent": "Android 11 v6.1.13 app: com.linguist GUID: 52bbcac7-677c-4604-bb9c-378016e3e2cb",
-      "content-type": "application/x-www-form-urlencoded"
-    },
-    "body": "username={EMAIL_ENCODED}&password=password%231A",
-    "bodyType": "form"
-  },
   "ru.gdemoideti.parent": {
     "url": "https://api.gdemoideti.ru/v2/user/email/status?email={EMAIL_ENCODED}&deviceType=Android&device_type=Android&os_version=11&app_version=2010951&app=parent&uid=b9x1fyojpn&env=fmk-ru-prod&locale=en&u=Y2Y4Y2YwZGUxNDUwOWFlODg2OGRkMGQzMTEwMzEyZjRaZXYrSWVEVkpNdHordEgwZUsyVHRRPT0%3D",
     "method": "GET",
     "headers": {
       "user-agent": "okhttp/4.12.0",
-      "fmk-request-id": "90dd2e06-27c2-45bb-807d-ae1771e3385e"
+      "fmk-request-id": "00000000-0000-4000-8000-000000000000"
     },
     "body": null,
     "bodyType": null
@@ -3341,7 +2304,7 @@
       "content-type": "application/x-www-form-urlencoded",
       "content-language": "en-US"
     },
-    "body": "{\"email\":\"{EMAIL}\",\"pwd\":\"b60b5b9eec134c50c9a11c3b0be93c0b1b6e58f2\",\"application\":\"globalive\",\"applicaton_type\":3,\"application_version\":\"3.13\",\"device_id\":\"1c2f651081dc06eb\",\"device_name\":\"Google sdk_gphone_x86\",\"device_type\":1,\"gps_adid\":\"efff1edf-1058-460d-b69f-07272d0bdccd\",\"is_socket_io_version\":true,\"login_time\":\"20260317202605\",\"notify_token\":\"\",\"os_version\":\"11\",\"api\":\"login_version_2\"}",
+    "body": "{\"email\":\"{EMAIL}\",\"pwd\":\"b60b5b9eec134c50c9a11c3b0be93c0b1b6e58f2\",\"application\":\"globalive\",\"applicaton_type\":3,\"application_version\":\"3.13\",\"device_id\":\"1b3d567890ef34cd\",\"device_name\":\"Google sdk_gphone_x86\",\"device_type\":1,\"gps_adid\":\"00000000-0000-4000-8000-000000000000\",\"is_socket_io_version\":true,\"login_time\":\"20260317202605\",\"notify_token\":\"\",\"os_version\":\"11\",\"api\":\"login_version_2\"}",
     "bodyType": "form"
   },
   "com.vaultmicro.camerafi.live": {
@@ -3368,11 +2331,10 @@
     "headers": {
       "apikey": "R4xWKbkpq46o51NBqPSyVdsYGysi0yNr",
       "user-agent": "android-R+",
-      "x_api_token": "eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJ2aWQiOjAsInRva2VuIjoiZDMxNjdiMzE0ZDBmMzkxYyIsInBsIjoiYW5kcm9pZCIsImRldmljZV9pZCI6Ijk3MzA5NDc3NGI4NzJhMTQiLCJsdHlwZSI6IiIsImlhdCI6MTc3Mzc4NTMyNn0.lPKjV7H91tAuhVwqUvkXNqWBoITGH1MZS6iiq7RoQbw",
       "content-type": "application/json; charset=UTF-8",
       "authorization": "eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJ2aWQiOjAsInRva2VuIjoiZDMxNjdiMzE0ZDBmMzkxYyIsInBsIjoiYW5kcm9pZCIsImRldmljZV9pZCI6Ijk3MzA5NDc3NGI4NzJhMTQiLCJsdHlwZSI6IiIsImlhdCI6MTc3Mzc4NTMyNn0.lPKjV7H91tAuhVwqUvkXNqWBoITGH1MZS6iiq7RoQbw"
     },
-    "body": "{\"device_id\":\"973094774b872a14\",\"password\":\"password#1A\",\"platform\":\"android\",\"username\":\"{EMAIL}\\n\"}",
+    "body": "{\"device_id\":\"123456789d123b56\",\"password\":\"password#1A\",\"platform\":\"android\",\"username\":\"{EMAIL}\\n\"}",
     "bodyType": "json"
   },
   "fm.player": {
@@ -3392,12 +2354,8 @@
     "method": "GET",
     "headers": {
       "accept": "application/json",
-      "baggage": "sentry-environment=Android-Prod-admin,sentry-public_key=5dfa4f23057c43149b6219c07d177472,sentry-release=com.wix.admin%402.117296.0%2B131826,sentry-sample_rand=0.1960586266296489,sentry-trace_id=cc6dac08ddc949989e98728c68fe0753",
       "user-agent": "Mozilla/5.0 (Linux; Android 11; sdk_gphone_x86 Build/RSR1.201013.001; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/83.0.4103.106 Mobile Safari/537.36 Wix/2.117296.0",
-      "commonconfig": "%7B%22BSI%22%3A%22449e06ef-1d41-492d-881d-b7992952a3f6%22%2C%22mobileAppId%22%3A%22owner%22%7D",
       "content-type": "application/json",
-      "sentry-trace": "7e68900a90d44f5e8314066b4f55db93-b58b906df836664c, cc6dac08ddc949989e98728c68fe0753-7348e00754d849ee",
-      "x-xsrf-token": "1773786773|5p8TNGXhkCoE",
       "x-wix-language": "en",
       "mobile_app_type": "admin",
       "x-wix-mobile-app": "Wix",
@@ -3452,16 +2410,15 @@
       "device": "app",
       "user-id": "",
       "platform": "android",
-      "device-id": "f4f4cad7-93d5-4d96-a24e-1b65a8043805",
+      "device-id": "00000000-0000-4000-8000-000000000000",
       "page-type": "PageType-HOME",
       "region-id": "",
       "x-api-key": "8M5NCneNcRzPaLCXHet2GwWvwaf1AR1WZ0wVCI0PMeAmbWtV",
       "connection": "Keep-Alive",
-      "session-id": "1f003f1e-a618-4c89-836d-f51b66d76fd1",
+      "session-id": "00000000-0000-4000-8000-000000000000",
       "user-agent": "okhttp/4.12.0",
-      "x-dynatrace": "MT_3_13_2632898503_1-0_a8e2a26b-158f-44ee-a083-90f707abb9f6_0_1310_259",
       "content-type": "application/json",
-      "page-view-id": "7790f0d5-8ea4-4f50-bf4f-0928b4819680",
+      "page-view-id": "00000000-0000-4000-8000-000000000000",
       "project_info": "release",
       "saleschannel": "3",
       "client-version": "2026.2.1",
@@ -3535,9 +2492,8 @@
       "mnpg-store": "mnpg-uk",
       "user-agent": "okhttp/5.3.2",
       "content-type": "application/json; charset=UTF-8",
-      "authorization": "Bearer LA7bzoMd-BajDKSRBT3LsdaonXe2kQU8",
       "mpauthplatform": "commercetools",
-      "mnpg-session-id": "9a3d2beb-e573-44bc-97c2-399530b5daa9",
+      "mnpg-session-id": "00000000-0000-4000-8000-000000000000",
       "mnpg-client-name": "android",
       "mplocationcontext": "1",
       "mnpg-client-version": "314",
@@ -3584,7 +2540,7 @@
       "os": "Android 11",
       "accept": "application/json",
       "origin": "reverso.app.android",
-      "deviceid": "1f3ad3b8-9049-463e-943c-18ef643db926",
+      "deviceid": "00000000-0000-4000-8000-000000000000",
       "user-agent": "Dalvik/2.1.0 (Linux; U; Android 11; sdk_gphone_x86 Build/RSR1.201013.001) ReversoContext 15.2.0 12000073",
       "content-type": "application/json",
       "x-reverso-ui-lang": "en"
@@ -3613,11 +2569,10 @@
     "url": "https://www.ngma.mobi/ngprofile/user/emailValidation?username={EMAIL_ENCODED}",
     "method": "GET",
     "headers": {
-      "et": "JeNOXknu5IW1IVeKHGz4HFDfVQaTTevx15emBn0X+sl3tK6l6U7pI1TjSz+yQTO78VRulyvGDjQHNpweKY+LJCiul8mQs1N52lQiCtY8Mh3svtafzM/H453lTtCuezg/PL0eCHZkvkkQsuVC9lo=",
       "appid": "21",
       "accept": "application/json",
       "clientid": "ndr01d",
-      "deviceid": "904612f5bce2d260",
+      "deviceid": "123456a8cde2a456",
       "systemid": "ngjobseekerAndroid",
       "timestamp": "1773950536652",
       "appversion": "301",
@@ -3668,8 +2623,6 @@
       "authorization": "Token",
       "x-room-for-rent": "1",
       "x-apollo-cache-key": "6223cf8f2a2fc9c8b6df0543e17b3bd2",
-      "x-px-authorization": "4",
-      "x-px-bypass-reason": "PX bypass",
       "x-apollo-operation-id": "65b820b2f340ffcfb80c9c22b6c3b51880ef5c156c5fcd913e308878463eedb8",
       "x-apollo-operation-name": "signIn",
       "x-apollo-cache-fetch-policy": "NETWORK_ONLY",
@@ -3682,25 +2635,16 @@
     "url": "https://mobile-api.teamsnap.com/v1/start/check-email",
     "method": "POST",
     "headers": {
-      "baggage": "sentry-environment=production,sentry-public_key=3e5bbe57ee6a1ad0ee0ea5bd52f521f3,sentry-release=com.teamsnap.teamsnap%407.60.0%2B76000589,sentry-sample_rand=0.6022003312390115,sentry-trace_id=d0a7e1fb8613483eabf9baae398d12fe",
-      "tracestate": "dd=p:8772828538520381184;s:0;o:rum",
       "user-agent": "Teamsnap Android 11 30 Google sdk_gphone_x86",
-      "traceparent": "00-69bc65a90000000035a713397d167d7e-8772828538520381184-00",
       "x-ts-locale": "en_US",
       "content-type": "application/json; charset=UTF-8",
-      "sentry-trace": "d0a7e1fb8613483eabf9baae398d12fe-092e3d92cec04124",
       "x-client-type": "Android",
       "x-ts-platform": "android",
       "x-ts-timezone": "Etc/UTC",
-      "x-datadog-tags": "_dd.p.tid=69bc65a900000000",
-      "x-datadog-origin": "rum",
       "x-ts-client-name": "Teams Android",
-      "x-datadog-trace-id": "3866079942753549694",
-      "x-datadog-parent-id": "8772828538520381184",
       "x-teamsnap-api-features": "ghost_contact",
       "x-ts-platform-version-code": "30",
       "x-ts-platform-version-name": "11",
-      "x-datadog-sampling-priority": "0",
       "x-ts-application-version-code": "76000589",
       "x-ts-application-version-name": "7.60.0"
     },
@@ -3711,8 +2655,8 @@
     "url": "https://api.rapchat.com/api/v2/auth/validateLoginRequest",
     "method": "POST",
     "headers": {
-      "device_id": "552e857316bae204",
-      "user-agent": "Rapchat/8.7.3 (Android:) <552e857316bae204>",
+      "device_id": "123d567890efa456",
+      "user-agent": "Rapchat/8.7.3 (Android:) <123d567890efa456>",
       "x-platform": "android",
       "x-api-token": "rc_rapchat-android_live_sa5WmQ-B14jbM99K3KxNl-adJph4_dBm",
       "content-type": "application/json; charset=UTF-8",
@@ -3780,7 +2724,7 @@
       "user-agent": "okhttp/4.11.0",
       "content-type": "application/json"
     },
-    "body": "{\"email\":\"{EMAIL}\",\"password\":\"password#1A\",\"authToken\":null,\"analytics_logs\":[],\"installation_analytics\":{\"app_version\":\"10.15.1\",\"app_build\":\"82539\",\"time_zone\":\"Etc/UTC\",\"device_token\":\"c62bcb13-23d3-4fec-bc1b-1f22724677d7\"},\"revenue_data\":{\"adjust_id\":null,\"singular_id\":null,\"google_ad_id\":null,\"android_id\":null},\"version\":14,\"ab_tests_query\":{\"app_name\":\"com.atistudios.ispeak.en\",\"app_code\":82539,\"api_version\":1,\"os_code\":30}}",
+    "body": "{\"email\":\"{EMAIL}\",\"password\":\"password#1A\",\"authToken\":null,\"analytics_logs\":[],\"installation_analytics\":{\"app_version\":\"10.15.1\",\"app_build\":\"82539\",\"time_zone\":\"Etc/UTC\",\"device_token\":\"00000000-0000-4000-8000-000000000000\"},\"revenue_data\":{\"adjust_id\":null,\"singular_id\":null,\"google_ad_id\":null,\"android_id\":null},\"version\":14,\"ab_tests_query\":{\"app_name\":\"com.atistudios.ispeak.en\",\"app_code\":82539,\"api_version\":1,\"os_code\":30}}",
     "bodyType": "json"
   },
   "in.plackal.lovecyclesfree": {
@@ -3804,11 +2748,11 @@
       "x-os": "ANDROID",
       "user-agent": "Chocolife Android (chocolife.me/5.43.0/Sdk_gphone_x86/SDK30)",
       "x-language": "kk-KZ",
-      "x-device-id": "7c5d5c5f0ff2faa7",
+      "x-device-id": "1b3d5f7b9de2abc6",
       "x-app-version": "5.43.0",
       "x-device-name": "Sdk_gphone_x86",
-      "x-fingerprint": "59569e90-b90c-4b99-a513-328c3cee7d7b",
-      "x-idempotency-key": "f0e0ca22-7ee4-43ee-8a8b-898f38655138"
+      "x-fingerprint": "00000000-0000-4000-8000-000000000000",
+      "x-idempotency-key": "00000000-0000-4000-8000-000000000000"
     },
     "body": null,
     "bodyType": null
@@ -3817,10 +2761,8 @@
     "url": "https://api.singa.com/v1.4/users/exists/",
     "method": "POST",
     "headers": {
-      "baggage": "sentry-environment=production,sentry-public_key=db30eef4e9004dbe99918d7a7fc8576b,sentry-release=com.singa.client%404.17.2%2B211500503,sentry-sample_rand=0.0492689729557986,sentry-trace_id=a21fba3b03274740b02789c81ab3532d",
       "user-agent": "Singa/4.17.2 (211500503) Java/Dalvik/2.1.0 (Linux; U; Android 11; sdk_gphone_x86 Build/RSR1.201013.001)ANALYTICS_HEADER_FIELDS",
       "content-type": "application/json; charset=UTF-8",
-      "sentry-trace": "a21fba3b03274740b02789c81ab3532d-ba5148f3bd5b478f",
       "x-singa-device-os": "Android, Android",
       "x-singa-platform-name": "singa-android, singa-android",
       "x-singa-platform-build": "211500503, 211500503",
@@ -3848,7 +2790,6 @@
     "headers": {
       "os": "Android",
       "accept": "application/json",
-      "baggage": "sentry-environment=strength-PlayRelease,sentry-public_key=9edd36cc6b3d39ce0a533d9e973a3703,sentry-release=air.com.musclemotion.strength.mobile%403.4.3%2B909,sentry-sample_rand=0.9615285867602837,sentry-trace_id=95a266a8221749a3bbd0adfadc24f9fe",
       "referer": "https://muscleandmotion.com/",
       "languageid": "en",
       "os-version": "11",
@@ -3857,7 +2798,6 @@
       "build-number": "909",
       "content-type": "application/x-www-form-urlencoded",
       "device-model": "Google sdk_gphone_x86",
-      "sentry-trace": "95a266a8221749a3bbd0adfadc24f9fe-b166d393dda64e99",
       "authorization": "Bearer MuscleAndMotion2018",
       "version-number": "3.4.3"
     },
@@ -3889,7 +2829,7 @@
       "content-type": "application/json",
       "cache-control": "public, max-age=5",
       "ctac-app-client": "18c_android_app",
-      "deviceidentifier": "329c82a49cea366d",
+      "deviceidentifier": "123d56a89def345d",
       "userexperimentgroups": "{\"NewRxWithExamPicker\":\"NewRxWithExamPicker\",\"UseStorefrontAuth_V2_0725\":\"UseStorefrontAuth_V2_0725\",\"VenmoEnabled\":\"Not in test group\",\"Clickstream\":\"Clickstream\",\"QuantumMetric_Android\":\"QuantumMetric_Android\",\"GooglePayEnabled2\":\"Not in test group\",\"VenmoEnabled_2025\":\"VenmoEnabled_2025\",\"PayPalEnabled_2025\":\"PayPalEnabled_2025\",\"PayPalEnabled\":\"Not in test group\",\"InAppUpdatesEnabled\":\"InAppUpdatesEnabled\",\"EnableSPSSessionViewer\":\"Not in test group\",\"GooglePayEnabled_2025\":\"GooglePayEnabled_2025\"}",
       "ctac-graphql-operation": "CUSTOMER_getPhoneLastFour"
     },
@@ -3927,17 +2867,6 @@
     "body": "{\"username\":\"{EMAIL}\",\"grant_type\":\"password\",\"password\":\"password1A\"}",
     "bodyType": "json"
   },
-  "com.foxsports.android": {
-    "url": "https://api3.fox.com/v2.0/status?email={EMAIL}",
-    "method": "GET",
-    "headers": {
-      "x-api-key": "eda9af5bafd4c87f55f0828b13b8a5d4",
-      "user-agent": "FoxSportsMobile/5.147.0 Dalvik/2.1.0 (Linux; U; Android 11; sdk_gphone_x86 Build/RSR1.201013.001)",
-      "authorization": "Bearer eyJhbGciOiJSUzI1NiIsImtpZCI6ImI4ZWI5ODY1LTdjM2YtNDcxNS05OGVlLTdiYTk1M2MyZDVjNCIsInR5cCI6IkpXVCJ9.eyJhdHlwZSI6ImFub255bW91cyIsImF1ZCI6W10sImNsaWVudF9pZCI6ImVmMDhkYWUyLTYyYWUtNDY3My1iOWVmLTRiNTZmYTJkODFjNCIsImRpZCI6IjE5OTQ0MzZjLTRjOWMtNDg1Zi05MTM1LWQyZmY1MWFmNzA2NSIsImR0eXBlIjoiYW5kcm9pZCIsImV4cCI6MTc3NDA2MzQ4OCwiaWF0IjoxNzczOTc3MDg4LCJpc3MiOiJodHRwczovL2lkLmZveC5jb20iLCJqdGkiOiI3ZDNlZWY0OC0wMWVmLTQ4YTYtODViMC0yZmM1OTNhMTYzYWEiLCJuYmYiOjE3NzM5NzcwODgsInBpZCI6ImFuZHJvaWQxOTk0NDM2Yy00YzljLTQ4NWYtOTEzNS1kMmZmNTFhZjcwNjUiLCJzY3AiOlsib3BlbmlkIiwib2ZmbGluZSJdLCJzZGMiOiJ1cy1lYXN0LTEiLCJzaWQiOiJhNTQyMTVkYi1kNjQxLTRmMjQtYTllMi04MGI2ZWE2MDc0YmEiLCJzdWIiOiJhbmRyb2lkMTk5NDQzNmMtNGM5Yy00ODVmLTkxMzUtZDJmZjUxYWY3MDY1IiwidWlkIjoiWVc1a2NtOXBaREU1T1RRME16WmpMVFJqT1dNdE5EZzFaaTA1TVRNMUxXUXlabVkxTVdGbU56QTJOUT09IiwidXR5cGUiOiJkZXZpY2VJZCIsInZlciI6Mn0.sYQ7YZ3Bj0T1GNyGwKnTTbiEl4CFEUb-j9XZAAiQdCsiDpYcrZ38bx0SQZbJ71wZwctg2A-IzvBVAoh8hTqS1TDu8sXKA_yWRp_EurFOEQ5_cHwa61bytZKzIWcOHYM3YDkERYPiW-mRu7LiSbZrnBju2IYgYojDF7Tz1D_zKu04KPRz5wttkdfAOtGmsHU5etP96gDxh0Do5Gt6oI5CtH-YSh8gFDmN_aZkyFg52UTdLP7LqPaTNXGZHVaZcADz3VNkS7dGBixbYKSADsCbAEnmploR6svkF7u_C6Vajo5eZa3KvPqLllTySKkB7EppcKgG3DOFf2xJiw7IwHdc1w"
-    },
-    "body": null,
-    "bodyType": null
-  },
   "com.fubar.mobile": {
     "url": "https://fubar.com/mobile/auth.php?",
     "method": "POST",
@@ -3946,7 +2875,7 @@
       "user-agent": "fubarApp/13.83 (Android)",
       "content-type": "application/x-www-form-urlencoded"
     },
-    "body": "device_version=5.4.61-android11-0-00791-gbad091cc4bf3-ab6833933%286903271%29&password=password%231A&device_model=generic_x86_arm%2Csdk_gphone_x86&device_id=1787db8212e3ade5&app_version=13.83&show_grouped=1&action=login&device_type=android_phone&pn_token=&email={EMAIL_ENCODED}",
+    "body": "device_version=5.4.61-android11-0-00791-gbad091cc4bf3-ab6833933%286903271%29&password=password%231A&device_model=generic_x86_arm%2Csdk_gphone_x86&device_id=1234ef7890e2abc6&app_version=13.83&show_grouped=1&action=login&device_type=android_phone&pn_token=&email={EMAIL_ENCODED}",
     "bodyType": "form"
   },
   "com.gopro.smarty": {
@@ -3958,7 +2887,7 @@
       "content-type": "application/json; charset=UTF-8",
       "cache-control": "max-age=0",
       "accept-language": "en-US",
-      "trusted-device-id": "71d3927c-48b9-40d4-befa-b454dc0e2728"
+      "trusted-device-id": "00000000-0000-4000-8000-000000000000"
     },
     "body": "{\"client_id\":\"14bfb3322d533c39e58ce2d6be8bfd7ef146531456ce3fac7a27052b787e1a1f\",\"client_secret\":\"d453c36b28a7c23911f0f33449c3cf4a340bfbae4fdf1f19b7ff81e6d4209ff2\",\"grant_type\":\"password\",\"password\":\"password#1A\",\"scope\":\"public me upload winter_alpha media_library_beta\",\"username\":\"{EMAIL}\"}",
     "bodyType": "json"
@@ -3972,18 +2901,6 @@
     },
     "body": "{\"username\":\"{EMAIL}\",\"password\":\"password#1A\",\"meta\":{\"source\":\"Android app\"}}",
     "bodyType": "json"
-  },
-  "com.mckinsey.mckinseyinsights": {
-    "url": "https://prd-api.mckinsey.com/v2/users/registrationStatus?email={EMAIL_ENCODED}",
-    "method": "GET",
-    "headers": {
-      "accept": "application/json, text/plain, */*",
-      "client_id": "016cec71-a561-4fc3-ab82-5dacf11a4f19",
-      "user-agent": "McKinseyInsights/Android/DEBUG/10.4.4",
-      "authorization": "undefined"
-    },
-    "body": null,
-    "bodyType": null
   },
   "com.polywise.lucid": {
     "url": "https://www.googleapis.com/identitytoolkit/v3/relyingparty/verifyPassword?key=AIzaSyAA5aze9D9x1Al4h8-Sz6p3YQi7T7wNPsQ",
@@ -4014,23 +2931,6 @@
     "body": null,
     "bodyType": null
   },
-  "com.star.mobile.video": {
-    "url": "https://upms.startimestv.com/ums/v1/user/check/username?email={EMAIL}&type=0",
-    "method": "GET",
-    "headers": {
-      "lncode": "en",
-      "syslang": "en",
-      "emulator": "true",
-      "appversion": "62220",
-      "clienttype": "android",
-      "timezoneid": "Etc/UTC",
-      "user-agent": "StarTimesON/6.22.2(Android)",
-      "x-deviceid": "40642744280eb9bc173f50ecb03c8dbe_android",
-      "authorization": "Bearer eyJhbGciOiJIUzUxMiJ9.eyJhcHAiOjEsInVpZCI6MTE1NzQ3MjA5LCJjY29kZSI6Ii1PIiwicm9sZSI6MCwiZGV2IjoiNDA2NDI3NDQyODBlYjliYzE3M2Y1MGVjYjAzYzhkYmVfYW5kcm9pZCIsImNyZWF0ZWQiOjE3NzM5ODEyNzAzMzIsImdwcyI6MCwiZXhwIjoxNzc0NTg2MDcwLCJjaWQiOjh9.pFpffHDX_vEW-tSXP4G-gd6TFUK56ZnjtO-TnvVs7bhd3cFIW4-TTtff-FHdJyoejoweA1Uazd62a_ZOPiDU4A"
-    },
-    "body": null,
-    "bodyType": null
-  },
   "com.voghion.app": {
     "url": "https://interface.voghion.sg/voghion-user/user/emailRegisterCheck",
     "method": "POST",
@@ -4052,7 +2952,7 @@
       "easypark-application-name": "parkmobile-us",
       "easypark-firebase-project-id": "parkmobile-us-one",
       "easypark-application-device-os": "Android Mobile",
-      "easypark-application-install-id": "340af7b8-49a2-45ce-8153-5c76ad2cc9ab",
+      "easypark-application-install-id": "00000000-0000-4000-8000-000000000000",
       "easypark-application-build-number": "82610010",
       "easypark-application-channel-name": "Android",
       "easypark-application-market-country": "US",
@@ -4098,7 +2998,9 @@
       "tr-appversion": "8.10.1"
     },
     "body": "{\"email\":\"{EMAIL}\",\"appCode\":null,\"tzAPIKey\":\"TmTTuCErqNtIhpEKKvJKdmxvHFv2gttrZbDL2mfY\"}",
-    "bodyType": "json"
+    "bodyType": "json",
+    "use_python_proxy": true,
+    "use_nordvpn": true
   },
   "jp.co.yamap": {
     "url": "https://api.yamap.com/v6/users/login_ways?login={EMAIL_ENCODED}",
@@ -4122,6 +3024,19 @@
     "body": "{\"client_id\":\"L2KgZNwXHEtQl9o//oTHNg\\u003d\\u003d\",\"client_secret\":\"LDeqOk6cunf074bZKEt9h3RYW9ODU3LbzOM5JXRIAGZGTtaxQ6uBvR+oPUEVhLrZXXan+4lixmmLnVHz3PISxA\\u003d\\u003d\",\"identifier\":\"{EMAIL}\",\"password\":\"password#1A\"}",
     "bodyType": "json"
   },
+  "com.freepikcompany.freepik": {
+    "url": "https://id.freepik.com/api/v2/login?lang=en_US&client_id=freepik_android_v2",
+    "method": "POST",
+    "headers": {
+      "accept": "application/json",
+      "user-agent": "okhttp/4.12.0",
+      "content-type": "application/json; charset=UTF-8"
+    },
+    "body": "{\"email\":\"{EMAIL}\",\"password\":\"password#1A\",\"recaptchaToken\":\"0cAFcWeA5pRPL7olXnLA5zCjKSOWq-wJM_iJjtxc7tEJ_PsLWXJ7u75kxV8H8a5SzuqlrUA0NSHQZMEZxIEhAvLZgKXhm54pO5MqvGeqVwO_c63TW2cgUTOclzkxV8AccnAmKxkvVih8YnP-ftv0rM2WnVX0isKUpbeyfSISRRWpnKklBmhxV34AO_jQ4yK5MEszoB65i-V1p6XBoH-yd4RjWZfPR4WiZtYOmH87fiMxzcQOrZp3O2Flp_ZcdfwQl76An020tkT0gHN2Bxw6CtKYqKOTt0J9kLvRLULv7ghD4NkJepbInPDJcBPN5GxnSI1-MYHRavmOZbbOqqWDmTOoKANP0NSuZMboUhXtZNXnAKqnj-Cw4CXq9uDSetWC2fyVqjXSPYRgGlqPHSgnX14GbZF0nIuS7cjmqGnfngYNiYJfilldshmIqKWUCS05WDil1CYBJs5pfArSbnyTiWCaEQVMiUNrQu2QdYv_nN2bMQbYRSD30ZibuvAe7MRJ2ivmBAnFMmna6jOt-0jbA-ScqW2hK_cVAJ25bhJ4xIq7vUTtxUrHtL9UNYC6mmFZz9qgEaL1o1390JnirZCWwkqtaxF5L7S9hKQFRXRISCULgJ_YZ75mr5pxVxkXB2qTK3wAcWt1gYqfdjB0r7zX08W7RPQYI9mN27J774vZokHjTYgyMgM1cfwHjdJHI4tG1m1-Lb_EsiGF7RTWvZ_SRaDdQd892bvUUimHCJFfkjZmuayn-m0Xd90H8pUZLxrk8I66OixvU3AFOu16Hly2x575dILLOTChKSJYMwL55pwlqu6J4xLHi5ZGXggV0CXkLNIVGBHpLWdn6z5s3-5HeMQ81n09GZhSdh905sxuy3GAy5sU7Jy-o_r8CYaFvBM9O5WzZCQ-9TbITN3VxxSczDPH2vz7j53yviqB9xdKWEVySTc47ePa9BQgdvzL4r8B5oJzgpXRA0_7QkMosYZ63WSNMwyL06EizxF4GbNkXtb9Fm5LeM6pzRNU6qUWh05ExFdmTgdeoYys__8tp1HatW9XiowqwU7CiB94j3IGoiOHhhRIAEvMOdI9YpIrDFhRZCmn4wAaE-ss7EGJW2NpQEeYuP-NhLWBZIscyQmBRfIV3RD_zvgMVfxftKixwp2a9Km264wRx6bOKGEJ8dJZFxjjv8PBWcNJWY3Z7wNGMLP_hXE9XTF6nNOO_bj8lL1nw39D1Fubk8MBet_Fc_9VCHFkjsqedyLU5GvrxMwg_zESh_fkDsra0rIOlsGYqlgMKg8wQwfauYhJj3KdWk-_IpPgvV-odqbtnb6R_n4jcj3DoCUaE4WqGe0dcJwjvad4CqCWdQENFX0IdjNXPUWyy6LptK6EhWmtvptwtAv-_iliwbLPMx_TfuCdq8PK6lEMHns7CnPml3OMmQxvVTNjd-_j4EBMYHoOm8gGXnLoyBxGF44yx_hBDon5TpSx_EqDHerEgxkZUJ7Ip2ASW82G8ebkn0RTJE8E3SO3ZNBx8sB2RWv5HO37cnmlAT7n2pFGoing6TyxQiKfXh9Zb9-OSF4OR877_ffPv-ududl4tJYQkqIkJJH8x1tgGsChOfSgOjM56AK9VspFOP9thh9THfhl56q9Yzgj0sKI_L9EzpQHTQIeJ7Yq-zg85KBIctA6QSJQU1TUzWw7rsaMywAcd1hKg7DTPEKStFwbkTGInV22Oe36NjBkmRxAwpyerFI5en8dJ_qAz-eq9uGlKIScoOg8-DBERVnfA6ENt3QL46WgNiij8JY-A25mNnoaE9LfNsb8WIwJZONHwITMhSQaymJNXCwz3Z-9dhPuV-fmv9-K3_mXPCfBlltvOot-rc615GN-vArHyVBnPD22cVsYve1eTDfVgsr6f3pjHKWKdfw2gH12Sedi7R_FojSTz_W0hzpYdxRYV3OWvve_U47f2RLMNOJFvPJNdmPhJ-mGAifYcA0a4oiumBBIeDcg_tnfnHHesLM8XriVpf0RgmAFBFbSlWhRj8nj68GQtWhMi-ajLYmekZkNUqW8Kvq1FaQY66le1WwEwi40D3VrQs7HRJTjB0lTfGGZtQjTzx9E2DTX9RsAalPoeKfSfDviYat_8h6AU6U_egW1pIUcBTnvcWGIqDAr8lcn0LKZ4a6lW9EVADs-vzF8lh10rwV2r-6N2JbM0dXsar422qXSSX8CTRh0etDzD6zkudtGbSoTPXslIHrGQZYNLRhpeeDGXc8Hn00IOMra4me4a7SI_3yMoGPMHoiSM3_w5MhHCP3fM3NV5Udqm0hgRgARSHBRmkVKx9d5abwDGm2-7d3TPOIwOdqfI-lsrFSB3YsbcMCb5-NUSbNtvqQPQ04rumaVFH3K3VCs1FOJ2yIeTdkzroKCL9c5gmQd8E8njBnBPq5n2FBQexqclo73mpQApNg3ab0z3Cq2bMeMRdcuS0XBGstyVWYe8fUfaXTQRdJmpOFkCtMCdLMPoZ7LQK3YhZ4sXZfHhwLENJ9s5p39s1_MQAgDTxU_Tdvzy-vU9cGNQVugwE-iXX28ar6-L2U3cHLFBZTC8u8lK_DUKDUsEYZDGB5eg_xeY7OQAdnvOkBLfs45IJTqfJRkf_gZdUEyupBdtRK2-T_HT-VWEOxydeGoBh8jvys4d6gmbClGNt13uTvEuqi9X6XPX6sOK59qj81PDd6HDgVruY_1CgTe5OB3dKmqY86s5106uevJ9hyE-GEn0kVHf0VR3G52sQTETmYg21Ojqa3pJ5BQMzOUwGD3g-qBQZHt5xezN8S_kBYfF_Z5VuyqYO2InNInSkRJ3H4ccaeRJrv41p8G7jQaTa5dWhAAl9GcTp2gyfaAAtppYai9MKk_mQce6kUEGvePEVsYfx6zJb5W_DtoIBlzPE6tzIEJ5T0IseJlzFRF9AmzO-Bsn0fRmpM4vGgVKW-p-k652aWCVWvNPxLqjepN488bZHLGZ3XpqCyFEpfP5xGGy2NTKNe3_VFwa008sdhDpmzV2t2g0MS9ISdE_hiGM-eNmuejtmPf2JM3SN4JrRRTp0hU51Lbods7I5YZ0VzqALll2nVroNvvvrSdA7XbwNuFikjZuyDse4K_8sZHHtwU--faJkpS5b6UHrBEjD3VffNILNJ7lDBoIdxqZB4SfgbXIqyg_L8H6h3QZkUfYNyOW9rYTiSPQYMwq-BKMq9D1d5eQCaIKJFwOtjhHsdQ8M_jfGAMt3WqBq1XNzUsC8XmeMs_JFxMS6633QRwnUVgX-lfXXRiRItwsFY6Lq9H-YWiWOdJkAiKCcgbzNSR0N4pM9JuaSX3IEutuzabMfh-e6iIPRynmeQM0QuJJEU7lwtwJHBAYorOiGZZGtf1DdaZzduw51vbQWd5XyTpx9vHdgn7RKF-eAuZJhYQ3a5zas3VKOWObhprI7HYEJR0aZ-cN55nbO3AcXfbvNtxHoqz8kSkuXBBRotsS7OLO-Vn_ib7mTx3S2J5Q4pqlPfp2NuVZLiTkCsIjtBabVNsssz_sQvH70uuCmm15oDRoAFn0PKaNDTeZUbi0ERAu-fzzvjmXn6oyt9N0xjbeTed3exSC7x4om0TsB6JbRXttriIF9I2gCzFtVFgAf1NGAHnyEa9hItbybXvAKWfBpEwzVrnVJECaJQ2sQUhXGIl4VmlI_T1Qe7iGPaoIJMTTMyrALnhH1MFvd_6K8wAHZZ73mkVF2A5LDtWcv1jeUuYLQQs6ibNqOX9FsUMo_suKY-g5i9JsF8rgSO4-rdtyp6ZpAYE6Hl5hsunxoxFKPSM42X2tLwnF_6MO3L3gN8SmZa86J-Vib8oVCgIMzabUAQQcLGmgkvNpL-CK_8pws5O4jWp0hxZ9CE7Wl-QPZ5xPyx1DcJfoetslg1QvfjPW-qxHmfLaYlWsopm3ofLm7CPXEeXxEvOX6EHlsDQ05hwRICLKDcWXxLAqqsDf6y6AWPK4alRSYucWAzDt_GJM_CC1k5atednHadH7BrnHjy94my7ajvuU6l9W81r5eweR_7dSCsf9dsbDnFSkjvygMCyoRUf61U4M9giJuEwr6IzWPGLNEyhQkZHLNTI2s50hy61xxX6pgjPRbDvs_5VpE4_h_kT8Wrhjt6OiqerkiCHAJn6TIsevIoXWV8OaxDEIztwEOKvUmZNn7kcNRBUdnFsb5Oy49wL8DNc3UOXlN8PuloqnZ_O4XYZaYjIlf8HLWvOMWToBiA4GowwV6N4w1WzmkZ1vxCBLVF-NvKyawST-6ToExK5zrB-SMYvQdrSQn6MA9OuRYhqJauoQsQffq9-T-Q479XCY3ykXgkOMh9NL44uBwxbLxd4acqwmS3hD-88_EbGbZRTv-6ETSAD_OaYYIYkmfyqXEgnsiVMTuPglGnpCs-_6_7sWQexiOQRkA1oMJ1IKBelhdeYOw4VBqNG5t6eGQ6PdE7me_LG0J9OQr2k3IjdvXKvaMSGSeR2zPtcbeG94heyoR-eIgxb4SX0Dmd89I4bQof2s19DiZtC9e_U32j8_2NA-y67cD80GhXSNMC5vvipT6M8uRAEQJsVtAOrJgkzJvLdQZ9cdNBtc3vlq7GAmjAosUCL-4DcieOWu3nb5D98KQ4fC6f2x6j8-qQNKgyD0ZdShJEugTJ0fFsffl5HMKwM_v4xzD0yNM6lhoa33rk5GMbYTuLtnwP5kuIBoH\",\"returnSessionTokens\":true}",
+    "bodyType": "json",
+    "use_python_proxy": true,
+    "use_nordvpn": true
+  },
   "ch.publisheria.bring": {
     "url": "https://api.getbring.com/rest/bringusers?email={EMAIL_ENCODED}",
     "method": "GET",
@@ -4132,10 +3047,10 @@
       "x-bring-api-key": "cof4Nc6D8saplXjE3h3HXqHH8m7VU2i1Gs0g85Sp",
       "x-bring-country": "US",
       "x-bring-version": "303480530",
-      "x-bring-user-ad-id": "efff1edf-1058-460d-b69f-07272d0bdccd",
+      "x-bring-user-ad-id": "00000000-0000-4000-8000-000000000000",
       "x-bring-application": "bring",
       "x-bring-client-timezone": "Etc/UTC",
-      "x-bring-client-instance-id": "e1f6e66e-23f8-4656-a6ce-34ee048f7064",
+      "x-bring-client-instance-id": "00000000-0000-4000-8000-000000000000",
       "x-bring-user-ad-tracking-enabled": "true"
     },
     "body": null,
@@ -4158,12 +3073,10 @@
     "url": "https://content.services.vente-privee.com/frontservices/2.0/member/checkmemberexist/1/{EMAIL}",
     "method": "GET",
     "headers": {
-      "baggage": "sentry-environment=Veepee%20All,sentry-public_key=7fb85f48b1074f6593f9a964a6d14d28,sentry-release=com.venteprivee%406.106.0%2B2023692944,sentry-sample_rand=0.5620656198706346,sentry-trace_id=9b7fd3d1205e4704814ce11e62dc2b1f",
       "x-vp-date": "2026-03-20T00:21:51",
       "user-agent": "vp-android-smartphone 6.106.0",
       "x-vp-device": "3",
       "x-vp-siteid": "1",
-      "sentry-trace": "9b7fd3d1205e4704814ce11e62dc2b1f-61b6935047834460",
       "x-vp-version": "6.106.0",
       "x-vp-deviceid": "3"
     },
@@ -4204,7 +3117,7 @@
       "content-type": "application/json; charset=UTF-8",
       "accept-charset": "utf-8"
     },
-    "body": "{\"email\":\"{EMAIL}\",\"password\":\"password#1A\",\"username\":\"\",\"latitude\":39.237255,\"longitude\":-123.1500317,\"device\":\"android\",\"device_id\":\"efff1edf-1058-460d-b69f-07272d0bdccd\"}",
+    "body": "{\"email\":\"{EMAIL}\",\"password\":\"password#1A\",\"username\":\"\",\"latitude\":39.237255,\"longitude\":-123.1500317,\"device\":\"android\",\"device_id\":\"00000000-0000-4000-8000-000000000000\"}",
     "bodyType": "json"
   },
   "com.storm.yi.memu": {
@@ -4217,7 +3130,7 @@
       "x-source": "Organic",
       "x-version": "1.1.4",
       "user-agent": "okhttp/4.9.1",
-      "x-deviceid": "8810576e2f962dcd",
+      "x-deviceid": "1234567b9d123bcd",
       "x-platform": "1260",
       "content-type": "application/json; charset=UTF-8"
     },
@@ -4229,15 +3142,10 @@
     "method": "GET",
     "headers": {
       "accept": "application/vnd.touchnote.v1+json",
-      "newrelic": "eyJ2IjpbMCwyXSwiZCI6eyJ0eSI6Ik1vYmlsZSIsImFjIjoiMTExMDI4MyIsImFwIjoiNzE4MzY0MjYxIiwidHIiOiJlNzQ3MjdiYmZkODE0NGI1OTVmNzZiNmFiMTk2Y2E2ZiIsImlkIjoiNWY4Y2E1MGFlODNiNGEzNiIsInRpIjoxNzczOTY4NzEwNzIzLCJ0ayI6IjExMTAyODMifX0=",
-      "tracestate": "1110283@nr=0-2-1110283-718364261-5f8ca50ae83b4a36----1773968710723",
       "user-agent": "okhttp/4.12.0",
-      "traceparent": "00-e74727bbfd8144b595f76b6ab196ca6f-5f8ca50ae83b4a36-00",
-      "access-token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJwbGF0Zm9ybUlEIjoiOTlhOTIyMDItMDk2NS00N2QyLWFmNDctNTJmNDRjMzFmNDJiIn0.ncV9adHG8XDeMmKNpbuFMiGtOMElaW0FCUgOEcAIbw8",
+      "access-token": "abCdeFabCdEFAbC6EfAbCdE4aBC8EfaBCDE6.abCdeFA4Cd7faBcDEfabCDefABCdEFAbCDe2AB56E8AbCDEfABcdEFAbCDEfAbCdEFAbCd7.faB1deFA6CDeFaBCdefABcDeFABcdE8ABCdEFaBCde0",
       "content-type": "application/json",
-      "device-token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJhcHBWZXJzaW9uIjoiMTMuNTEuMCIsImNvdW50cnlJZCI6MzcsImRldmljZUlEIjoiZjY0OTRhZWUtMjExOC00Y2I5LTk3MjEtNTdjZmI3MWE3NDMyIiwiZXhwaXJlcyI6NDYzMTc3NDQwMCwiaWRmYVRva2VuIjpudWxsLCJpZHZhVG9rZW4iOiJjWW10aGJkSFJGVzM2NHc4Wm9ZN0VEIiwiaXAiOiIxNDUuMjM5LjY1LjE4OSIsImxhbmd1YWdlIjoiZW4iLCJtY2MiOm51bGwsIm1uYyI6bnVsbCwibW9kZWwiOiJHb29nbGUgc2RrX2dwaG9uZV94ODYiLCJvcyI6bnVsbCwib3NWZXJzaW9uIjoiMTEiLCJwbGF0Zm9ybSI6ImFuZHJvaWQiLCJwbGF0Zm9ybUlkIjoiOTlhOTIyMDItMDk2NS00N2QyLWFmNDctNTJmNDRjMzFmNDJiIiwicHVzaFRva2VuIjpudWxsLCJwdXNoVG9rZW5SZWZlcmVuY2UiOm51bGwsInRva2VuIjoiMDAyYjYzM2UtOTZiNS00YjI4LTg5ZTgtODcxODYzZTE2MzRkIiwidXNlcklkIjpudWxsfQ.cs3ltX0kpRLrA2WpBP6WNK-RSX6X7k7pcmwBSj7Za_c",
-      "request-token": "4815189c-eefd-4ee7-b6b1-66615d4ab6d8",
-      "x-newrelic-id": "VQcGUVRbCxAHVVlRAQUFUFU="
+      "request-token": "00000000-0000-4000-8000-000000000000"
     },
     "body": null,
     "bodyType": "json"
@@ -4247,10 +3155,10 @@
     "method": "POST",
     "headers": {
       "user-agent": "Dalvik/2.1.0 (Linux; U; Android 11; sdk_gphone_x86 Build/RSR1.201013.001) FamilyWall/2015906787",
-      "content-type": "multipart/form-data; boundary=25b3860c-d019-440f-871e-62fb3a38a142",
+      "content-type": "multipart/form-data; boundary=00000000-0000-4000-8000-000000000000",
       "authorization": "Basic MzE3MGRhZTctNzczMi00MzcyLTg4NzYtZGE1NzhhOTE2NDgyOmRCczJCd2YzYm1DOThFVExONkxJbDZOMjlHalh4aDRtdjdxdkVrWTc="
     },
-    "body": "--25b3860c-d019-440f-871e-62fb3a38a142\r\nContent-Disposition: form-data; name=\"a01call\"\r\nContent-Length: 33\r\n\r\nlog2generateaccesstokenbypassword\r\n--25b3860c-d019-440f-871e-62fb3a38a142\r\nContent-Disposition: form-data; name=\"a01identifier\"\r\nContent-Length: 14\r\n\r\n{EMAIL}\r\n--25b3860c-d019-440f-871e-62fb3a38a142\r\nContent-Disposition: form-data; name=\"a01countryCode\"\r\nContent-Length: 2\r\n\r\nUS\r\n--25b3860c-d019-440f-871e-62fb3a38a142\r\nContent-Disposition: form-data; name=\"a01password\"\r\nContent-Length: 11\r\n\r\npassword#1A\r\n--25b3860c-d019-440f-871e-62fb3a38a142\r\nContent-Disposition: form-data; name=\"a01tokentype\"\r\nContent-Length: 6\r\n\r\nBearer\r\n--25b3860c-d019-440f-871e-62fb3a38a142\r\nContent-Disposition: form-data; name=\"a01deviceId\"\r\nContent-Length: 36\r\n\r\ndb86280f-6367-42d5-b818-69e7005915c4\r\n--25b3860c-d019-440f-871e-62fb3a38a142\r\nContent-Disposition: form-data; name=\"a02call\"\r\nContent-Length: 19\r\n\r\naccgetloggedaccount\r\n--25b3860c-d019-440f-871e-62fb3a38a142\r\nContent-Disposition: form-data; name=\"a03call\"\r\nContent-Length: 11\r\n\r\naccgetstate\r\n--25b3860c-d019-440f-871e-62fb3a38a142\r\nContent-Disposition: form-data; name=\"a03deviceId\"\r\nContent-Length: 36\r\n\r\ndb86280f-6367-42d5-b818-69e7005915c4\r\n--25b3860c-d019-440f-871e-62fb3a38a142\r\nContent-Disposition: form-data; name=\"a03modelType\"\r\nContent-Length: 26\r\n\r\nAndroid_PersistentPush_FCM\r\n--25b3860c-d019-440f-871e-62fb3a38a142\r\nContent-Disposition: form-data; name=\"a03applicationVersion\"\r\nContent-Length: 10\r\n\r\n2015906787\r\n--25b3860c-d019-440f-871e-62fb3a38a142\r\nContent-Disposition: form-data; name=\"a03timezone\"\r\nContent-Length: 7\r\n\r\nEtc/UTC\r\n--25b3860c-d019-440f-871e-62fb3a38a142\r\nContent-Disposition: form-data; name=\"a03locale\"\r\nContent-Length: 5\r\n\r\nen_US\r\n--25b3860c-d019-440f-871e-62fb3a38a142\r\nContent-Disposition: form-data; name=\"a03buildTimestamp\"\r\nContent-Length: 10\r\n\r\n1772036100\r\n--25b3860c-d019-440f-871e-62fb3a38a142\r\nContent-Disposition: form-data; name=\"a04call\"\r\nContent-Length: 16\r\n\r\nlocgetdeviceflag\r\n--25b3860c-d019-440f-871e-62fb3a38a142--\r\n",
+    "body": "--00000000-0000-4000-8000-000000000000\r\nContent-Disposition: form-data; name=\"a01call\"\r\nContent-Length: 33\r\n\r\nlog2generateaccesstokenbypassword\r\n--00000000-0000-4000-8000-000000000000\r\nContent-Disposition: form-data; name=\"a01identifier\"\r\nContent-Length: 14\r\n\r\n{EMAIL}\r\n--00000000-0000-4000-8000-000000000000\r\nContent-Disposition: form-data; name=\"a01countryCode\"\r\nContent-Length: 2\r\n\r\nUS\r\n--00000000-0000-4000-8000-000000000000\r\nContent-Disposition: form-data; name=\"a01password\"\r\nContent-Length: 11\r\n\r\npassword#1A\r\n--00000000-0000-4000-8000-000000000000\r\nContent-Disposition: form-data; name=\"a01tokentype\"\r\nContent-Length: 6\r\n\r\nBearer\r\n--00000000-0000-4000-8000-000000000000\r\nContent-Disposition: form-data; name=\"a01deviceId\"\r\nContent-Length: 36\r\n\r\n00000000-0000-4000-8000-000000000000\r\n--00000000-0000-4000-8000-000000000000\r\nContent-Disposition: form-data; name=\"a02call\"\r\nContent-Length: 19\r\n\r\naccgetloggedaccount\r\n--00000000-0000-4000-8000-000000000000\r\nContent-Disposition: form-data; name=\"a03call\"\r\nContent-Length: 11\r\n\r\naccgetstate\r\n--00000000-0000-4000-8000-000000000000\r\nContent-Disposition: form-data; name=\"a03deviceId\"\r\nContent-Length: 36\r\n\r\n00000000-0000-4000-8000-000000000000\r\n--00000000-0000-4000-8000-000000000000\r\nContent-Disposition: form-data; name=\"a03modelType\"\r\nContent-Length: 26\r\n\r\nAndroid_PersistentPush_FCM\r\n--00000000-0000-4000-8000-000000000000\r\nContent-Disposition: form-data; name=\"a03applicationVersion\"\r\nContent-Length: 10\r\n\r\n2015906787\r\n--00000000-0000-4000-8000-000000000000\r\nContent-Disposition: form-data; name=\"a03timezone\"\r\nContent-Length: 7\r\n\r\nEtc/UTC\r\n--00000000-0000-4000-8000-000000000000\r\nContent-Disposition: form-data; name=\"a03locale\"\r\nContent-Length: 5\r\n\r\nen_US\r\n--00000000-0000-4000-8000-000000000000\r\nContent-Disposition: form-data; name=\"a03buildTimestamp\"\r\nContent-Length: 10\r\n\r\n1772036100\r\n--00000000-0000-4000-8000-000000000000\r\nContent-Disposition: form-data; name=\"a04call\"\r\nContent-Length: 16\r\n\r\nlocgetdeviceflag\r\n--00000000-0000-4000-8000-000000000000--\r\n",
     "bodyType": "form"
   },
   "com.banglamatrimony": {
@@ -4261,7 +3169,7 @@
       "content-type": "application/x-www-form-urlencoded",
       "authorization": "Basic YWRtaW46bFJxVzZXTlQ="
     },
-    "body": "loginsource=Direct&Module=&PackageName=com.banglamatrimony&logintype=EMAIL&AppVersionCode=172&SignalStrength=&regtrck_page_name=LoginPage&login_failure_reason=&trackid=Direct&AppVersion=7.6&regtrck_error=&payment=true&triggeredon=&Referrer=Page1&systemalerts=true&NetworkType=WIFI&IntermediatePage=1&UniqueId=&source_type=1&usercommunication=true&mima=yes&DeviceVersion=11&DeviceModel=sdk_gphone_x86&Unique_Node_MatriId=7424691773972705089&DevicePlatform=Android&OutputType=2&AppType=103&CarrierName=Android&regtrck_target_url=Home&notification_status=&password=password%231A&ChatFlag=1&idEmail={EMAIL_ENCODED}&PaymentBanner=1&regtrck_user_browser=sdk_gphone_x86%2C11%2CWIFI%2CAndroid&loggedby=MEMBER",
+    "body": "loginsource=Direct&Module=&PackageName=com.banglamatrimony&logintype=EMAIL&AppVersionCode=172&SignalStrength=&regtrck_page_name=LoginPage&login_failure_reason=&trackid=Direct&AppVersion=7.6&regtrck_error=&payment=true&triggeredon=&Referrer=Page1&systemalerts=true&NetworkType=WIFI&IntermediatePage=1&UniqueId=&source_type=1&usercommunication=true&mima=yes&DeviceVersion=11&DeviceModel=sdk_gphone_x86&Unique_Node_MatriId=1234567890123456789&DevicePlatform=Android&OutputType=2&AppType=103&CarrierName=Android&regtrck_target_url=Home&notification_status=&password=password%231A&ChatFlag=1&idEmail={EMAIL_ENCODED}&PaymentBanner=1&regtrck_user_browser=sdk_gphone_x86%2C11%2CWIFI%2CAndroid&loggedby=MEMBER",
     "bodyType": "form"
   },
   "com.brainbow.peak.app": {
@@ -4284,25 +3192,12 @@
     "body": null,
     "bodyType": null
   },
-  "com.CallRecord": {
-    "url": "https://callrec.net/api/account/authenticate",
-    "method": "POST",
-    "headers": {
-      "connection": "Keep-Alive",
-      "user-agent": "okhttp/4.12.0",
-      "content-type": "application/json"
-    },
-    "body": "{\"AuthComment\":\"\",\"AuthSource\":\"\",\"accountDetailsEnable\":true,\"email\":\"{EMAIL}\",\"password\":\"password#1A\"}",
-    "bodyType": "json"
-  },
   "com.server.auditor.ssh.client": {
     "url": "https://api.termius.com/api/v4.1/auth/email/availability/",
     "method": "POST",
     "headers": {
-      "baggage": "sentry-environment=production,sentry-public_key=bfe983dd373f479e882081ce0d891ab3,sentry-release=com.server.auditor.ssh.client%407.5.1%2B916,sentry-sample_rand=0.9232442760088875,sentry-trace_id=777f7ecd092e41a686dd30c4e5da0caa",
       "user-agent": "okhttp/4.12.0",
       "content-type": "application/json; charset=utf-8",
-      "sentry-trace": "777f7ecd092e41a686dd30c4e5da0caa-37e7d9e502bd4cad",
       "x-device-platform": "Google",
       "x-device-app-version": "7.5.1"
     },
@@ -4317,7 +3212,7 @@
       "content-type": "application/json",
       "authorization": "anonymous"
     },
-    "body": "{\"username\":\"{EMAIL}\",\"password\":\"password#1A\",\"device_id\":\"a_e2926243-61a2-321e-8a64-bb5733f84e7a_{EMAIL}\",\"device_type\":\"mobile\",\"device_model\":\"sdk_gphone_x86\",\"device_version\":\"Android 11\",\"appsflyer_id\":\"1773982292805-6081293053326530127\",\"app_version\":\"v4.0.12\"}",
+    "body": "{\"username\":\"{EMAIL}\",\"password\":\"password#1A\",\"device_id\":\"a_00000000-0000-4000-8000-000000000000_{EMAIL}\",\"device_type\":\"mobile\",\"device_model\":\"sdk_gphone_x86\",\"device_version\":\"Android 11\",\"appsflyer_id\":\"1234567890123-4567890123456789012\",\"app_version\":\"v4.0.12\"}",
     "bodyType": "json"
   },
   "com.wapoapp.wapa": {
@@ -4345,7 +3240,7 @@
       "user-agent": "okhttp/5.3.2",
       "content-type": "application/json; charset=utf-8"
     },
-    "body": "{\"provider\":\"email\",\"providerId\":\"{EMAIL}\",\"providerToken\":\"password#1A\",\"os\":\"Android v11\",\"platform\":\"android\",\"device\":\"BRAND: GOOGLE, MODEL: sdk_gphone_x86, DEVICE: generic_x86_arm, PRODUCT: sdk_gphone_x86, DISPLAY: RSR1.201013.001\",\"pushToken\":\"\",\"deviceUniqueId\":\"65b6bb7339a7b65d\",\"deviceLanguage\":\"en\",\"deviceRegion\":\"US\",\"simRegion\":\"US\",\"deviceGmtOffset\":\"+0000\",\"deviceRooted\":0,\"deviceEmulator\":1,\"deviceEmulatorInfo\":\"Normal\",\"appVersion\":\"7.0.0\",\"locale\":\"en\"}",
+    "body": "{\"provider\":\"email\",\"providerId\":\"{EMAIL}\",\"providerToken\":\"password#1A\",\"os\":\"Android v11\",\"platform\":\"android\",\"device\":\"ABCDE: FABCDE, FABCD: efa_bcdefa_b78, EFABCD: efabcde_f34_cde, FABCDEF: abc_defabc_d56, ABCDEFA: BCD7.890123.456\",\"pushToken\":\"\",\"deviceUniqueId\":\"12c4ef7890e2a45d\",\"deviceLanguage\":\"en\",\"deviceRegion\":\"US\",\"simRegion\":\"US\",\"deviceGmtOffset\":\"+0000\",\"deviceRooted\":0,\"deviceEmulator\":1,\"deviceEmulatorInfo\":\"Normal\",\"appVersion\":\"7.0.0\",\"locale\":\"en\"}",
     "bodyType": "json"
   },
   "com.surveyheart": {
@@ -4377,18 +3272,6 @@
     "body": null,
     "bodyType": null
   },
-  "com.everlance": {
-    "url": "https://api.everlance.com/v6/sessions?email={EMAIL_ENCODED}",
-    "method": "GET",
-    "headers": {
-      "accept": "application/json",
-      "x-api-key": "8a773626-2df0-4c4f-8a36-0ac977019c26",
-      "user-agent": "okhttp/4.12.0",
-      "content-type": "application/json"
-    },
-    "body": null,
-    "bodyType": "json"
-  },
   "in.usefulapp.timelybills": {
     "url": "https://api.timelybills.app/v1/api/users/email/presignin",
     "method": "POST",
@@ -4402,27 +3285,6 @@
     },
     "body": "{\"email\":\"{EMAIL}\"}",
     "bodyType": "json"
-  },
-  "com.c4mprod.voiturelib": {
-    "url": "https://api-eu.getaround.com/api/v1/registrations/check_existing_account?email={EMAIL_ENCODED}",
-    "method": "GET",
-    "headers": {
-      "user-agent": "Getaround/26.12.0.20420 (Android 11; Google sdk_gphone_x86)",
-      "drivy-sent-at": "1774026259",
-      "accept-charset": "UTF-8",
-      "accept-language": "en_US",
-      "drivy-signature": "33042b2ba01e2cbf19f1491dcc91d1207bfda760623899eb5aefc83efe9f73f0",
-      "drivy-app-version": "26.12.0",
-      "drivy-anonymous-id": "a1cd68e6-b08e-4ad4-abb6-17da84e6b8ed",
-      "x-vl-authorization": "cf4d2f5591763483bf1f258c5820e411",
-      "drivy-user-identifier": "ad65babe-6b9c-4fe1-941e-836ce0ebaeaf",
-      "getaround-hours-format": "12_hours",
-      "drivy-app-build-version": "20420",
-      "drivy-device-pixel-ratio": "2.75",
-      "getaround-supported-features": "car_other_listing_options,cobalt_car_summary_details,cobalt_colors_2025,cico_auto_mileage_attributes,woosmap_autocomplete_202502,cobalt_banner_checklist,cobalt_callout_v2,cobalt_owner_match,native_rental_review,mileage_package_at_payment,cobalt_browser_bottomsheet,payment_page_202505,generic_compensation_requests,search_cars_deeplink,fuel_level_compensation_requests,payment_info_at_request,non_active_pick_alert,cobalt_banner_v2,cdw_adoption_202506,full_tank_configurations,cobalt_basic_description_v2,cdw_upsell,car_reviews_revamp,cobalt_conversation_summary,notification_message,mileage_upsell,progressive_fuel_step_supported,cobalt_review_v2,cobalt_review_v3,review_response,phone_verification_retry,vetting_questions_docs_revamp,cobalt_notice,driver_message_before_request,rental_dates_v2,documents_requests,car_show_revamp_202601,ncf_is_pro_step_revamp,cobalt_parking_instructions,payment_page_business_account_disabled,cobalt_command_flash,cobalt_command_request,cobalt_command_refresh,owner_native_connect_rental_show,booking_multi_requests_202603,multi_experiments,ncf_motorhome"
-    },
-    "body": null,
-    "bodyType": null
   },
   "com.application.krece": {
     "url": "https://identitytoolkit.googleapis.com/v1/accounts:createAuthUri?key=AIzaSyA5xMOAwUS33arJJQD84eccftlOOfYLJQs",
@@ -4494,17 +3356,6 @@
     "body": "{\"email\":\"{EMAIL}\",\"password\":\"password#1A\",\"returnSecureToken\":true,\"clientType\":\"CLIENT_TYPE_ANDROID\"}",
     "bodyType": "json"
   },
-  "com.bayut.bayutapp": {
-    "url": "https://auth.bayut.com/auth/realms/bayut/protocol/openid-connect/token",
-    "method": "POST",
-    "headers": {
-      "connection": "Keep-Alive",
-      "user-agent": "Bayut/14.1.1 (com.bayut.bayutapp; build:30; Android 11)",
-      "content-type": "application/x-www-form-urlencoded"
-    },
-    "body": "grant_type=password&client_id=frontend&email={EMAIL_ENCODED}&type=email",
-    "bodyType": "form"
-  },
   "com.duns.padiapp": {
     "url": "https://api.global-prod.padi.com/auth/api/user/exist/legacy",
     "method": "POST",
@@ -4520,21 +3371,19 @@
     "url": "https://api.finex.co.id/v1/users/check-email-availability",
     "method": "POST",
     "headers": {
-      "baggage": "sentry-environment=production,sentry-public_key=333bce97f844d3f47513ad371d52a820,sentry-release=com.finex.trading%402.25.0%2B225001,sentry-sample_rand=0.6459878322072808,sentry-trace_id=b418f2a75e69407ab7b977c051d52196",
       "user-agent": "FBS2_Android_Client;v2.25.0;Android 11;Google sdk_gphone_x86",
       "x-user-role": "trader",
       "content-type": "application/json",
-      "sentry-trace": "b418f2a75e69407ab7b977c051d52196-b8dd3e56bc3b4ef0",
       "accept-charset": "UTF-8",
       "x-user-version": "225001",
       "x-user-language": "id",
       "x-user-platform": "android_app",
       "x-application-id": "2",
-      "x-user-analytics-session-id": "1774021002",
-      "x-user-analytics-firebase-id": "fjDFIjDXSDiRZN3FF7G1wb",
-      "x-user-analytics-appsflyer-id": "1774021001932-429206992848034807",
-      "x-user-analytics-advertising-id": "efff1edf-1058-460d-b69f-07272d0bdccd",
-      "x-user-analytics-firebase-app-instance-id": "5113444c80c6fe65f25793f4c2a19d21"
+      "x-user-analytics-session-id": "1234567890",
+      "x-user-analytics-firebase-id": "abCDEfABCDeFAB5DE8A0cd",
+      "x-user-analytics-appsflyer-id": "1234567890123-456789012345678901",
+      "x-user-analytics-advertising-id": "00000000-0000-4000-8000-000000000000",
+      "x-user-analytics-firebase-app-instance-id": "1234567b90e2ab56e89012e4a6c89f12"
     },
     "body": "{\"email\":\"{EMAIL}\"}",
     "bodyType": "json"
@@ -4562,25 +3411,11 @@
     "method": "POST",
     "headers": {
       "accept": "application/json",
-      "baggage": "sentry-environment=production,sentry-public_key=2e710a6222da433995aec4bea6128bc4,sentry-release=com.kanopy%406.24.0%2B966,sentry-sample_rand=0.5198494708828244,sentry-sample_rate=0.1000000014901161,sentry-sampled=false,sentry-trace_id=a8877b0489b648d6bd2eb627db0b9735,sentry-transaction=RootTabbarActivity.btn_next",
       "user-agent": "okhttp/5.3.2, Android/com.kanopy/6.24.0/966 (sdk_gphone_x86; Android 11)",
-      "content-type": "application/json; charset=utf-8",
-      "sentry-trace": "a8877b0489b648d6bd2eb627db0b9735-39ba1846f76a48d7-0",
-      "authorization": "Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJkYXRhIjp7InVpZCI6IjAiLCJpZGVudGl0eV9pZCI6IjAiLCJ2aXNpdG9yX2lkIjoiMTc3NDAyMjY5NjY1MjA4MTM0NyIsInNlc3Npb25faWQiOiIxNzc0MDIyNjk2NjUyMDE0NjU3IiwiY29ubmVjdGlvbl9pZCI6IjE3NzQwMjI2OTY2NTIwMTQ2NTciLCJrdWlfdXNlciI6MSwicm9sZXMiOltdfSwiaWF0IjoxNzc0MDIyNjk2LCJleHAiOjIwODkzODI2OTYsImlzcyI6ImthcGkifQ.mlP7qCtCc81LDnt1vhSjPI68nsD4O8hioRbIG0GMtWs"
+      "content-type": "application/json; charset=utf-8"
     },
     "body": "{\"credentialType\":\"email\",\"emailUser\":{\"email\":\"{EMAIL}\",\"password\":\"password#1A\"}}",
     "bodyType": "json"
-  },
-  "live.vkplay.app": {
-    "url": "https://api.vk.com/method/auth.validateAccount",
-    "method": "POST",
-    "headers": {
-      "user-agent": "SAK_1.141(live.vkplay.app)/2.19.1-20190100 (Android 11; SDK 30; x86; Google sdk_gphone_x86; en; 2280x1080)",
-      "content-type": "application/x-www-form-urlencoded; charset=utf-8",
-      "cache-control": "no-cache"
-    },
-    "body": "lang=en&device_id=90577f3e7439a6cb%3A5e7b7e499d64a8742ea77da78b2b0f07&supported_ways=push%2Cemail%2Csms%2Ccallreset%2Cpassword%2Creserve_code%2Ccodegen%2Cofficial_messenger%2Cpasskey%2Clibverify%2Cmax_messenger&login={EMAIL_ENCODED}&force_password=0&sak_version=1.141&gaid=efff1edf-1058-460d-b69f-07272d0bdccd&access_token=anonym.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJhbm9ueW1faWQiOjE1NDAzMTYxOTUsImFwcF9pZCI6NTI0MzA5MDIsImlhdCI6MTc3NDAyMjQwMywiaXNfdmVyaWZpZWQiOmZhbHNlLCJleHAiOjE3NzQxMDg4MDMsInNpZ25lZF90aW1lIjpudWxsLCJhbm9ueW1faWRfbG9uZyI6OTAwMDAwMDAwMDA4Mzk4NjQzN30.ZOf7Gg1arY49Q74d3dZhkPj7nI-76ck9OU_Heq-YCb8&v=5.269&https=1&api_id=52430902",
-    "bodyType": "form"
   },
   "com.megalol.quotes": {
     "url": "https://www.googleapis.com/identitytoolkit/v3/relyingparty/createAuthUri?key=AIzaSyBKt8v8I1RCP6nVyjKDiliZkeFhoE4-dTY",
@@ -4624,8 +3459,7 @@
       "x-mpp-channel": "android",
       "x-mpp-version": "7.18.1",
       "x-mpp-api-version": "2",
-      "x-mpp-core-version": "2.21",
-      "x-mpp-device-session-token": "android-yellowbrick-7.18.1-e15fe2b7-1c75-4b31-93d0-1f46d26c0382"
+      "x-mpp-core-version": "2.21"
     },
     "body": "grant_type=password&username={EMAIL_ENCODED}&password=password%231A&client_id=android&client_secret=parkeon",
     "bodyType": "form"
@@ -4640,6 +3474,29 @@
     "body": "{\"email\":\"{EMAIL}\"}",
     "bodyType": "json"
   },
+  "mx.justo.android": {
+    "url": "https://client-api-gateway.justo.mx/v2/auth/validate/email",
+    "method": "POST",
+    "headers": {
+      "accept": "application/json",
+      "user-agent": "Justo Android 19.6.0 / Android 11 / sdk_gphone_x86",
+      "x-time-zone": "2026-03-20T22:12:49Z",
+      "content-type": "application/json",
+      "x-color-depth": "24",
+      "accept-charset": "UTF-8",
+      "x-java-enabled": "true",
+      "x-screen-width": "1080",
+      "accept-language": "en-US",
+      "x-screen-height": "2148",
+      "x-justo-platform": "android-app",
+      "x-justo-platformenv": "release",
+      "x-justo-platformversion": "19.6.0"
+    },
+    "body": "{\n    \"email\": \"{EMAIL}\"\n}",
+    "bodyType": "json",
+    "use_python_proxy": true,
+    "use_nordvpn": true
+  },
   "com.atistudios.italk.tr": {
     "url": "https://api.mondlylanguages.com/v3/android/user/login",
     "method": "POST",
@@ -4647,7 +3504,7 @@
       "user-agent": "okhttp/4.11.0",
       "content-type": "application/json"
     },
-    "body": "{\"email\":\"{EMAIL}\",\"password\":\"password#1A\",\"authToken\":null,\"analytics_logs\":[],\"installation_analytics\":{\"app_version\":\"10.13.0\",\"app_build\":\"82459\",\"time_zone\":\"Etc/UTC\",\"device_token\":\"ac1139cf-f3fa-4d9c-b9cb-b94bf84c2dc7\"},\"revenue_data\":{\"adjust_id\":null,\"singular_id\":null,\"google_ad_id\":null,\"android_id\":null},\"version\":14,\"ab_tests_query\":{\"app_name\":\"com.atistudios.italk.tr\",\"app_code\":82459,\"api_version\":1,\"os_code\":30}}",
+    "body": "{\"email\":\"{EMAIL}\",\"password\":\"password#1A\",\"authToken\":null,\"analytics_logs\":[],\"installation_analytics\":{\"app_version\":\"10.13.0\",\"app_build\":\"82459\",\"time_zone\":\"Etc/UTC\",\"device_token\":\"00000000-0000-4000-8000-000000000000\"},\"revenue_data\":{\"adjust_id\":null,\"singular_id\":null,\"google_ad_id\":null,\"android_id\":null},\"version\":14,\"ab_tests_query\":{\"app_name\":\"com.atistudios.italk.tr\",\"app_code\":82459,\"api_version\":1,\"os_code\":30}}",
     "bodyType": "json"
   },
   "com.anovaculinary.android": {
@@ -4669,10 +3526,8 @@
     "url": "https://api.pocketcasts.com/user/login_pocket_casts",
     "method": "POST",
     "headers": {
-      "baggage": "sentry-environment=release,sentry-public_key=b57e186eb9184b93bc45a5c6a05d406b,sentry-release=au.com.shiftyjelly.pocketcasts%408.7.1%2B9414,sentry-sample_rand=0.7093317382231646,sentry-trace_id=8728effb860648a7917007fd64fd38d8",
       "user-agent": "Pocket Casts/Android/8.7.1",
       "content-type": "application/json; charset=UTF-8",
-      "sentry-trace": "8728effb860648a7917007fd64fd38d8-0a224ea542e342da",
       "x-user-region": "us",
       "x-app-language": "en-US"
     },
@@ -4693,49 +3548,6 @@
       "lfs-request-channel": "Latitude_Mobile_Application"
     },
     "body": "{\"profile\":{\"email\":\"{EMAIL}\"}}",
-    "bodyType": "json"
-  },
-  "com.squareup": {
-    "url": "https://api-global.squareup.com/services/squareup.multipass.external.MultipassExternalService/CheckLoginRequirements",
-    "method": "POST",
-    "headers": {
-      "x-sim": "us; 310260; T-Mobile",
-      "x-drm-id": "mWtBBJCSKXgGnO8cLgcy1MXBc9MmxYV1/indSWi7e3g=",
-      "time-zone": "2026-03-20T20:44:33+00:00;;Etc/UTC",
-      "user-agent": "com.squareup.square/8739e60ada (Android 11; Google google sdk_gphone_x86; en_US) Version/6.99 PointOfSaleSDK/6.99",
-      "content-type": "application/x-protobuf",
-      "x-android-id": "91997eeb47d23272",
-      "x-device-name": "sdk_gphone_x86",
-      "x-connectivity": "wifi",
-      "x-network-type": "LTE",
-      "accept-language": "en-US",
-      "x-cell-location": "GSM; lac=3, cid=91",
-      "x-rdm-device-id": "af2ecbaf-4968-447a-9415-dc47634f19ee",
-      "x-android-serial": "NO-PHONE-ACCESS",
-      "x-device-hash-mac": "f607264fc6318a92b9e13c65db7cd3c",
-      "x-speleo-trace-id": "EkkEhBDhMJVFT",
-      "x-device-vendor-id": "af2ecbaf-4968-447a-9415-dc47634f19ee",
-      "x-network-operator": "Android",
-      "x-active-journey-names": "login",
-      "x-device-hash-sha1-mac": "c1976429369bfe63ed8b3409db7c7e7d87196d9",
-      "x-anonymized-user-token": "",
-      "x-device-advertising-id": "efff1edf-1058-460d-b69f-07272d0bdccd",
-      "x-device-installation-id": "af2ecbaf-4968-447a-9415-dc47634f19ee"
-    },
-    "body": "*$48dbd6da-04d8-4167-8c6e-fbdb0c2e9c250\u0002J\u000e{EMAIL}",
-    "bodyType": null
-  },
-  "de.deutscherfahrschulverlag.fsc": {
-    "url": "https://lernen.fahrschulcard.de/login_check",
-    "method": "POST",
-    "headers": {
-      "connection": "Keep-Alive",
-      "user-agent": "Dalvik/2.1.0 (Linux; U; Android 11; sdk_gphone_x86 Build/RSR1.201013.001)",
-      "content-type": "application/json; charset=UTF-8",
-      "accept-charset": "UTF-8",
-      "x-requested-with": "XMLHttpRequest"
-    },
-    "body": "{\"_csrf_token\":\"\",\"_username\":\"{EMAIL}\",\"_password\":\"password#1A\",\"_remember_me\":\"on\"}",
     "bodyType": "json"
   },
   "com.backelite.vingtminutes": {
@@ -4771,7 +3583,7 @@
       "accept-language": "en",
       "ac-mobile-location": "US"
     },
-    "body": "{\"acVersion\":\"6.14.0\",\"phoneVersion\":\"sdk_gphone_x86\",\"osVersion\":\"11\",\"deviceID\":\"e4304a712e49df0a\",\"fcmID\":\"\",\"publicKey\":\"v863sO6OGwdVjmoGhsRvQLg9gIgHN2JvBBo2xwnz+6/oNxSisjKV77tLt/d4RqQN59y09LUcq0HpOVZvIJ4dDrWjMkZR/Y6iOV7Va7dp6XEk6UKgKaxCABEpOUrEgbw3lgxINB2dpkkXbZYxi/8OhfKEfErxKpFpHLXeUl45nxXv88b7zqnqRZmL7NVtyKdYnAKYh2kUIYLdcjU5P0vw72x/UcQpcj2zpWr1mD1iTiwdHTK6URsFT0PaQ2SBIzByVi5kug4fTMyc4sl2jCyxmnbNuvpu5NDbRhOm/eJss1QlF0eAngyL8s3gLGhLTscF4AvHZpNiYTrCK72PfiUIpw==\\n\",\"applicationType\":1,\"email\":\"{EMAIL}\",\"uniqueInstallationID\":\"9096fa37-f445-3dca-aaa2-eb18108dc578\"}",
+    "body": "{\"acVersion\":\"6.14.0\",\"phoneVersion\":\"sdk_gphone_x86\",\"osVersion\":\"11\",\"deviceID\":\"a2345f789d12ab5d\",\"fcmID\":\"\",\"publicKey\":\"v863sO6OGwdVjmoGhsRvQLg9gIgHN2JvBBo2xwnz+6/oNxSisjKV77tLt/d4RqQN59y09LUcq0HpOVZvIJ4dDrWjMkZR/Y6iOV7Va7dp6XEk6UKgKaxCABEpOUrEgbw3lgxINB2dpkkXbZYxi/8OhfKEfErxKpFpHLXeUl45nxXv88b7zqnqRZmL7NVtyKdYnAKYh2kUIYLdcjU5P0vw72x/UcQpcj2zpWr1mD1iTiwdHTK6URsFT0PaQ2SBIzByVi5kug4fTMyc4sl2jCyxmnbNuvpu5NDbRhOm/eJss1QlF0eAngyL8s3gLGhLTscF4AvHZpNiYTrCK72PfiUIpw==\\n\",\"applicationType\":1,\"email\":\"{EMAIL}\",\"uniqueInstallationID\":\"00000000-0000-4000-8000-000000000000\"}",
     "bodyType": "json"
   },
   "com.dogusdigital.puhutv": {
@@ -4786,17 +3598,6 @@
     "body": "{\"email\":\"{EMAIL}\"}",
     "bodyType": "json"
   },
-  "com.hootsuite.droid.full": {
-    "url": "https://hootsuite.com/oauth2/authorize-mobile",
-    "method": "POST",
-    "headers": {
-      "user-agent": "okhttp/5.3.2",
-      "content-type": "application/x-www-form-urlencoded",
-      "authorization": "Basic UnBCWWQyMWdwN0VHbE53SlNpWVU6a003VVFYbTdNUWhvc01wM1c4b0pqdHpabTFCUFVGc3lMY0tZcHQ1Sw=="
-    },
-    "body": "client_id=RpBYd21gp7EGlNwJSiYU&email={EMAIL_ENCODED}&password=password%231A",
-    "bodyType": "form"
-  },
   "com.lockeirs.filelocker": {
     "url": "https://cognito-idp.us-west-2.amazonaws.com/",
     "method": "POST",
@@ -4806,9 +3607,9 @@
       "x-amz-target": "AWSCognitoIdentityProviderService.ResendConfirmationCode",
       "amz-sdk-request": "attempt=1; max=3",
       "x-amz-user-agent": "aws-sdk-kotlin/1.3.81",
-      "amz-sdk-invocation-id": "f36bc3f7-af20-4bc2-99c3-eb6dc64a432b"
+      "amz-sdk-invocation-id": "00000000-0000-4000-8000-000000000000"
     },
-    "body": "{\"ClientId\":\"1k8i6otghnjule6f35bd7e77gu\",\"UserContextData\":{\"EncodedData\":\"eyJwYXlsb2FkIjoie1wiY29udGV4dERhdGFcIjp7XCJBcHBsaWNhdGlvbk5hbWVcIjpcIkZpbGUgTG9ja2VyXCIsXCJBcHBsaWNhdGlvblRhcmdldFNka1wiOlwiMzVcIixcIkFwcGxpY2F0aW9uVmVyc2lvblwiOlwiNS4zLjZcIixcIkRldmljZUJyYW5kXCI6XCJnb29nbGVcIixcIkRldmljZUZpbmdlcnByaW50XCI6XCJnb29nbGVcXFwvcmF2ZW5cXFwvcmF2ZW46MTFcXFwvUlNSMS4yMDEwMTMuMDAxXFxcLzY5MDMyNzE6dXNlclxcXC9yZWxlYXNlLWtleXNcIixcIkRldmljZUhhcmR3YXJlXCI6XCJyYW5jaHVcIixcIkRldmljZU5hbWVcIjpcInNka19ncGhvbmVfeDg2XCIsXCJQcm9kdWN0XCI6XCJzZGtfZ3Bob25lX3g4NlwiLFwiQnVpbGRUeXBlXCI6XCJ1c2VyXCIsXCJEZXZpY2VPc1JlbGVhc2VWZXJzaW9uXCI6XCIxMVwiLFwiRGV2aWNlU2RrVmVyc2lvblwiOlwiMzBcIixcIkNsaWVudFRpbWV6b25lXCI6XCIwMDowMFwiLFwiUGxhdGZvcm1cIjpcIkFORFJPSURcIixcIlRoaXJkUGFydHlEZXZpY2VJZFwiOlwiYW5kcm9pZF9pZFwiLFwiRGV2aWNlSWRcIjpcIjA4ZmVkZTVjLTcwNDMtNDJhYS05YWYxLTZjZDcxNzQ0M2M2OToxNzc0MDUwODM2MjYzXCIsXCJEZXZpY2VMYW5ndWFnZVwiOlwiZW5fVVNcIixcIlNjcmVlbkhlaWdodFBpeGVsc1wiOlwiMjE0OFwiLFwiU2NyZWVuV2lkdGhQaXhlbHNcIjpcIjEwODBcIn0sXCJ1c2VybmFtZVwiOlwidGVzdEBnbWFpbC5jb21cIixcInVzZXJQb29sSWRcIjpcInVzLXdlc3QtMl9xaWJ5MmhiNmZcIixcInRpbWVzdGFtcFwiOlwiMTc3NDA1MDcwMTk5MVwifSIsInNpZ25hdHVyZSI6InRCOXFYZ21FYmk1bUhCdTlNSllmRVVBMm82UWx6Z2diVXBPRVc4MGNZU0E9IiwidmVyc2lvbiI6IkFORFJPSUQyMDE3MTExNCJ9\"},\"Username\":\"{EMAIL}\"}",
+    "body": "{\"ClientId\":\"1k8i6otghnjule6f35bd7e77gu\",\"UserContextData\":{\"EncodedData\":\"\"},\"Username\":\"{EMAIL}\"}",
     "bodyType": "json"
   },
   "com.sfr.android.moncompte": {
@@ -4820,7 +3621,9 @@
       "authorization": "Basic U0ZSRVRNb2lBbmRyb2lkVjE6d2luZG93czE5ODA="
     },
     "body": null,
-    "bodyType": null
+    "bodyType": null,
+    "use_python_proxy": true,
+    "use_nordvpn": true
   },
   "com.whering.app": {
     "url": "https://www.googleapis.com/identitytoolkit/v3/relyingparty/verifyPassword?key=AIzaSyBuo23oVhkHuZ_P7rKU1jUrMD8gJ95yVwk",
@@ -4882,7 +3685,7 @@
       "content-type": "application/x-www-form-urlencoded",
       "x-itv-dev-os": "Android",
       "authorization": "Bearer",
-      "x-itv-dev-uid": "20160e050a0ea066",
+      "x-itv-dev-uid": "12345f789d1fa456",
       "x-itv-dev-type": "mobile",
       "x-itv-dev-brand": "google",
       "x-itv-dev-model": "sdk_gphone_x86",
@@ -4892,7 +3695,7 @@
       "x-itv-secure-token": "67a0588548bd276e6a4763d98a9368c1",
       "x-itv-dev-os-version": "11"
     },
-    "body": "email={EMAIL_ENCODED}&password=password%231A&firebaseToken=eyJhbGciOiJFUzI1NiIsInR5cCI6IkpXVCJ9.eyJhcHBJZCI6IjE6NDExODkzOTc3MjQxOmFuZHJvaWQ6YmIyYzUwYjQ4ODhhZTdmMCIsImV4cCI6MTc3NDY1NjE4NywiZmlkIjoiZVdPZ3VjZE5SMHVwOHpudGZyeGIxZiIsInByb2plY3ROdW1iZXIiOjQxMTg5Mzk3NzI0MX0.AB2LPV8wRgIhALE30XQxhAzgwQSLDVSiVHc2AOqY43KNrYlAPxeYMNMVAiEA3tTjd9wHSG5GJElXl2hR-6J04W2ZH6x8MwYo63qkYhU",
+    "body": "email={EMAIL_ENCODED}&password=password%231A&firebaseToken=",
     "bodyType": "form"
   }
 }

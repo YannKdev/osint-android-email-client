@@ -1,6 +1,6 @@
 # Android Email OSINT Client
 
-Check if an email address is registered across +280 Android app APIs.
+Check if an email address is registered across 236 Android app APIs.
 
 ![osint-android-email screenshot](assets/screenshot.png)
 

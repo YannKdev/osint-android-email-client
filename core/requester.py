@@ -48,7 +48,9 @@ async def _fetch(
 
     except httpx.TimeoutException:
         return None, None, "Timeout"
-    except httpx.ConnectError:
+    except httpx.ConnectError as e:
+        if "CERTIFICATE_VERIFY_FAILED" in str(e):
+            return None, None, "Invalid certificate"
         return None, None, "Connection error"
     except httpx.TooManyRedirects:
         return None, None, "Too many redirects"
@@ -69,7 +71,6 @@ async def run_all(
 
     async with httpx.AsyncClient(
         timeout=TIMEOUT,
-        verify=False,
         follow_redirects=True,
     ) as client:
 

@@ -23,7 +23,7 @@
   {
     "package_id": "br.com.classapp.ClassApp",
     "interpret": {
-      "notes": "GraphQL getAuthenticationMethod mutation. Both return HTTP 200. When the email EXISTS (test@gmail.com), authenticationMethod is 'oauthCode' and isNewUser is true. When the email does NOT EXIST, authenticationMethod is 'password' and isNewUser is false. The discriminant is data.getAuthenticationMethod.authenticationMethod — 'oauthCode' indicates a recognized social-login account, 'password' is the default fallback for unregistered users. NOTE: this oracle pair may be unreliable as the 'isNewUser' field is inverted from expectations.",
+      "notes": "GraphQL getAuthenticationMethod mutation. Both return HTTP 200. When the email EXISTS (test@example.com), authenticationMethod is 'oauthCode' and isNewUser is true. When the email does NOT EXIST, authenticationMethod is 'password' and isNewUser is false. The discriminant is data.getAuthenticationMethod.authenticationMethod — 'oauthCode' indicates a recognized social-login account, 'password' is the default fallback for unregistered users. NOTE: this oracle pair may be unreliable as the 'isNewUser' field is inverted from expectations.",
       "field_path": "data.getAuthenticationMethod.authenticationMethod",
       "found_value": "oauthCode"
     }
@@ -83,6 +83,51 @@
     }
   },
   {
+    "package_id": "com.atistudios.ispeak.fr",
+    "interpret": {
+      "notes": "Mondly language app login. Both return HTTP 200. When email EXISTS, errors.password is ['incorrect'] (account found, wrong password). When email does NOT EXIST, errors.password is ['not-found']. Discriminate on the errors.password[0] value.",
+      "error_field": "errors.password[0]",
+      "found_error_value": "incorrect",
+      "not_found_error_value": "not-found"
+    }
+  },
+  {
+    "package_id": "com.atistudios.italk.es",
+    "interpret": {
+      "notes": "Same Mondly endpoint as com.atistudios.ispeak.fr. errors.password[0] = 'incorrect' means email EXISTS; 'not-found' means email does NOT EXIST.",
+      "error_field": "errors.password[0]",
+      "found_error_value": "incorrect",
+      "not_found_error_value": "not-found"
+    }
+  },
+  {
+    "package_id": "com.atistudios.italk.it",
+    "interpret": {
+      "notes": "Same Mondly endpoint as com.atistudios.ispeak.fr. errors.password[0] = 'incorrect' means email EXISTS; 'not-found' means email does NOT EXIST.",
+      "error_field": "errors.password[0]",
+      "found_error_value": "incorrect",
+      "not_found_error_value": "not-found"
+    }
+  },
+  {
+    "package_id": "com.atistudios.mondly.hi",
+    "interpret": {
+      "notes": "Same Mondly endpoint as com.atistudios.ispeak.fr. errors.password[0] = 'incorrect' means email EXISTS; 'not-found' means email does NOT EXIST.",
+      "error_field": "errors.password[0]",
+      "found_error_value": "incorrect",
+      "not_found_error_value": "not-found"
+    }
+  },
+  {
+    "package_id": "com.atistudios.mondly.ko",
+    "interpret": {
+      "notes": "Same Mondly endpoint as com.atistudios.ispeak.fr. errors.password[0] = 'incorrect' means email EXISTS; 'not-found' means email does NOT EXIST.",
+      "error_field": "errors.password[0]",
+      "found_error_value": "incorrect",
+      "not_found_error_value": "not-found"
+    }
+  },
+  {
     "package_id": "com.balaji.alt",
     "interpret": {
       "notes": "ALT app user lookup. Both return HTTP 200. When email EXISTS, code is 1 and result is 'Valid Email'. When email does NOT EXIST, code is 0 and the response has an 'error' field. Discriminate on the code field.",
@@ -101,10 +146,10 @@
   {
     "package_id": "com.bandlab.bandlab",
     "interpret": {
-      "notes": "BandLab OAuth token endpoint. Both return HTTP 400. When email EXISTS, message is 'Invalid username or password.' (user found, password wrong). When email does NOT EXIST, message is 'Invalid username' (user not found). Discriminate on the message field.",
       "error_field": "message",
       "found_error_value": "Invalid username or password.",
-      "not_found_error_value": "Invalid username"
+      "not_found_error_value": "Invalid username",
+      "notes": "HTTP 400 both. message: 'Invalid username or password.'=found, 'Invalid username'=not_found."
     }
   },
   {
@@ -204,9 +249,12 @@
   {
     "package_id": "com.disney.starwarshub_goo",
     "interpret": {
-      "notes": "Disney/Star Wars Hub guest-flow endpoint. Both return HTTP 200. When email EXISTS, data.guestFlow is 'LOGIN_FLOW'. When email does NOT EXIST, data.guestFlow is 'REGISTRATION_FLOW'. Discriminate on the guestFlow field.",
       "field_path": "data.guestFlow",
-      "found_value": "LOGIN_FLOW"
+      "found_values": [
+        "LOGIN_FLOW",
+        "RECOVERY_FLOW"
+      ],
+      "notes": "HTTP 200 both. data.guestFlow: REGISTRATION_FLOW=not_found, LOGIN_FLOW or RECOVERY_FLOW=found."
     }
   },
   {
@@ -216,15 +264,6 @@
       "error_field": "error.message",
       "found_error_value": "INVALID_PASSWORD",
       "not_found_error_value": "EMAIL_NOT_FOUND"
-    }
-  },
-  {
-    "package_id": "com.dunnes.valueclubcard",
-    "interpret": {
-      "notes": "Dunnes/Buymie OAuth token endpoint. Both return HTTP 401. When email EXISTS, error_description is 'Incorrect password, please try again.' When email does NOT EXIST, error_description contains 'This username does not exist'. Discriminate on error_description.",
-      "error_field": "error_description",
-      "found_error_value": "Incorrect password, please try again.",
-      "not_found_error_value": "This username does not exist, please try again. Please note your username may be your email or mobile number."
     }
   },
   {
@@ -297,20 +336,20 @@
     }
   },
   {
-    "package_id": "com.ideawork.icrunch",
-    "interpret": {
-      "notes": "Crunch Fitness (Netpulse) login. Both return HTTP 401. When email EXISTS, data.originalErrorMessage is 'Wrong username/password'. When email does NOT EXIST, data.originalErrorMessage is 'Account cannot be found...'. Discriminate on the originalErrorMessage content.",
-      "error_field": "data.originalErrorMessage",
-      "found_error_value": "Wrong username/password",
-      "not_found_error_value": "Account cannot be found. If you feel you have received this in error, please contact your club."
-    }
-  },
-  {
     "package_id": "com.ivuu",
     "interpret": {
       "notes": "Firebase createAuthUri endpoint (ivuu app). Both return HTTP 200. When email EXISTS, registered is true and allProviders/signinMethods arrays are non-empty. When email does NOT EXIST, registered is false with no providers. Discriminate on the registered boolean field.",
       "field_path": "registered",
       "found_value": true
+    }
+  },
+  {
+    "package_id": "com.jaga.ibraceletplus.aigoband",
+    "interpret": {
+      "notes": "Keeprapid IoT band API. Both return HTTP 200. When email EXISTS, error_code is '41002' (wrong password). When email does NOT EXIST, error_code is '41003'. Discriminate on error_code.",
+      "error_field": "error_code",
+      "found_error_value": "41002",
+      "not_found_error_value": "41003"
     }
   },
   {
@@ -325,9 +364,12 @@
   {
     "package_id": "com.mango.android",
     "interpret": {
-      "notes": "Mango Languages preflight sessions endpoint. Both return HTTP 200. When email EXISTS, success is true and accounts array is non-empty. When email does NOT EXIST, success is false and accounts is empty with status_message 'api.gym.sessions.login_not_found'. Discriminate on the success field.",
+      "error_field": "status_message",
+      "found_error_value": "login_ambiguous",
+      "not_found_error_value": "login_not_found",
       "field_path": "success",
-      "found_value": true
+      "found_value": true,
+      "notes": "HTTP 200 both. success: true=found. status_message: login_ambiguous=found (several accounts), login_not_found=not_found."
     }
   },
   {
@@ -386,7 +428,8 @@
     "interpret": {
       "notes": "Raw string body. 'Neither' = not found. 'MSAccount' = found. 'OrgId,Placeholder' = org/work account → unknown.",
       "not_found_if_body_contains": "Neither",
-      "unknown_if_body_contains": "OrgId"
+      "unknown_if_body_contains": "OrgId",
+      "found_if_body_contains": "MSAccount"
     }
   },
   {
@@ -418,7 +461,8 @@
     "package_id": "com.money.on",
     "interpret": {
       "notes": "Raw string body. ERROR_NO_SUCH_USER = not found. ERROR_WRONG_PASSWORD = found.",
-      "not_found_if_body_contains": "ERROR_NO_SUCH_USER"
+      "not_found_if_body_contains": "ERROR_NO_SUCH_USER",
+      "found_if_body_contains": "ERROR_WRONG_PASSWORD"
     }
   },
   {
@@ -430,25 +474,19 @@
     }
   },
   {
-    "package_id": "com.nordpass.android.app.password.manager",
-    "interpret": {
-      "field_path": "region",
-      "not_found_if_field_absent": true,
-      "notes": "HTTP 200 both. region present (e.g. \"us\") = found (business account). region absent = not_found (standard nord_account)."
-    }
-  },
-  {
     "package_id": "com.nuazure.bookbuffet",
     "interpret": {
       "notes": "Raw numeric body. 10 = email not found. 1 = wrong password (email exists).",
-      "not_found_if_body_equals": 10
+      "not_found_if_body_equals": 10,
+      "found_if_body_equals": 1
     }
   },
   {
     "package_id": "com.olx.southasia",
     "interpret": {
-      "notes": "OLX India authenticate endpoint. HTTP status differs: 401 when email EXISTS (user_banned — account exists but banned), 400 when email does NOT EXIST (email_registration_not_allowed). Discriminate on HTTP status.",
+      "notes": "HTTP 200=found (asks for the password or a PIN), 401=found (user banned), 400=not_found (email_registration_not_allowed).",
       "found_if_http": [
+        200,
         401
       ],
       "not_found_if_http": [
@@ -471,8 +509,9 @@
   {
     "package_id": "com.onshape.app",
     "interpret": {
-      "notes": "Onshape logininfo endpoint. HTTP status differs: 409 (Conflict — email already in use, i.e. EXISTS) when email EXISTS, 404 (Not Found) when email does NOT EXIST.",
+      "notes": "HTTP 200=found (account id returned), 409=found (email already in use), 404=not_found.",
       "found_if_http": [
+        200,
         409
       ],
       "not_found_if_http": [
@@ -490,23 +529,6 @@
       "not_found_if_http": [
         404
       ]
-    }
-  },
-  {
-    "package_id": "com.pepapp",
-    "interpret": {
-      "notes": "PepApp auth login. Both return HTTP 400. When email EXISTS, code is 'auth.invalid' (invalid email/password combination). When email does NOT EXIST, code is 'validation' (email validation failed). Discriminate on code field.",
-      "error_field": "code",
-      "found_error_value": "auth.invalid",
-      "not_found_error_value": "validation"
-    }
-  },
-  {
-    "package_id": "com.petsmart.consumermobile",
-    "interpret": {
-      "notes": "PetSmart customer email check. Both return HTTP 200. When email EXISTS, result is 'AccountExists'. When email does NOT EXIST, result is 'NoAccount'. Discriminate on result field.",
-      "field_path": "result",
-      "found_value": "AccountExists"
     }
   },
   {
@@ -579,14 +601,6 @@
     }
   },
   {
-    "package_id": "com.swingbyswing",
-    "interpret": {
-      "notes": "SwingU/SwingBySwing email-check endpoint. Both return HTTP 200. When email EXISTS, data.exists is true. When email does NOT EXIST, data.exists is false.",
-      "field_path": "data.exists",
-      "found_value": true
-    }
-  },
-  {
     "package_id": "com.topstep.dbt",
     "interpret": {
       "notes": "Hetangsmart FitCloud login. Both return HTTP 200. When email EXISTS, errorCode is 1006 (wrong password — 密码不正确). When email does NOT EXIST, errorCode is 1005 (user does not exist — 用户不存在). Discriminate on errorCode.",
@@ -608,14 +622,6 @@
     }
   },
   {
-    "package_id": "com.viberse.www",
-    "interpret": {
-      "notes": "Viberse email-checker endpoint. Both return HTTP 200. When email EXISTS, data.exists is true. When email does NOT EXIST, data.exists is false.",
-      "field_path": "data.exists",
-      "found_value": true
-    }
-  },
-  {
     "package_id": "com.viva.vivaone",
     "interpret": {
       "notes": "Firebase verifyPassword endpoint (Vivaone app). Both return HTTP 400. When email EXISTS, error.message is 'INVALID_PASSWORD'. When email does NOT EXIST, error.message is 'EMAIL_NOT_FOUND'.",
@@ -631,15 +637,6 @@
       "error_field": "error.message",
       "found_error_value": "INVALID_PASSWORD",
       "not_found_error_value": "EMAIL_NOT_FOUND"
-    }
-  },
-  {
-    "package_id": "de.metro.alex.customer.digitalcard.metro",
-    "interpret": {
-      "notes": "METRO IDAM OAuth token endpoint. Both return HTTP 400 with error_description being an error code. When email does NOT EXIST, error_description is '0201009'. Any other error_description code means the email EXISTS.",
-      "error_field": "error_description",
-      "not_found_error_value": "0201009",
-      "not_found_error_exclusive": true
     }
   },
   {
@@ -659,14 +656,6 @@
     "interpret": {
       "notes": "Flipboard checkEmail endpoint. Both return HTTP 200. When email EXISTS, valid is false (email is taken — errorcode 3109). When email does NOT EXIST, valid is true (email is available for registration). Discriminate on valid — found when valid is false.",
       "field_path": "valid",
-      "found_value": false
-    }
-  },
-  {
-    "package_id": "lequipe.fr",
-    "interpret": {
-      "notes": "L'Equipe check-email-availability endpoint. Both return HTTP 200. When email EXISTS, success is false (email already associated with an account). When email does NOT EXIST, success is true (email is available). Discriminate on success — found when success is false.",
-      "field_path": "success",
       "found_value": false
     }
   },
@@ -702,14 +691,6 @@
       "notes": "Litres login-available endpoint. Both return HTTP 200. When email EXISTS, payload.data.available is false (email not available = already taken). When email does NOT EXIST, payload.data.available is true. Found when available is false.",
       "field_path": "payload.data.available",
       "found_value": false
-    }
-  },
-  {
-    "package_id": "ru.wz.android",
-    "interpret": {
-      "notes": "Work-Zilla login-code/send endpoint. Both return HTTP 200. When email EXISTS, result is 1303 (OTP sent successfully for existing user). When email does NOT EXIST, result is 11. Discriminate on result value.",
-      "field_path": "result",
-      "found_value": 1303
     }
   },
   {
@@ -773,7 +754,8 @@
     "interpret": {
       "notes": "Same Microsoft ODC IDP endpoint as com.microsoft.teams. Raw string body: 'MSAccount' → found; 'Neither' → not found; 'OrgId,Placeholder' → unknown.",
       "not_found_if_body_contains": "Neither",
-      "unknown_if_body_contains": "OrgId"
+      "unknown_if_body_contains": "OrgId",
+      "found_if_body_contains": "MSAccount"
     }
   },
   {
@@ -798,15 +780,6 @@
       "not_found_if_http": [
         400
       ]
-    }
-  },
-  {
-    "package_id": "com.selabs.speak",
-    "interpret": {
-      "notes": "Speak app login-provider endpoint. Both return HTTP 200. providers is a non-empty array ['password'] when email EXISTS, empty array [] when NOT EXIST.",
-      "field_path": "providers",
-      "empty_array_is_not_found": true,
-      "found_if_nonempty": true
     }
   },
   {
@@ -875,18 +848,6 @@
     }
   },
   {
-    "package_id": "org.brilliant.android",
-    "interpret": {
-      "notes": "Brilliant.org login endpoint. HTTP 200 with error message (wrong password) when email EXISTS. HTTP 403 (Authentication credentials were not provided) when email does NOT EXIST. Discriminate on HTTP status.",
-      "found_if_http": [
-        200
-      ],
-      "not_found_if_http": [
-        403
-      ]
-    }
-  },
-  {
     "package_id": "br.com.fitastic.appaluno",
     "interpret": {
       "notes": "NextFit AppAluno email lookup. Both return HTTP 200. When email EXISTS, Content.Filiais is a non-empty array of gym records. When NOT EXIST, Content.Filiais is an empty array [].",
@@ -908,6 +869,20 @@
       "notes": "Eventbrite users/lookup endpoint. Both return HTTP 200. exists = true when email EXISTS, false when NOT EXIST.",
       "field_path": "exists",
       "found_value": true
+    }
+  },
+  {
+    "package_id": "com.guidebook.android",
+    "interpret": {
+      "notes": "found_if_http 401 (wrong password), not_found_if_http 404, or reason=\"Bad Credentials\" (code 2, Invalid Input).",
+      "found_if_http": [
+        401
+      ],
+      "not_found_if_http": [
+        404
+      ],
+      "not_found_override_field_path": "reason",
+      "not_found_override_field_value": "Bad Credentials"
     }
   },
   {
@@ -969,27 +944,6 @@
       "notes": "Travelzoo member/signin endpoint. Both return HTTP 200. suc = true when email EXISTS (account found, authenticated), false when NOT EXIST (authentication failure, cod=39).",
       "field_path": "suc",
       "found_value": true
-    }
-  },
-  {
-    "package_id": "com.vikatanapp",
-    "interpret": {
-      "notes": "Vikatan/Ananda Vikatan user profile search endpoint. HTTP status differs: 200 with 'Ok' when email EXISTS, 404 with USER_PROFILE_IDENTIFIERS_NOT_FOUND when NOT EXIST.",
-      "found_if_http": [
-        200
-      ],
-      "not_found_if_http": [
-        404
-      ]
-    }
-  },
-  {
-    "package_id": "de.buhl.steuerphone",
-    "interpret": {
-      "notes": "WISO Steuer loginUser endpoint. Both return HTTP 200. membershipResult.membershipReturnCode = 'wrong-password-wait' when email EXISTS, 'user-not-found' when NOT EXIST.",
-      "error_field": "membershipResult.membershipReturnCode",
-      "found_error_value": "wrong-password-wait",
-      "not_found_error_value": "user-not-found"
     }
   },
   {
@@ -1067,10 +1021,10 @@
   {
     "package_id": "com.shopclues",
     "interpret": {
-      "field_path": "data",
-      "found_if_nonempty": true,
-      "notes": "Both HTTP 200. data is non-null (contains email + p_verify) when EXISTS; null when NOT EXIST. extra.errors[0].key = otp_email when found, user_login when not found.",
-      "not_found_if_field_absent": true
+      "error_field": "extra.errors[0].key",
+      "found_error_value": "otp_email",
+      "not_found_error_value": "user_login",
+      "notes": "Both HTTP 200. extra.errors[0].key: 'otp_email'=found (account exists, phone not verified), 'user_login'=not_found (Account doesn't exist with this email id)."
     }
   },
   {
@@ -1103,7 +1057,8 @@
     "package_id": "com.riflexo.tradeinterceptormobile",
     "interpret": {
       "notes": "Both HTTP 200 XML. When email EXISTS, the <urls> block is EMPTY (user is redirected to private server). When NOT EXIST, <urls> contains at least one <url .../> entry (public server list). found_if_body_contains logic: body does NOT contain '<url ' when found.",
-      "not_found_if_body_contains": "<url "
+      "not_found_if_body_contains": "<url ",
+      "found_if_body_contains": "<urls"
     }
   },
   {
@@ -1124,6 +1079,18 @@
     }
   },
   {
+    "package_id": "se.svt.duo",
+    "interpret": {
+      "found_if_http": [
+        200
+      ],
+      "not_found_if_http": [
+        404
+      ],
+      "notes": "HTTP status differs: 200 when email EXISTS, 404 when NOT EXIST."
+    }
+  },
+  {
     "package_id": "com.hubspot.android",
     "interpret": {
       "found_if_http": [
@@ -1138,10 +1105,12 @@
   {
     "package_id": "com.disney.d23fanclub_goo",
     "interpret": {
-      "notes": "Disney D23 guest-flow endpoint. Both return HTTP 200. data.guestFlow = \"LOGIN_FLOW\" when email EXISTS (account found, directed to login flow). data.guestFlow = \"REGISTRATION_FLOW\" when email does NOT EXIST (new user directed to registration). Discriminate on field value.",
       "field_path": "data.guestFlow",
-      "found_value": "LOGIN_FLOW",
-      "not_found_value": "REGISTRATION_FLOW"
+      "found_values": [
+        "LOGIN_FLOW",
+        "RECOVERY_FLOW"
+      ],
+      "notes": "HTTP 200 both. data.guestFlow: REGISTRATION_FLOW=not_found, LOGIN_FLOW or RECOVERY_FLOW=found."
     }
   },
   {
@@ -1162,29 +1131,11 @@
     }
   },
   {
-    "package_id": "com.plangrid.android",
-    "interpret": {
-      "error_field": "auth_type",
-      "found_error_value": "autodesk",
-      "not_found_error_value": "default",
-      "notes": "auth_type: 'autodesk'=found, 'default'=not_found"
-    }
-  },
-  {
     "package_id": "com.mobvoi.companion.aw",
     "interpret": {
       "field_path": "err_code",
       "found_value": 301,
       "notes": "err_code: 301=found, 100=not_found"
-    }
-  },
-  {
-    "package_id": "cdff.mobileapp",
-    "interpret": {
-      "error_field": "error_msg.u_username",
-      "found_error_value": "Invalid Username/password try again!",
-      "not_found_error_value": "Invalid Username/password or Inactive account.",
-      "notes": "error_msg.u_username: 'Invalid Username/password try again!'=found, 'Invalid Username/password or Inactive account.'=not_found"
     }
   },
   {
@@ -1203,8 +1154,11 @@
     "package_id": "com.portmone2.android",
     "interpret": {
       "field_path": "error.external_code",
-      "found_value": 207,
-      "notes": "HTTP 400 both. error.external_code 207=found (wrong password), 202=not_found."
+      "found_values": [
+        207,
+        204
+      ],
+      "notes": "HTTP 400 both. error.external_code: 207=found (wrong password), 204=found (user blocked), 202=not_found."
     }
   },
   {
@@ -1223,18 +1177,7 @@
     "package_id": "com.joinhandshake.student",
     "interpret": {
       "field_path": "data.verifyUserEmailAddress.userType",
-      "found_if_nonempty": true,
-      "notes": "HTTP 200 both. userType is non-null (e.g. Students) when EXISTS, null when NOT EXIST. agreedToTos and school also non-null when found.",
-      "not_found_if_field_absent": true
-    }
-  },
-  {
-    "package_id": "com.lunarlabsoftware.grouploop",
-    "interpret": {
-      "error_field": "error.errors[0].message",
-      "found_error_value": "INVALID_PASSWORD",
-      "not_found_error_value": "EMAIL_NOT_FOUND",
-      "notes": "error.errors[0].message: 'INVALID_PASSWORD'=found, 'EMAIL_NOT_FOUND'=not_found"
+      "notes": "HTTP 200 both. userType: non-null string (e.g. 'Students')=found, null=not_found."
     }
   },
   {
@@ -1244,14 +1187,6 @@
       "found_error_value": "LOGIN_FAILED_ATTEMPT_1",
       "not_found_error_value": "INVALID_USER",
       "notes": "errors[0].code: 'LOGIN_FAILED_ATTEMPT_1'=found, 'INVALID_USER'=not_found"
-    }
-  },
-  {
-    "package_id": "com.spareroom.spareroomuk",
-    "interpret": {
-      "field_path": "response_id",
-      "found_value": 605,
-      "notes": "response_id: 605=found, 604=not_found"
     }
   },
   {
@@ -1381,15 +1316,6 @@
       "field_path": "registered",
       "found_value": true,
       "notes": "registered: true=found, false=not_found"
-    }
-  },
-  {
-    "package_id": "com.linguist",
-    "interpret": {
-      "error_field": "non_field_errors[0]",
-      "found_error_value": "Unable to log in with provided credentials.",
-      "not_found_error_value": "Wrong email",
-      "notes": "non_field_errors[0]: 'Unable to log in with provided credentials.'=found, 'Wrong email'=not_found"
     }
   },
   {
@@ -1729,14 +1655,6 @@
     }
   },
   {
-    "package_id": "com.foxsports.android",
-    "interpret": {
-      "field_path": "found",
-      "found_value": true,
-      "notes": "HTTP 200 both. found: true=found, false=not_found."
-    }
-  },
-  {
     "package_id": "com.fubar.mobile",
     "interpret": {
       "error_field": "html",
@@ -1751,7 +1669,9 @@
       "error_field": "_errors[0].code",
       "found_error_value": 4009,
       "not_found_error_value": 5022,
-      "notes": "HTTP 401 both. _errors[0].code: 4009=found, 5022=not_found."
+      "not_found_override_field_path": "_errors[0].code",
+      "not_found_override_field_value": 5010,
+      "notes": "HTTP 401 both. _errors[0].code: 4009=found, 5022 or 5010=not_found."
     }
   },
   {
@@ -1761,18 +1681,6 @@
       "found_error_value": "Invalid credentials (Provided credentials in username field are not valid email of phone number)",
       "not_found_error_value": "Invalid credentials (no user)",
       "notes": "HTTP 401 both. error.message: credentials format error=found, (no user)=not_found."
-    }
-  },
-  {
-    "package_id": "com.mckinsey.mckinseyinsights",
-    "interpret": {
-      "found_if_http": [
-        200
-      ],
-      "not_found_if_http": [
-        404
-      ],
-      "notes": "HTTP 200=found (hasPassword field), 404=not_found."
     }
   },
   {
@@ -1790,14 +1698,6 @@
       "field_path": "data.valid",
       "found_value": 1,
       "notes": "HTTP 200 both. data.valid: 1=found, 0=not_found."
-    }
-  },
-  {
-    "package_id": "com.star.mobile.video",
-    "interpret": {
-      "field_path": "code",
-      "found_value": 0,
-      "notes": "HTTP 200 both. code: 0=found, 1=not_found."
     }
   },
   {
@@ -1852,6 +1752,16 @@
       "found_error_value": "account is locked",
       "not_found_error_value": "user and/or password is wrong",
       "notes": "HTTP 401 both. msg: \"account is locked\"=found, \"user and/or password is wrong\"=not_found."
+    }
+  },
+  {
+    "package_id": "com.freepikcompany.freepik",
+    "interpret": {
+      "error_field": "errorCode",
+      "found_error_value": 4005,
+      "not_found_override_field_path": "errorName",
+      "not_found_override_field_value": "USER_NOT_FOUND",
+      "notes": "HTTP 401 both. errorCode=4005=found (recaptcha, account exists). errorName=\"USER_NOT_FOUND\"=not_found."
     }
   },
   {
@@ -1957,18 +1867,6 @@
     }
   },
   {
-    "package_id": "com.CallRecord",
-    "interpret": {
-      "found_if_http": [
-        400
-      ],
-      "not_found_if_http": [
-        404
-      ],
-      "notes": "HTTP 400=found (incorrect password), 404=not_found (user not found)."
-    }
-  },
-  {
     "package_id": "com.server.auditor.ssh.client",
     "interpret": {
       "field_path": "is_available",
@@ -2035,27 +1933,12 @@
     }
   },
   {
-    "package_id": "com.everlance",
-    "interpret": {
-      "field_path": "next_action",
-      "found_value": "sign_in",
-      "notes": "HTTP 200 both. next_action: \"sign_in\"=found, \"sign_up\"=not_found."
-    }
-  },
-  {
     "package_id": "in.usefulapp.timelybills",
     "interpret": {
       "error_field": "message",
       "not_found_error_value": "No account found",
-      "notes": "HTTP 200 both. message contains \"No account found\"=not_found, otherwise=found."
-    }
-  },
-  {
-    "package_id": "com.c4mprod.voiturelib",
-    "interpret": {
-      "error_field": "redirect_to",
-      "not_found_error_value": "new_account",
-      "notes": "HTTP 200 both. redirect_to contains \"new_account\"=not_found, user_id present=found."
+      "notes": "HTTP 200 both. message contains \"No account found\"=not_found, otherwise=found.",
+      "found_error_value": "Request complemented"
     }
   },
   {
@@ -2106,23 +1989,13 @@
     }
   },
   {
-    "package_id": "com.bayut.bayutapp",
-    "interpret": {
-      "field_path": "is_existing",
-      "found_value": true,
-      "not_found_override_field_path": "is_existing",
-      "not_found_override_field_value": false,
-      "notes": "HTTP 200 both. is_existing: true=found, false=not_found."
-    }
-  },
-  {
     "package_id": "com.duns.padiapp",
     "interpret": {
+      "error_field": "cognitoUser",
+      "found_error_value": "true",
       "field_path": "m2User",
       "found_value": true,
-      "not_found_override_field_path": "m2User",
-      "not_found_override_field_value": false,
-      "notes": "HTTP 200 both. m2User: true=found, false=not_found."
+      "notes": "HTTP 200 both. m2User or cognitoUser true=found, both false=not_found."
     }
   },
   {
@@ -2159,14 +2032,6 @@
     }
   },
   {
-    "package_id": "live.vkplay.app",
-    "interpret": {
-      "field_path": "response.sid",
-      "not_found_if_field_absent": true,
-      "notes": "HTTP 200 both. response.sid present=found, absent (error object)=not_found."
-    }
-  },
-  {
     "package_id": "com.megalol.quotes",
     "interpret": {
       "field_path": "registered",
@@ -2189,10 +2054,12 @@
   {
     "package_id": "com.oneshoe.yellowbrick",
     "interpret": {
+      "error_field": "status",
+      "found_error_value": "badpassword",
       "field_path": "code",
       "found_if_nonempty": true,
       "not_found_if_field_absent": true,
-      "notes": "HTTP 401 both. code field present=found, absent=not_found."
+      "notes": "HTTP 401 both. code present or status 'badpassword'=found, neither=not_found."
     }
   },
   {
@@ -2203,6 +2070,18 @@
       "not_found_override_field_path": "payload.emailTaken",
       "not_found_override_field_value": false,
       "notes": "HTTP 200 both. payload.emailTaken: true=found, false=not_found."
+    }
+  },
+  {
+    "package_id": "mx.justo.android",
+    "interpret": {
+      "found_if_http": [
+        400
+      ],
+      "not_found_if_http": [
+        200
+      ],
+      "notes": "HTTP 400=found (email already registered), 200=not_found."
     }
   },
   {
@@ -2239,27 +2118,6 @@
       "field_path": "profile.masked_mobile_phone",
       "not_found_if_field_absent": true,
       "notes": "HTTP 201 both. profile.masked_mobile_phone present=found, absent (empty profile {})=not_found."
-    }
-  },
-  {
-    "package_id": "com.squareup",
-    "interpret": {
-      "found_if_http": [
-        200
-      ],
-      "not_found_if_http": [
-        400
-      ],
-      "notes": "HTTP 200=found (protobuf response), 400=not_found."
-    }
-  },
-  {
-    "package_id": "de.deutscherfahrschulverlag.fsc",
-    "interpret": {
-      "error_field": "0",
-      "found_error_value": "Bad credentials",
-      "not_found_error_value": "dfv.fsc.app.user.login.failed.not-found",
-      "notes": "HTTP 400 both. Array body. [0]: \"Bad credentials\"=found, \"not-found\"=not_found."
     }
   },
   {
@@ -2305,15 +2163,6 @@
     }
   },
   {
-    "package_id": "com.hootsuite.droid.full",
-    "interpret": {
-      "error_field": "errors[0]",
-      "found_error_value": "Sorry, we couldn't find that email and/or password",
-      "not_found_error_value": "Could not find a member with this email.",
-      "notes": "HTTP 401 both. errors[0]: wrong-password message=found, 'Could not find a member'=not_found."
-    }
-  },
-  {
     "package_id": "com.lockeirs.filelocker",
     "interpret": {
       "found_if_http": [
@@ -2328,13 +2177,15 @@
   {
     "package_id": "com.sfr.android.moncompte",
     "interpret": {
+      "error_field": "erreur.code",
+      "not_found_error_value": "AUCUN_COMPTE_TROUVE",
       "found_if_http": [
         200
       ],
       "not_found_if_http": [
         404
       ],
-      "notes": "HTTP 200 with reponse.code='L_S'=found, 404 with AUCUN_COMPTE_TROUVE_PAR_LOGIN=not_found."
+      "notes": "HTTP 200 with reponse.code='L_S'=found, erreur.code AUCUN_COMPTE_TROUVE_PAR_LOGIN=not_found (HTTP 404, or 429 after a few searches)."
     }
   },
   {
@@ -2366,13 +2217,13 @@
   {
     "package_id": "uz.i_tv.player",
     "interpret": {
-      "found_if_http": [
-        422
-      ],
+      "error_field": "message",
+      "found_error_value": "Invalid password",
+      "not_found_error_value": "User not found",
       "not_found_if_http": [
         404
       ],
-      "notes": "HTTP 422=found (wrong password — Incorrect password!), 404=not_found (User not found!)."
+      "notes": "HTTP 422 both. message: 'Invalid password'=found, 'User not found'=not_found."
     }
   }
 ]
